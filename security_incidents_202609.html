@@ -198,26 +198,26 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 {
   "meta": {
     "schemaVersion": "1.0",
-    "version": "1.0.60",
+    "version": "1.0.62",
     "title": "セキュリティインテリジェンスハブ",
-    "compiledDate": "2026-11-27",
-    "incidentSnapshotDate": "2026-11-27",
+    "compiledDate": "2026-11-29",
+    "incidentSnapshotDate": "2026-11-29",
     "technicalReviewed": "2026-10-25",
     "timezone": "Asia/Tokyo",
-    "incidentSource": "v1.0.59の638事例・全IDを保持。独立7事案・関連組織10項目を追加し、既存3事案を履歴付き更新。",
-    "coverage": "2026-11-26 07:00 JST以降から2026-11-27 06:57 JSTまでを主対象に、直近7日・30日と過去漏れを後追い。京王・GSS、大学、行政、企業、委託先波及を公式本文で照合。",
-    "vulnerabilityCoverage": "既存124テーマを保持。JVN/JPCERT、Chrome、Mozilla、Ubuntu、Red Hat、AWS、CISA KEV等を独立確認し、baserCMSと東京消防庁Androidアプリを追加。KEV完全フィード差分と一部ベンダー全量は未完了。",
-    "verification": "638事例・124テーマ・16アクター・28動向の既存ID維持を基準に、655事例・126テーマ・16アクター・28動向へ更新。JSON・ID・参照・JavaScript・単一HTML・ZIPを静的検証予定。実ブラウザー操作確認は未実施。",
+    "incidentSource": "v1.0.61の665事例・全IDを保持。KARTE同一侵害の関連組織5項目を追加。",
+    "coverage": "2026-11-28 06:57 JST以降から2026-11-29 07:00 JSTまでを主対象に、直近7日・30日と追跡対象を後追い。大学・教育、委託先・SaaS波及、京王・GSSを照合。",
+    "vulnerabilityCoverage": "既存128テーマを保持。JVN/JPCERT、CISA KEV、GeoServer、Drupal、Chrome、Mozilla、Ubuntu、Debian、Red Hat、AWS等を独立確認し、GeoServerとDrupalを追加。",
+    "verification": "665事例・128テーマ・16アクター・28動向の既存ID維持を基準に、670事例・130テーマ・16アクター・28動向へ更新。JSON・ID・参照・JavaScript・単一HTML・ZIPを検証。実ブラウザー確認範囲は完了報告に記載。",
     "reconciliation": {
       "newerRows": 180,
       "olderBiRows": 155,
       "preservedIds": 345,
       "addedAgainstBi": 28,
-      "previousRows": 638,
-      "addedThisUpdate": 17,
-      "updatedThisUpdate": 3,
-      "currentRows": 655,
-      "associationThisUpdate": 10,
+      "previousRows": 665,
+      "addedThisUpdate": 5,
+      "updatedThisUpdate": 0,
+      "currentRows": 670,
+      "associationThisUpdate": 5,
       "referenceFixesThisUpdate": 0
     },
     "changelog": [
@@ -524,6 +524,16 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "date": "2026-11-27",
         "version": "1.0.60",
         "text": "独立7事案・関連組織10項目を追加し既存3事案を更新。baserCMSと東京消防庁Androidアプリの2テーマを追加。京王・GSSは追加一次続報なしを確認。655事例・126テーマ・16アクター・28動向。"
+      },
+      {
+        "date": "2026-11-28",
+        "version": "1.0.61",
+        "text": "独立インシデント1件・委託先／SaaS関連組織9件を追加し、TSIグループのKARTE続報1件を更新。マイナアプリとEspoCRMの脆弱性2テーマを追加。契約終了後データ削除、安否確認の代替経路、レコード件数と人数の区別を強化。"
+      },
+      {
+        "date": "2026-11-29",
+        "version": "1.0.62",
+        "text": "KARTE同一侵害の関連組織5項目（しまむら、プレミアムウォーター、atGP、三重県院内保育所、松屋）を公式公表に基づき追加。GeoServerとDrupal Coreの実悪用・CISA KEV追加を2テーマとして反映。670事例・130脆弱性・16アクター・28動向。"
       }
     ],
     "playbookReviewed": "2026-11-06",
@@ -26039,14 +26049,14 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       "org": "TSIグループ／KARTE",
       "industry": "IT利用組織",
       "group": "KARTE関連",
-      "status": "同一提供元侵害の関連組織・漏えい確認または影響範囲調査中",
+      "status": "約453万件の顧客情報漏えいを確認",
       "cat": [
         "委託先",
         "不正アクセス",
         "情報漏えい",
         "サービス停止"
       ],
-      "info": "mix.tokyo、ナノ・ユニバース公式通販、HYBESがKARTEに保管した会員情報の一部が対象。項目・件数・範囲は確認中。",
+      "info": "mix.tokyo、ナノ・ユニバース公式通販、旧3サイト等で約453万件（重複可能）。氏名、カナ、電話、メール、生年月日、性別、年齢、都道府県、会員ID。パスワード、カード情報、購入履歴は現時点で確認されず。",
       "scope": "提供元事案と同じ侵害に由来するため独立した攻撃件数として重複集計しない。件数は各組織の公表単位。",
       "impact": "委託先SaaS・再委託先の侵害が、利用組織の通知、顧客接点、メール・分析・AI利用へ波及。",
       "exclude": "利用組織の基幹システムへの直接侵入や、未公表の情報項目・対象者を推定しない。",
@@ -26055,6 +26065,10 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         {
           "label": "TSIグループ／KARTE｜公式公表",
           "url": "https://www.tsi-holdings.com/topics/topics_detail004923.html"
+        },
+        {
+          "label": "TSIグループ｜11/27更新",
+          "url": "https://www.tsi-holdings.com/topics/topics_detail004935.html"
         }
       ],
       "secondary": {
@@ -26063,18 +26077,22 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "checked": "2026-11-18",
         "text": "公式公表時点で具体的な不正利用・金銭被害は確認されていないか未公表。注意喚起は被害確認ではない。"
       },
-      "change": "KARTE関連の利用組織公表として対象範囲と運用影響を追加。",
+      "change": "11月27日更新で漏えい確認情報・約453万件・対象外情報を反映。",
       "dateBasis": "初回公表日",
-      "sourceUpdated": "2026-11-17",
-      "checked": "2026-11-18",
-      "updated": "2026-11-18",
-      "batch": "2026-11-18日次更新",
-      "changeType": "新規追加",
+      "sourceUpdated": "2026-11-27",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "batch": "2026-11-28日次調査",
+      "changeType": "続報",
       "evidence": "2026-11-18（JST）に被害組織または提供元の公式本文・公式PDFを確認。公表事実、対象外、調査中、二次被害を区別。",
       "history": [
         {
           "date": "2026-11-18",
           "text": "KARTE関連の利用組織公表として対象範囲と運用影響を追加。"
+        },
+        {
+          "date": "2026-11-28",
+          "text": "11月27日更新で約453万件の対象情報と、パスワード・カード・購入履歴が現時点で確認されていない点を追記。"
         }
       ]
     },
@@ -30777,6 +30795,647 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         }
       ],
       "evidence": "2026-11-27（JST）に被害組織・提供元の公式本文を確認。"
+    },
+    {
+      "id": "inc-kufu-retail-leaders-20261126",
+      "date": "2026-11-26",
+      "org": "くふうカンパニー／リテール・リーダーズ",
+      "industry": "メディア・小売支援",
+      "cat": [
+        "不正アクセス",
+        "サービス停止"
+      ],
+      "status": "第三者不正アクセスを確認しサービス停止中",
+      "info": "11月24日からサービスを一時停止。影響範囲、情報漏えいの有無、侵入経路、再開時期は調査中・未公表。",
+      "scope": "公開Webメディア。停止日は不正アクセスの発生日と断定しない。",
+      "impact": "業界向け情報提供・広告等の継続に影響。",
+      "exclude": "同社の過去事案やStudio事案と同一原因とは認定しない。",
+      "action": "ログ・証跡を保全し、代替告知、再開条件、利用者・取引先通知の要否を確認。",
+      "sources": [
+        {
+          "label": "くふうカンパニー｜公式公表",
+          "url": "https://kufu.co.jp/2026/11/26/kufu-announce-6/"
+        }
+      ],
+      "secondary": {
+        "status": "未公表・不明",
+        "date": "2026-11-26",
+        "checked": "2026-11-28",
+        "text": "二次被害は未公表。"
+      },
+      "dateBasis": "初回公表日",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "sourceUpdated": "2026-11-26",
+      "batch": "2026-11-28日次調査",
+      "changeType": "新規追加",
+      "change": "公式一次資料の本文を確認し、既存事案との重複を照合して追加。",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "text": "公式一次資料の本文を確認し、既存事案との重複を照合して追加。"
+        }
+      ],
+      "evidence": "2026-11-28（JST）に被害組織・提供元の公式本文を確認。"
+    },
+    {
+      "id": "inc-osaka-anpic-arara-20261127",
+      "date": "2026-11-27",
+      "org": "大阪大学／ANPIC・アララメッセージ",
+      "industry": "大学・教育",
+      "cat": [
+        "委託先",
+        "情報漏えい"
+      ],
+      "status": "メールアドレス51,891件の漏えい",
+      "info": "学生32,112件、教職員19,779件の登録メールアドレス。氏名、所属、LINE情報等は確認されず。件数を人数とはみなさない。",
+      "scope": "2026年7月1日～10月31日にANPICから送信対象となった宛先。大学本体への不正アクセスではない。",
+      "impact": "ANPICを安全確認まで停止し、災害時は大学メール等の代替手段を使用。",
+      "exclude": "大学ネットワークへの直接侵入、他項目の漏えい、二次被害を推定しない。",
+      "action": "安否確認SaaS停止時の代替連絡網、訓練、宛先データ保有期間、通知経路を点検。",
+      "sources": [
+        {
+          "label": "大阪大学｜11/27公式公表",
+          "url": "https://www.osaka-u.ac.jp/ja/news/topics/2026/11/27001"
+        }
+      ],
+      "secondary": {
+        "status": "注意喚起のみ",
+        "date": "2026-11-27",
+        "checked": "2026-11-28",
+        "text": "便乗フィッシングへの注意を公表。被害確認は記載なし。"
+      },
+      "dateBasis": "初回公表日",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "sourceUpdated": "2026-11-27",
+      "batch": "2026-11-28日次調査",
+      "changeType": "関連組織の確認",
+      "change": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "text": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。"
+        }
+      ],
+      "evidence": "2026-11-28（JST）に被害組織・提供元の公式本文を確認。"
+    },
+    {
+      "id": "inc-kagoshima-anpic-arara-20261127",
+      "date": "2026-11-27",
+      "org": "鹿児島大学／ANPIC・アララメッセージ",
+      "industry": "大学・教育",
+      "cat": [
+        "委託先",
+        "情報漏えい"
+      ],
+      "status": "メールアドレス20,304件の漏えい",
+      "info": "ANPICから送信された本学関係者の宛先メールアドレス20,304件。件数は人数と異なる。氏名・所属等は現時点で確認されず。",
+      "scope": "2026年7月1日～10月31日にANPICから送信された宛先。",
+      "impact": "大学の構成員への通知・フィッシング対応に影響。",
+      "exclude": "大学本体への直接侵入や未公表情報の漏えいを推定しない。",
+      "action": "学生・教職員の通知対象を突合し、正規窓口、宛先ログの保有期間、代替安否確認を確認。",
+      "sources": [
+        {
+          "label": "鹿児島大学｜11/27公式公表",
+          "url": "https://www.kagoshima-u.ac.jp/information/2026/11/anpic.html"
+        }
+      ],
+      "secondary": {
+        "status": "注意喚起のみ",
+        "date": "2026-11-27",
+        "checked": "2026-11-28",
+        "text": "不審メールへの注意を公表。被害確認は記載なし。"
+      },
+      "dateBasis": "初回公表日",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "sourceUpdated": "2026-11-27",
+      "batch": "2026-11-28日次調査",
+      "changeType": "関連組織の確認",
+      "change": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "text": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。"
+        }
+      ],
+      "evidence": "2026-11-28（JST）に被害組織・提供元の公式本文を確認。"
+    },
+    {
+      "id": "inc-kanda-karte-20261127",
+      "date": "2026-11-27",
+      "org": "神田外語大学／KARTE",
+      "industry": "大学・教育",
+      "cat": [
+        "委託先",
+        "情報漏えい"
+      ],
+      "status": "37名に関する情報の漏えいのおそれ",
+      "info": "Web運営関連の氏名・メール・ユーザーID等21件、管理画面の登録メール等27件（重複除外17名分）。共通1名を除き計37名。",
+      "scope": "11月20日の大学調査で不正閲覧・取得のおそれを確認。KARTE利用・連携を停止。",
+      "impact": "大学Web、広報、入試等の外部コミュニケーション停止・代替に影響。",
+      "exclude": "37名と48件を合算しない。大学基幹系への直接侵入とは扱わない。",
+      "action": "大学サイトのタグ・連携ID、管理画面利用者、停止時の広報・入試導線を点検。",
+      "sources": [
+        {
+          "label": "神田外語大学｜11/27公式公表",
+          "url": "https://www.kandagaigo.ac.jp/kuis/news/993286/"
+        }
+      ],
+      "secondary": {
+        "status": "報告なし（公表日時点）",
+        "date": "2026-11-27",
+        "checked": "2026-11-28",
+        "text": "本件に起因する二次被害の報告は把握していない。"
+      },
+      "dateBasis": "初回公表日",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "sourceUpdated": "2026-11-27",
+      "batch": "2026-11-28日次調査",
+      "changeType": "関連組織の確認",
+      "change": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "text": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。"
+        }
+      ],
+      "evidence": "2026-11-28（JST）に被害組織・提供元の公式本文を確認。"
+    },
+    {
+      "id": "inc-sms-karte-20261127",
+      "date": "2026-11-27",
+      "org": "エス・エム・エス／KARTE",
+      "industry": "人材・医療支援",
+      "cat": [
+        "委託先",
+        "情報漏えい"
+      ],
+      "status": "3サービスの対象情報・件数を確定",
+      "info": "エイチエ191,039件、エイチエ転職197,985件、ナース専科就職95,480件。重複可能。氏名・連絡先・住所等はサービスごとに項目が異なる。",
+      "scope": "対象者へ11月26日から通知。KARTEの安全確認まで利用停止、各サービスは通常利用可能。",
+      "impact": "医療・栄養・就職関係の属性情報悪用、問い合わせ増加に影響。",
+      "exclude": "3件数を人数や独立被害数として合算しない。",
+      "action": "サービス別の項目・通知対象を分離し、委託先停止中の代替運用と正規メール送信元を周知。",
+      "sources": [
+        {
+          "label": "エス・エム・エス｜11/27第二報",
+          "url": "https://www.bm-sms.co.jp/news-info/info_20261127/"
+        }
+      ],
+      "secondary": {
+        "status": "報告なし（公表日時点）",
+        "date": "2026-11-27",
+        "checked": "2026-11-28",
+        "text": "情報の不正利用などの二次被害は確認されていない。"
+      },
+      "dateBasis": "初回公表日",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "sourceUpdated": "2026-11-27",
+      "batch": "2026-11-28日次調査",
+      "changeType": "関連組織の確認",
+      "change": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "text": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。"
+        }
+      ],
+      "evidence": "2026-11-28（JST）に被害組織・提供元の公式本文を確認。"
+    },
+    {
+      "id": "inc-softbankhawks-karte-20261127",
+      "date": "2026-11-27",
+      "org": "福岡ソフトバンクホークス／KARTE",
+      "industry": "スポーツ・会員サービス",
+      "cat": [
+        "委託先",
+        "情報漏えい"
+      ],
+      "status": "属性・識別ID約130万件の漏えい",
+      "info": "タカポイント会員・クラブホークス会員（退会者を含む）の年齢、生年月日、都道府県、性別、管理用会員ID・会員証番号。",
+      "scope": "氏名・連絡先等の個人特定情報は現時点で含まれない。KARTE連携を停止・遮断。",
+      "impact": "会員アプリ・Web通知、個別連絡、問い合わせに影響。",
+      "exclude": "管理ID単独をログイン資格情報や個人特定情報と同一視しない。",
+      "action": "会員ID連携、外部タグ、連携遮断、本人確認・ポイント業務への影響を確認。",
+      "sources": [
+        {
+          "label": "福岡ソフトバンクホークス｜11/27公式公表",
+          "url": "https://www.softbankhawks.co.jp/news/detail/20261127_001.html"
+        }
+      ],
+      "secondary": {
+        "status": "なしの公表",
+        "date": "2026-11-27",
+        "checked": "2026-11-28",
+        "text": "本件に起因する二次被害は確認されていない。"
+      },
+      "dateBasis": "初回公表日",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "sourceUpdated": "2026-11-27",
+      "batch": "2026-11-28日次調査",
+      "changeType": "関連組織の確認",
+      "change": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "text": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。"
+        }
+      ],
+      "evidence": "2026-11-28（JST）に被害組織・提供元の公式本文を確認。"
+    },
+    {
+      "id": "inc-classico-karte-20261127",
+      "date": "2026-11-27",
+      "org": "クラシコ／KARTE",
+      "industry": "小売・EC",
+      "cat": [
+        "委託先",
+        "情報漏えい"
+      ],
+      "status": "メールアドレス18,437件の漏えい",
+      "info": "メールアドレスと年齢17,942件、メールアドレスのみ495件。退会者・変更前アドレスを含む。",
+      "scope": "10月末に契約終了後も情報が残存。オンラインストア・会員システムへの不正アクセスは確認されず。",
+      "impact": "解約済みSaaSに残った顧客情報の通知・削除確認に影響。",
+      "exclude": "契約終了をデータ削除完了とみなさない。",
+      "action": "解約時の削除証明、バックアップ・ログを含む残存確認、通知・保全後削除を点検。",
+      "sources": [
+        {
+          "label": "クラシコ｜11/27第二報",
+          "url": "https://classico.co.jp/news/article/2026/11/27/info-2/"
+        }
+      ],
+      "secondary": {
+        "status": "報告なし（公表日時点）",
+        "date": "2026-11-27",
+        "checked": "2026-11-28",
+        "text": "本件による被害の報告は受けていない。"
+      },
+      "dateBasis": "初回公表日",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "sourceUpdated": "2026-11-27",
+      "batch": "2026-11-28日次調査",
+      "changeType": "関連組織の確認",
+      "change": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "text": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。"
+        }
+      ],
+      "evidence": "2026-11-28（JST）に被害組織・提供元の公式本文を確認。"
+    },
+    {
+      "id": "inc-shueisha-jumpcs-karte-20261127",
+      "date": "2026-11-27",
+      "org": "集英社／ジャンプキャラクターズストア・KARTE",
+      "industry": "出版・EC",
+      "cat": [
+        "委託先",
+        "情報漏えい",
+        "サービス停止"
+      ],
+      "status": "生年月日・性別等の漏えい",
+      "info": "生年月日707,852件、性別707,681件、管理用符号最大327件。各データは相互非連結。氏名、住所、連絡先、パスワード、カード情報は対象外。",
+      "scope": "KARTE連携停止中。メールマガジン等の配信再開時期は未定。",
+      "impact": "顧客属性の漏えいとメール配信停止がEC広報・顧客対応へ影響。",
+      "exclude": "各レコード件数を人数として合算しない。管理符号をログインIDと扱わない。",
+      "action": "連携項目、データ分離、配信停止時の代替、正規連絡経路を確認。",
+      "sources": [
+        {
+          "label": "集英社｜11/27公式公表",
+          "url": "https://jumpcs.shueisha.co.jp/shop/pages/jcscts_3112.aspx"
+        }
+      ],
+      "secondary": {
+        "status": "なしの公表",
+        "date": "2026-11-27",
+        "checked": "2026-11-28",
+        "text": "本件に起因する二次被害は確認されていない。"
+      },
+      "dateBasis": "初回公表日",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "sourceUpdated": "2026-11-27",
+      "batch": "2026-11-28日次調査",
+      "changeType": "関連組織の確認",
+      "change": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "text": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。"
+        }
+      ],
+      "evidence": "2026-11-28（JST）に被害組織・提供元の公式本文を確認。"
+    },
+    {
+      "id": "inc-peach-karte-20261126",
+      "date": "2026-11-26",
+      "org": "Peach Aviation／KARTE",
+      "industry": "航空・運輸",
+      "cat": [
+        "委託先",
+        "情報漏えい"
+      ],
+      "status": "顧客情報最大約944万件（延べ）の漏えい",
+      "info": "2019～2023年頃の氏名、生年月日、郵便番号、住所、電話番号、メールアドレス。クレジットカード・パスポート情報は対象外。",
+      "scope": "2025年8月の契約終了後に本来削除されるべき情報が残存。基幹システム・自社ネットワークへの侵入ではない。",
+      "impact": "大規模通知、問い合わせ、委託先削除検証に影響。",
+      "exclude": "延べ件数を人数とみなさず、別のCuenote FC事案と合算しない。",
+      "action": "契約終了済みSaaSの残存・削除証明、バックアップ・ログ、本人通知、便乗詐欺を点検。",
+      "sources": [
+        {
+          "label": "Peach Aviation｜11/26公式PDF",
+          "url": "https://www.flypeach.com/application/files/3617/9568/1472/20261126_INFO_JP.pdf"
+        }
+      ],
+      "secondary": {
+        "status": "なしの公表",
+        "date": "2026-11-26",
+        "checked": "2026-11-28",
+        "text": "個人情報の不正利用や二次被害は確認されていない。"
+      },
+      "dateBasis": "初回公表日",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "sourceUpdated": "2026-11-26",
+      "batch": "2026-11-28日次調査",
+      "changeType": "関連組織の確認",
+      "change": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "text": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。"
+        }
+      ],
+      "evidence": "2026-11-28（JST）に被害組織・提供元の公式本文を確認。"
+    },
+    {
+      "id": "inc-newbalance-karte-20261126",
+      "date": "2026-11-26",
+      "org": "ニューバランスジャパン／KARTE",
+      "industry": "小売・EC",
+      "cat": [
+        "委託先",
+        "情報漏えい"
+      ],
+      "status": "会員情報最大約374万件等の漏えい",
+      "info": "顧客番号、性別、生年月日、最終購入商品名が最大約374万件。復元できない文字列へ変換済みメールアドレス約12万件。氏名、電話、カード、パスワードは対象外。",
+      "scope": "公式オンラインストア会員情報の一部。対象者へ順次メール通知。",
+      "impact": "会員属性・購入情報を使った便乗詐欺、問い合わせに影響。",
+      "exclude": "374万件と12万件を人数として合算しない。変換済み文字列を平文メールと同一視しない。",
+      "action": "ECタグ・連携項目、購入情報の最小化、通知、正規窓口を確認。",
+      "sources": [
+        {
+          "label": "ニューバランスジャパン｜11/26公式公表",
+          "url": "https://company.newbalance.jp/press/2026/p-74134"
+        }
+      ],
+      "secondary": {
+        "status": "注意喚起のみ",
+        "date": "2026-11-26",
+        "checked": "2026-11-28",
+        "text": "二次被害の有無は明示されず、不審メール等への注意を公表。"
+      },
+      "dateBasis": "初回公表日",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "sourceUpdated": "2026-11-26",
+      "batch": "2026-11-28日次調査",
+      "changeType": "関連組織の確認",
+      "change": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "text": "公式一次資料の本文を確認し、提供元・利用組織の関係を保持して追加。"
+        }
+      ],
+      "evidence": "2026-11-28（JST）に被害組織・提供元の公式本文を確認。"
+    },
+    {
+      "id": "inc-shimamura-karte-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "しまむら／KARTE",
+      "industry": "小売・アパレル",
+      "cat": [
+        "委託先",
+        "不正アクセス",
+        "情報漏えい"
+      ],
+      "status": "会員属性等の漏えい確認・対象者通知済み",
+      "info": "KARTEへの不正アクセスに関連し、会員の生年月日・性別・都道府県・郵便番号約700万件、家族情報の子どもの生年月日約5万件、会員番号約5万件の漏えいを確認。",
+      "scope": "会員番号は他の漏えい情報と紐付けできず、単独でログインできないと公表。対象者への通知を11月27日9時までに完了。",
+      "impact": "大量の属性情報はフィッシングや属性推測に悪用され得るため、対象者周知と問い合わせ対応を継続。KARTE停止中の会員施策の代替運用も必要。",
+      "exclude": "メールアドレス・LINE IDは漏えいしていない。氏名、電話番号、詳細住所、カード情報、ログインパスワードはKARTEで保有していない。約700万はレコード件数で、独立攻撃件数ではない。",
+      "action": "KARTE連携項目と削除期限を棚卸しし、会員番号の用途、通知完了記録、問い合わせ窓口、なりすまし連絡の監視、停止中の代替施策を確認。",
+      "sources": [
+        {
+          "label": "しまむら｜11/27公式PDF",
+          "url": "https://www.shimamura.gr.jp/assets-c/uploads/release20261127_Informationleak2.pdf"
+        }
+      ],
+      "change": "KARTE提供元の同一侵害に関する利用組織の公式公表を、件数単位・対象外・二次被害を分けて関連付け。",
+      "secondary": {
+        "status": "不正利用等の二次被害は11/27公表時点で確認されていない。",
+        "date": "2026-11-27",
+        "checked": "2026-11-29",
+        "text": "不正利用等の二次被害は11/27公表時点で確認されていない。"
+      },
+      "checked": "2026-11-29",
+      "updated": "2026-11-29",
+      "batch": "2026-11-29日次更新",
+      "evidence": "2026-11-29（JST）に被害組織の公式本文または公式PDFを確認。",
+      "changeType": "関連組織の確認結果",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "text": "KARTE提供元の同一侵害に関する利用組織の公式公表を、件数単位・対象外・二次被害を分けて関連付け。"
+        }
+      ],
+      "group": "KARTE関連"
+    },
+    {
+      "id": "inc-premiumwater-karte-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "プレミアムウォーター／KARTE",
+      "industry": "飲料・宅配",
+      "cat": [
+        "委託先",
+        "不正アクセス",
+        "情報漏えい"
+      ],
+      "status": "顧客情報4,748,927件の漏えい確認・KARTE連携停止",
+      "info": "KARTEへの不正アクセスに関連し、氏名、生年月日、性別、メールアドレス、電話番号、郵便番号、都道府県までの住所を含む4,748,927件の漏えいを確認。過去の顧客を一部含む。",
+      "scope": "KARTEとのデータ連携を停止。アプリとマイページは通常どおり利用可能と公表。",
+      "impact": "氏名・連絡先・属性が揃うため、標的型フィッシング、なりすまし電話、契約確認を装う連絡への警戒と問い合わせ対応が必要。",
+      "exclude": "カード情報、銀行口座情報、顧客番号、ログインパスワードは漏えい対象ではない。4,748,927は情報レコード数であり、人数や独立攻撃件数と同一視しない。",
+      "action": "対象データの保有期間、退会後削除、連携停止、認証情報失効、偽連絡の監視、顧客周知、KARTE停止中の代替分析を確認。",
+      "sources": [
+        {
+          "label": "プレミアムウォーター｜11/27公式公表",
+          "url": "https://premium-water.co.jp/news/20261127-7998/"
+        }
+      ],
+      "change": "KARTE提供元の同一侵害に関する利用組織の公式公表を、件数単位・対象外・二次被害を分けて関連付け。",
+      "secondary": {
+        "status": "不正利用等の具体的な二次被害は11/27公表本文から確認できない。",
+        "date": "2026-11-27",
+        "checked": "2026-11-29",
+        "text": "不正利用等の具体的な二次被害は11/27公表本文から確認できない。"
+      },
+      "checked": "2026-11-29",
+      "updated": "2026-11-29",
+      "batch": "2026-11-29日次更新",
+      "evidence": "2026-11-29（JST）に被害組織の公式本文または公式PDFを確認。",
+      "changeType": "関連組織の確認結果",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "text": "KARTE提供元の同一侵害に関する利用組織の公式公表を、件数単位・対象外・二次被害を分けて関連付け。"
+        }
+      ],
+      "group": "KARTE関連"
+    },
+    {
+      "id": "inc-atgp-karte-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "atGP／KARTE",
+      "industry": "人材・就職支援",
+      "cat": [
+        "委託先",
+        "不正アクセス",
+        "情報漏えい"
+      ],
+      "status": "最大644人のランダム顧客識別子漏えい確認",
+      "info": "KARTEへの不正アクセスに関連し、最大644人分のランダムな顧客識別子の漏えいを確認。識別子はログインIDではなく、単体で個人特定やログインはできないと公表。",
+      "scope": "氏名、メールアドレス、電話番号、パスワードは識別子に紐付けられておらず、漏えいしていないことを確認。atGP側システムやサーバーへの攻撃も確認されていない。",
+      "impact": "識別子単体の直接影響は限定的だが、外部データとの突合可能性とSaaS連携データの最小化を点検する必要がある。",
+      "exclude": "ランダム識別子をログイン情報や個人情報一式と同一視しない。提供元侵害をatGPシステムへの直接侵入としない。",
+      "action": "外部SaaSへ渡す識別子の再識別可能性、ローテーション、連携権限、保存期間、退会者削除、契約終了時削除を確認。",
+      "sources": [
+        {
+          "label": "atGP｜公式お知らせ",
+          "url": "https://www.atgp.jp/info/111"
+        }
+      ],
+      "change": "KARTE提供元の同一侵害に関する利用組織の公式公表を、件数単位・対象外・二次被害を分けて関連付け。",
+      "secondary": {
+        "status": "不正利用等の二次被害は公式本文で確認されていない。",
+        "date": "2026-11-27",
+        "checked": "2026-11-29",
+        "text": "不正利用等の二次被害は公式本文で確認されていない。"
+      },
+      "checked": "2026-11-29",
+      "updated": "2026-11-29",
+      "batch": "2026-11-29日次更新",
+      "evidence": "2026-11-29（JST）に被害組織の公式本文または公式PDFを確認。",
+      "changeType": "関連組織の確認結果",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "text": "KARTE提供元の同一侵害に関する利用組織の公式公表を、件数単位・対象外・二次被害を分けて関連付け。"
+        }
+      ],
+      "group": "KARTE関連"
+    },
+    {
+      "id": "inc-mie-kodomo-nursery-karte-20261128",
+      "date": "2026-11-28",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-28",
+      "org": "三重県立子ども心身発達医療センター院内保育所／ルクミーフォト／KARTE",
+      "industry": "医療・保育・行政",
+      "cat": [
+        "委託先",
+        "不正アクセス",
+        "情報漏えい"
+      ],
+      "status": "最大9登録の保護者・児童情報漏えい確認",
+      "info": "院内保育所が利用するユニファの「ルクミーフォト」で、KARTEへの不正アクセスに関連し、保護者氏名・メールアドレス、児童の生年月日が最大9登録分漏えい。",
+      "scope": "三重県―運営受託者キッズコーポレーション―ユニファ―プレイドという委託・再委託先の連鎖。最大9は登録数で、人数と断定しない。",
+      "impact": "医療・保育の委託連鎖を通じた児童・保護者情報の漏えいであり、本人通知、問い合わせ、契約・再委託管理の点検が必要。",
+      "exclude": "最大9登録を9人または独立攻撃9件としない。センター本体システムへの直接侵入とは確認されていない。",
+      "action": "保育委託契約、再委託先、SaaS連携項目、児童情報の最小化、削除期限、通知経路、保育業務の代替手順を確認。",
+      "sources": [
+        {
+          "label": "三重県｜11/28公式公表",
+          "url": "https://www.pref.mie.lg.jp/TOPICS/m03628000010031.htm"
+        }
+      ],
+      "change": "KARTE提供元の同一侵害に関する利用組織の公式公表を、件数単位・対象外・二次被害を分けて関連付け。",
+      "secondary": {
+        "status": "不正利用等の二次被害は11/28公表時点で確認されていない。",
+        "date": "2026-11-28",
+        "checked": "2026-11-29",
+        "text": "不正利用等の二次被害は11/28公表時点で確認されていない。"
+      },
+      "checked": "2026-11-29",
+      "updated": "2026-11-29",
+      "batch": "2026-11-29日次更新",
+      "evidence": "2026-11-29（JST）に被害組織の公式本文または公式PDFを確認。",
+      "changeType": "関連組織の確認結果",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "text": "KARTE提供元の同一侵害に関する利用組織の公式公表を、件数単位・対象外・二次被害を分けて関連付け。"
+        }
+      ],
+      "group": "KARTE関連"
+    },
+    {
+      "id": "inc-matsuya-premiumwater-karte-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "松屋のウォーターサーバー利用顧客／プレミアムウォーター／KARTE",
+      "industry": "百貨店・宅配",
+      "cat": [
+        "委託先",
+        "不正アクセス",
+        "情報漏えい"
+      ],
+      "status": "プレミアムウォーター経由の顧客情報漏えい対象を確認",
+      "info": "松屋が紹介したウォーターサーバー利用顧客について、プレミアムウォーターのKARTE連携データ漏えい対象に含まれる可能性を公式公表。対象情報は氏名、生年月日、性別、メール、電話、郵便番号、都道府県までの住所。",
+      "scope": "松屋の対象件数は公表されていない。プレミアムウォーター公表4,748,927件の内数として扱う。",
+      "impact": "販売・紹介元にも問い合わせと顧客周知が波及する。委託先事故時の顧客特定、通知、窓口分担を確認する必要がある。",
+      "exclude": "松屋分をプレミアムウォーターの総件数へ加算しない。カード、銀行口座、顧客番号、ログインパスワードは対象外。",
+      "action": "紹介契約と通知責任、対象顧客特定、問い合わせ窓口、偽連絡監視、提供先・再委託先台帳を確認。",
+      "sources": [
+        {
+          "label": "松屋｜11/27公式公表",
+          "url": "https://www.matsuya.com/asakusa/notice/2026/1127/8424-2/"
+        }
+      ],
+      "change": "KARTE提供元の同一侵害に関する利用組織の公式公表を、件数単位・対象外・二次被害を分けて関連付け。",
+      "secondary": {
+        "status": "不正利用等の具体的な二次被害は11/27公表本文から確認できない。",
+        "date": "2026-11-27",
+        "checked": "2026-11-29",
+        "text": "不正利用等の具体的な二次被害は11/27公表本文から確認できない。"
+      },
+      "checked": "2026-11-29",
+      "updated": "2026-11-29",
+      "batch": "2026-11-29日次更新",
+      "evidence": "2026-11-29（JST）に被害組織の公式本文または公式PDFを確認。",
+      "changeType": "関連組織の確認結果",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "text": "KARTE提供元の同一侵害に関する利用組織の公式公表を、件数単位・対象外・二次被害を分けて関連付け。"
+        }
+      ],
+      "group": "KARTE関連"
     }
   ],
   "caseLinks": {
@@ -44308,6 +44967,295 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "P06",
         "P05"
       ]
+    },
+    "inc-kufu-retail-leaders-20261126": {
+      "techs": [
+        "public",
+        "outage"
+      ],
+      "checks": [
+        "ck-public",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "ir": "outage",
+      "notice": "outage",
+      "basis": "公式公表に基づく不正アクセスとサービス停止。",
+      "entry": "未公表・調査中",
+      "weakness": "個別公表の範囲外は未確認",
+      "actor": "確認情報なし",
+      "responsePatterns": [
+        "P02",
+        "P05"
+      ]
+    },
+    "inc-osaka-anpic-arara-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "basis": "公式公表に基づく供給連鎖・委託先関係。関連付けは利用組織への直接侵入や同一原因の推定ではない。",
+      "entry": "委託先・外部サービス側の事案",
+      "weakness": "個別公表の範囲外は未確認",
+      "actor": "確認情報なし",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-kagoshima-anpic-arara-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "basis": "公式公表に基づく供給連鎖・委託先関係。関連付けは利用組織への直接侵入や同一原因の推定ではない。",
+      "entry": "委託先・外部サービス側の事案",
+      "weakness": "個別公表の範囲外は未確認",
+      "actor": "確認情報なし",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-kanda-karte-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "basis": "公式公表に基づく供給連鎖・委託先関係。関連付けは利用組織への直接侵入や同一原因の推定ではない。",
+      "entry": "委託先・外部サービス側の事案",
+      "weakness": "個別公表の範囲外は未確認",
+      "actor": "確認情報なし",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-sms-karte-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "basis": "公式公表に基づく供給連鎖・委託先関係。関連付けは利用組織への直接侵入や同一原因の推定ではない。",
+      "entry": "委託先・外部サービス側の事案",
+      "weakness": "個別公表の範囲外は未確認",
+      "actor": "確認情報なし",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-softbankhawks-karte-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "basis": "公式公表に基づく供給連鎖・委託先関係。関連付けは利用組織への直接侵入や同一原因の推定ではない。",
+      "entry": "委託先・外部サービス側の事案",
+      "weakness": "個別公表の範囲外は未確認",
+      "actor": "確認情報なし",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-classico-karte-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "basis": "公式公表に基づく供給連鎖・委託先関係。関連付けは利用組織への直接侵入や同一原因の推定ではない。",
+      "entry": "委託先・外部サービス側の事案",
+      "weakness": "個別公表の範囲外は未確認",
+      "actor": "確認情報なし",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-shueisha-jumpcs-karte-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "basis": "公式公表に基づく供給連鎖・委託先関係。関連付けは利用組織への直接侵入や同一原因の推定ではない。",
+      "entry": "委託先・外部サービス側の事案",
+      "weakness": "個別公表の範囲外は未確認",
+      "actor": "確認情報なし",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-peach-karte-20261126": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "basis": "公式公表に基づく供給連鎖・委託先関係。関連付けは利用組織への直接侵入や同一原因の推定ではない。",
+      "entry": "委託先・外部サービス側の事案",
+      "weakness": "個別公表の範囲外は未確認",
+      "actor": "確認情報なし",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-newbalance-karte-20261126": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "basis": "公式公表に基づく供給連鎖・委託先関係。関連付けは利用組織への直接侵入や同一原因の推定ではない。",
+      "entry": "委託先・外部サービス側の事案",
+      "weakness": "個別公表の範囲外は未確認",
+      "actor": "確認情報なし",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-shimamura-karte-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "notice": "supplier",
+      "ir": "supplier"
+    },
+    "inc-premiumwater-karte-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "notice": "supplier",
+      "ir": "supplier"
+    },
+    "inc-atgp-karte-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "notice": "supplier",
+      "ir": "supplier"
+    },
+    "inc-mie-kodomo-nursery-karte-20261128": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "notice": "supplier",
+      "ir": "supplier"
+    },
+    "inc-matsuya-premiumwater-karte-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp",
+        "ck-command"
+      ],
+      "notice": "supplier",
+      "ir": "supplier"
     }
   },
   "techniques": [
@@ -51334,6 +52282,176 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
           "note": "公式・公的本文に基づき追加。"
         }
       ]
+    },
+    {
+      "id": "v-myna-app-cve-2026-130398-400",
+      "product": "マイナアプリ（旧マイナポータルアプリ）Android／iOS",
+      "title": "CVE-2026-130398・130399・130400：不正リンクによる外部誘導と情報窃取の可能性",
+      "identifiers": [
+        "JVN#19729125",
+        "CVE-2026-130398",
+        "CVE-2026-130399",
+        "CVE-2026-130400"
+      ],
+      "published": "2026-11-27",
+      "sourceUpdated": "2026-11-27",
+      "exploitation": "JVN本文に実悪用確認の記載なし",
+      "exploitationTone": "amber",
+      "priority": "Android／iOSの対象版を区別し、各ストアの最新版へ更新",
+      "conditions": "CVE-2026-130398はAndroid/iOS 2026.8.0未満、130399はAndroid 2026.11.0未満、130400はiOS 2026.11.0未満。ユーザーが不正リンクをクリックする条件。",
+      "impact": "任意サイトへ誘導され、フィッシングやマイナンバーカード情報を窃取される可能性。",
+      "fix": "開発者提供の最新版へ更新。MDM管理端末はOS系列・ストア配信状況を分けて確認。",
+      "investigation": "対象版、配布状況、不審リンク経由の起動、関連ブラウザ履歴・認証イベントを確認。",
+      "bcp": "本人確認・行政手続用アプリが更新できない場合のWeb・窓口等の代替手段を確認。",
+      "tech": "phishing",
+      "check": "ck-identity",
+      "sources": [
+        {
+          "label": "JVN#19729125",
+          "url": "https://jvn.jp/jp/JVN19729125/index.html"
+        }
+      ],
+      "sourceNote": "JVN本文を2026-11-28 JSTに確認。OS別対象版とユーザー操作条件を区別。",
+      "change": "日次公式ソース調査で新規掲載。",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "changeType": "新規掲載",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "type": "新規掲載",
+          "note": "JVN本文に基づきOS系列・対象版・成立条件を分離して追加。"
+        }
+      ]
+    },
+    {
+      "id": "v-espocrm-cve-2026-105831",
+      "product": "EspoCRM",
+      "title": "CVE-2026-105831：公開フォームを介するクロスサイトスクリプティング",
+      "identifiers": [
+        "JVN#36592422",
+        "CVE-2026-105831"
+      ],
+      "published": "2026-11-27",
+      "sourceUpdated": "2026-11-27",
+      "exploitation": "JVN本文に実悪用確認の記載なし",
+      "exploitationTone": "amber",
+      "priority": "EspoCRM 10.0.5以前の利用有無と公開フォーム構成を確認",
+      "conditions": "EspoCRM 10.0.5以前。公開されたLead Capture等の入力経路と閲覧・表示条件は環境依存。",
+      "impact": "クロスサイトスクリプティングにより、利用者のブラウザ上で不正な処理が実行される可能性。",
+      "fix": "10.0.6以降の修正版へ更新。公開フォームとCSP設定を合わせて確認。",
+      "investigation": "対象版、公開フォーム、CSP、管理画面・Webアクセスログ、不審入力を確認。",
+      "bcp": "CRM停止・更新時の顧客問い合わせ受付、営業・窓口業務の代替を準備。",
+      "tech": "public",
+      "check": "ck-public",
+      "sources": [
+        {
+          "label": "JVN#36592422",
+          "url": "https://jvn.jp/jp/JVN36592422/index.html"
+        }
+      ],
+      "sourceNote": "JVN本文を2026-11-28 JSTに確認。実悪用は未確認。",
+      "change": "日次公式ソース調査で新規掲載。",
+      "checked": "2026-11-28",
+      "updated": "2026-11-28",
+      "changeType": "新規掲載",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "type": "新規掲載",
+          "note": "JVN本文に基づき対象版・修正版・成立条件を追加。"
+        }
+      ]
+    },
+    {
+      "id": "v-geoserver-cve-2026-120705-129243",
+      "product": "OSGeo GeoServer",
+      "title": "CVE-2026-120705・CVE-2026-129243：ファイル読取／認可回避、関連脆弱性との連鎖",
+      "identifiers": [
+        "CVE-2026-120705",
+        "CVE-2026-129243"
+      ],
+      "published": "2026-11-23",
+      "sourceUpdated": "2026-11-27",
+      "exploitation": "CISA KEVが2026-11-27に実悪用確認として追加。ランサムウェア利用は不明。",
+      "exploitationTone": "red",
+      "priority": "GeoServerの利用有無と外部到達性を直ちに確認し、修正版へ更新",
+      "conditions": "CVE-2026-120705は未認証のWFS GetFeatureById等を介したXMLインジェクションでローカルファイル読取やHTTP取得が可能。CVE-2026-129243はサービス認可回避で、関連CVEとの連鎖により未認証RCEへ至り得る。",
+      "impact": "設定・認証情報等の読取、内部到達先へのアクセス、認可回避、脆弱性連鎖時の任意コード実行。地理情報公開・研究・施設管理サービスの停止につながる可能性。",
+      "fix": "GeoServer 3.0.2、2.28.6、2.27.7以降へ更新。公式アドバイザリで利用系列と関連CVEを確認。",
+      "investigation": "更新前にWeb/WFSアクセスログ、異常なGetFeatureById/XML入力、外向き通信、機微ファイル参照、プロセス生成、設定変更を保全・確認。",
+      "bcp": "GIS・地理情報公開を一時制限する場合、静的地図・代替窓口・研究／施設業務の優先順位、更新・切戻し、再開条件を準備。",
+      "tech": "public",
+      "check": "ck-public",
+      "sources": [
+        {
+          "label": "GeoServer｜11/23 CVE update",
+          "url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html"
+        },
+        {
+          "label": "CISA｜Known Exploited Vulnerabilities Catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "sourceNote": "GeoServer公式アドバイザリとCISA KEVを2026-11-29 JSTに確認。実悪用、対象版、修正版、連鎖条件を区別。",
+      "change": "CISA KEV追加とベンダー修正版を確認し、2件をGeoServerの一連の重点テーマとして追加。",
+      "checked": "2026-11-29",
+      "updated": "2026-11-29",
+      "changeType": "新規掲載",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "新規掲載",
+          "note": "CISA KEVとGeoServer公式本文に基づき追加。"
+        }
+      ]
+    },
+    {
+      "id": "v-drupal-cve-2026-136716",
+      "product": "Drupal Core",
+      "title": "CVE-2026-136716／SA-CORE-2026-019：未完了・異常なインストール状態でのサイト乗っ取り",
+      "identifiers": [
+        "CVE-2026-136716",
+        "SA-CORE-2026-019"
+      ],
+      "published": "2026-11-18",
+      "sourceUpdated": "2026-11-27",
+      "exploitation": "Drupalが実悪用を警告し、CISA KEVが2026-11-27に追加。",
+      "exploitationTone": "red",
+      "priority": "対象版かつ/core/install.phpへ到達可能、または11/18以降に公開されていたサイトを最優先",
+      "conditions": "Drupal Core <10.6.23、11.0.0以上11.3.23未満、11.4.0以上11.4.14未満。インストーラーが適切に保護済みのサイトは本脆弱性の影響を受けない。未完了・異常なインストール状態と遠隔到達可能なinstall.phpが成立条件。",
+      "impact": "未認証攻撃者によるサイト乗っ取り、管理者追加、コンテンツ改変、セッション悪用につながる可能性。",
+      "fix": "Drupal 10.6.23、11.3.23、11.4.14以降へ更新し、/core/install.phpへの到達とインストール状態を確認。",
+      "investigation": "11月18日以降に/core/install.phpが公開されていた場合は遮断し、user 1、追加管理者、アクティブセッション、アクセス／監査ログ、設定・コンテンツ改変を調査。",
+      "bcp": "広報・大学・入試サイト等を停止／制限する場合、静的告知、DNS・代替サイト、更新・切戻し、侵害調査後の再開条件を準備。",
+      "tech": "public",
+      "check": "ck-public",
+      "sources": [
+        {
+          "label": "Drupal｜SA-CORE-2026-019",
+          "url": "https://www.drupal.org/sa-core-2026-019"
+        },
+        {
+          "label": "Drupal｜CVE-2026-136716 follow-up",
+          "url": "https://www.drupal.org/node/3641220"
+        },
+        {
+          "label": "CISA｜Known Exploited Vulnerabilities Catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "sourceNote": "Drupal公式勧告・追跡情報とCISA KEVを2026-11-29 JSTに確認。通常の稼働サイト全てが同条件ではない。",
+      "change": "実悪用とKEV追加を確認し、対象版・インストーラー公開条件・侵害調査を追加。",
+      "checked": "2026-11-29",
+      "updated": "2026-11-29",
+      "changeType": "新規掲載",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "type": "新規掲載",
+          "note": "Drupal公式とCISA KEVに基づき追加。"
+        }
+      ]
     }
   ],
   "actors": [
@@ -53564,43 +54682,31 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
   "updateHighlights": [
     {
       "kind": "incident",
-      "id": "inc-thinca-internal-20261126"
+      "id": "inc-shimamura-karte-20261127"
     },
     {
       "kind": "incident",
-      "id": "inc-eneos-app-20261125"
+      "id": "inc-premiumwater-karte-20261127"
     },
     {
       "kind": "incident",
-      "id": "inc-create-webdownload-20261125"
+      "id": "inc-atgp-karte-20261127"
     },
     {
       "kind": "incident",
-      "id": "inc-satudora-cloud-exposure-20261125"
+      "id": "inc-mie-kodomo-nursery-karte-20261128"
     },
     {
       "kind": "incident",
-      "id": "inc-stepgolf-20261107"
-    },
-    {
-      "kind": "incident",
-      "id": "inc-mie-anpic-arara-20261126"
-    },
-    {
-      "kind": "incident",
-      "id": "inc-mec-karte-20261126"
-    },
-    {
-      "kind": "incident",
-      "id": "inc-palsystem-sagawa-20261126"
+      "id": "inc-matsuya-premiumwater-karte-20261127"
     },
     {
       "kind": "vuln",
-      "id": "v-basercms-20261126"
+      "id": "v-geoserver-cve-2026-120705-129243"
     },
     {
       "kind": "vuln",
-      "id": "v-tokyo-fire-app-cve-2026-133530"
+      "id": "v-drupal-cve-2026-136716"
     }
   ],
   "actorTimeline": [
