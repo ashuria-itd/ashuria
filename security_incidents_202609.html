@@ -198,26 +198,26 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 {
   "meta": {
     "schemaVersion": "1.0",
-    "version": "1.0.62",
+    "version": "1.0.63",
     "title": "セキュリティインテリジェンスハブ",
-    "compiledDate": "2026-11-29",
-    "incidentSnapshotDate": "2026-11-29",
+    "compiledDate": "2026-11-30",
+    "incidentSnapshotDate": "2026-11-30",
     "technicalReviewed": "2026-10-25",
     "timezone": "Asia/Tokyo",
-    "incidentSource": "v1.0.61の665事例・全IDを保持。KARTE同一侵害の関連組織5項目を追加。",
-    "coverage": "2026-11-28 06:57 JST以降から2026-11-29 07:00 JSTまでを主対象に、直近7日・30日と追跡対象を後追い。大学・教育、委託先・SaaS波及、京王・GSSを照合。",
-    "vulnerabilityCoverage": "既存128テーマを保持。JVN/JPCERT、CISA KEV、GeoServer、Drupal、Chrome、Mozilla、Ubuntu、Debian、Red Hat、AWS等を独立確認し、GeoServerとDrupalを追加。",
-    "verification": "665事例・128テーマ・16アクター・28動向の既存ID維持を基準に、670事例・130テーマ・16アクター・28動向へ更新。JSON・ID・参照・JavaScript・単一HTML・ZIPを検証。実ブラウザー確認範囲は完了報告に記載。",
+    "incidentSource": "v1.0.62の670事例・全IDを保持。独立3事案を追加。",
+    "coverage": "2026-11-29 07:01 JST～2026-11-30 07:00 JSTを主対象に、直近7日・30日、大学・委託先・追跡対象を照合。",
+    "vulnerabilityCoverage": "既存130テーマを保持。主要公式ソースを独立確認し、ChromeOS LTS-150を続報更新。",
+    "verification": "670事例・130テーマ・16アクター・28動向を基準に、673事例・130テーマ・16アクター・28動向へ更新。JSON・ID・参照・JavaScript・単一HTML・ZIPを検証。実ブラウザー確認範囲は完了報告に記載。",
     "reconciliation": {
       "newerRows": 180,
       "olderBiRows": 155,
       "preservedIds": 345,
       "addedAgainstBi": 28,
-      "previousRows": 665,
-      "addedThisUpdate": 5,
+      "previousRows": 670,
+      "addedThisUpdate": 3,
       "updatedThisUpdate": 0,
-      "currentRows": 670,
-      "associationThisUpdate": 5,
+      "currentRows": 673,
+      "associationThisUpdate": 0,
       "referenceFixesThisUpdate": 0
     },
     "changelog": [
@@ -534,6 +534,11 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "date": "2026-11-29",
         "version": "1.0.62",
         "text": "KARTE同一侵害の関連組織5項目（しまむら、プレミアムウォーター、atGP、三重県院内保育所、松屋）を公式公表に基づき追加。GeoServerとDrupal Coreの実悪用・CISA KEV追加を2テーマとして反映。670事例・130脆弱性・16アクター・28動向。"
+      },
+      {
+        "date": "2026-11-30",
+        "version": "1.0.63",
+        "text": "ロリポップ／GMOペパボ、ZOZO自社環境、MINKABUの独立3事案を追加。ChromeOS LTS-150を更新。673事例・130脆弱性・16アクター・28動向。"
       }
     ],
     "playbookReviewed": "2026-11-06",
@@ -31436,6 +31441,145 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         }
       ],
       "group": "KARTE関連"
+    },
+    {
+      "id": "inc-gmo-pepabo-lolipop-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "GMOペパボ／ロリポップ！レンタルサーバー等",
+      "industry": "IT・ホスティング",
+      "cat": [
+        "不正アクセス",
+        "情報漏えい",
+        "認証情報",
+        "委託先"
+      ],
+      "status": "顧客情報516,564件と平文パスワードの漏えい確認・影響調査継続",
+      "info": "11月24日に内部システムへの不正アクセスを検知。データ分析基盤を経由して顧客情報が持ち出された。氏名、郵便番号、都道府県、メールアドレス、生年月日等516,564件が対象。",
+      "scope": "FTP・WebDAV初期パスワード8,322件、ユーザー専用ページ初期パスワード4,170件、Basic認証ID・パスワード105,608件の漏えいを確認。いずれも平文保存。過去の退会者で本来削除対象のデータ残存も判明。",
+      "impact": "Web改ざん、非公開領域閲覧、認証情報使い回し、フィッシングのリスク。11月25日に対象パスワードをリセットしたが、サーバー上のWebファイル・メールデータへの影響は調査中。",
+      "exclude": "クレジットカード・銀行口座、市区町村以下の住所は対象外。利用者が変更したFTP・管理画面パスワードは対象外。リセット完了をサイト・メールデータの安全確認完了と同一視しない。",
+      "action": "対象通知、FTP/WebDAV/Basic認証と使い回しパスワードの変更、アクセス・更新ログ保全、不審ファイル・管理者・転送設定確認、外部バックアップ、DNSと代替公開手順を確認。",
+      "sources": [
+        {
+          "label": "GMOペパボ｜11/27公式公表",
+          "url": "https://pepabo.com/news/information/202611271430/"
+        },
+        {
+          "label": "ロリポップ｜公式Q&A",
+          "url": "https://lolipop.jp/info/news/8279/"
+        }
+      ],
+      "secondary": {
+        "status": "公表時点で不正利用・二次被害未確認",
+        "date": "2026-11-27",
+        "checked": "2026-11-30",
+        "text": "不正ログイン、個人情報の不正利用、公開は公表時点で確認されていない。影響調査と監視を継続。"
+      },
+      "change": "内部システム・データ分析基盤侵害、平文認証情報、対象外、リセット済みと調査中範囲を分けて新規掲載。",
+      "checked": "2026-11-30",
+      "updated": "2026-11-30",
+      "batch": "2026-11-30日次更新",
+      "changeType": "新規掲載",
+      "evidence": "2026-11-30 JSTにGMOペパボ・ロリポップ公式本文とQ&Aを確認。",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "text": "公式公表とQ&Aに基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-zozo-system-breach-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "ZOZO／ZOZOTOWN・WEAR by ZOZO（自社環境）",
+      "industry": "EC・アパレル",
+      "cat": [
+        "不正アクセス",
+        "脆弱性悪用",
+        "情報漏えい",
+        "クラウド認証情報"
+      ],
+      "status": "本番1人の漏えい確認、開発・検証環境等は最大約639.8万人相当のおそれ",
+      "info": "10月21日に異常を検知。認証制限下の開発環境の脆弱性を悪用され、管理ページからクラウド認証情報を取得され、本番クラウドと自社DBへ横展開。WEAR検証環境にも不正アクセス。",
+      "scope": "確定漏えいは本番DBの1人。漏えいのおそれはギフト画像最大約45.6万人、ZOZOTOWN開発環境最大約594万人、WEAR検証環境最大2,020人。各範囲は合算せず、退会者を含む。",
+      "impact": "開発・検証環境から本番認証情報へ進む経路と、過去の本番複製・画像保存が被害を拡大。ギフト画像作成を10月30日から停止。",
+      "exclude": "カード、口座、パスワードは対象外。マスク済み情報は単独で個人特定不能と公表するが、他情報との照合可能性がある。KARTE事案とは別の自社環境侵害。",
+      "action": "開発・検証への本番データ複製、マスキングの再識別性、シークレット管理・権限、外向き通信、退会者削除、画像保存期間、サービス停止時の代替を点検。",
+      "sources": [
+        {
+          "label": "ZOZO｜11/27公式公表",
+          "url": "https://corp.zozo.com/information/20261127-029115/"
+        }
+      ],
+      "secondary": {
+        "status": "公表時点で二次被害未確認",
+        "date": "2026-11-27",
+        "checked": "2026-11-30",
+        "text": "本件に起因する二次被害は公表時点で確認されていない。"
+      },
+      "change": "KARTE関連とは別事案として、確定漏えいと漏えいのおそれ、環境別件数、認証情報横展開を分離して掲載。",
+      "checked": "2026-11-30",
+      "updated": "2026-11-30",
+      "batch": "2026-11-30日次更新",
+      "changeType": "新規掲載",
+      "evidence": "2026-11-30 JSTにZOZO公式本文を確認。",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "text": "公式公表に基づき自社環境侵害をKARTE関連とは別IDで追加。"
+        }
+      ]
+    },
+    {
+      "id": "inc-minkabu-assetplanner-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "ミンカブ・ジ・インフォノイド／MINKABU・みんかぶアセットプランナー",
+      "industry": "金融情報・IT",
+      "cat": [
+        "不正アクセス",
+        "情報漏えいの可能性",
+        "サービス停止"
+      ],
+      "status": "メール約153,000件・口座連携先と金額約19,000件の漏えい可能性、機能停止",
+      "info": "11月25日に不正利用を確認。両サービスへの不正アクセスにより、メールアドレス約153,000件と、アセプラの金融機関等の口座連携先・金額とみられる情報約19,000件が漏えいした可能性。",
+      "scope": "件数は確認できた記録に基づき重複を含む可能性。11月26日からアセプラの該当機能を停止し、認証基盤の問題を含めて調査。",
+      "impact": "メールアドレスと資産情報の紐付けにより、資産額に応じた投資勧誘、金融機関を装うフィッシング・詐欺の標的化リスク。",
+      "exclude": "金融機関口座のログインID・パスワードは非保有。今回の情報だけで不正出金・不正取引に直接つながるとは確認されていない。パスワード漏えい痕跡も公表時点で未確認。",
+      "action": "対象通知、金融機関を装う連絡の監視、認証イベント確認、資産情報の最小化、再開条件、金融データ連携停止時の代替運用を確認。",
+      "sources": [
+        {
+          "label": "ミンカブ｜11/27公式PDF",
+          "url": "https://tdnet-pdf.kabutan.jp/20261127/140120261127587952.pdf"
+        },
+        {
+          "label": "みんかぶ｜公式お知らせ",
+          "url": "https://minkabu.jp/announcement"
+        }
+      ],
+      "secondary": {
+        "status": "注意喚起のみ・被害確認なし",
+        "date": "2026-11-27",
+        "checked": "2026-11-30",
+        "text": "不正出金・不正取引や詐欺被害の確認ではなく、悪用のおそれとして注意喚起。"
+      },
+      "change": "口座連携先・金額情報と金融機関認証情報を区別し、重複可能性・停止中・詐欺リスクを新規掲載。",
+      "checked": "2026-11-30",
+      "updated": "2026-11-30",
+      "batch": "2026-11-30日次更新",
+      "changeType": "新規掲載",
+      "evidence": "2026-11-30 JSTに公式PDFと公式お知らせ本文を確認。",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "text": "公式PDF・公式お知らせに基づき新規掲載。"
+        }
+      ]
     }
   ],
   "caseLinks": {
@@ -45256,6 +45400,50 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       ],
       "notice": "supplier",
       "ir": "supplier"
+    },
+    "inc-gmo-pepabo-lolipop-20261127": {
+      "techs": [
+        "supplier",
+        "identity",
+        "public"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-identity",
+        "ck-public",
+        "ck-backup",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "web"
+    },
+    "inc-zozo-system-breach-20261127": {
+      "techs": [
+        "public",
+        "identity",
+        "sharing"
+      ],
+      "checks": [
+        "ck-public",
+        "ck-identity",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "web"
+    },
+    "inc-minkabu-assetplanner-20261127": {
+      "techs": [
+        "identity",
+        "phishing"
+      ],
+      "checks": [
+        "ck-identity",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "phishing"
     }
   },
   "techniques": [
@@ -48968,22 +49156,43 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
     {
       "id": "v-chromeos-lts-202610",
       "product": "ChromeOS LTS-150",
-      "title": "ChromeOS長期サポート系列：10/26のセキュリティ修正を確認",
+      "title": "ChromeOS LTS-150 150.0.7871.290：Critical 2件・High複数を含む選択修正",
       "identifiers": [
-        "CVE-2026-113279",
-        "CVE-2026-113271",
-        "CVE-2026-110922"
+        "CVE-2026-87626",
+        "CVE-2026-121135",
+        "CVE-2026-103627",
+        "CVE-2026-131023",
+        "CVE-2026-126921",
+        "CVE-2026-126890",
+        "CVE-2026-126886",
+        "CVE-2026-126852",
+        "CVE-2026-126892",
+        "CVE-2026-125350",
+        "CVE-2026-126840",
+        "CVE-2026-126854",
+        "CVE-2026-131101",
+        "CVE-2026-130952",
+        "CVE-2026-126913",
+        "CVE-2026-91731",
+        "CVE-2026-93385",
+        "CVE-2026-106393",
+        "CVE-2026-121184",
+        "CVE-2026-126885",
+        "CVE-2026-126911",
+        "CVE-2026-76030",
+        "CVE-2026-76028",
+        "CVE-2026-126895"
       ],
       "published": "2026-10-26",
-      "sourceUpdated": "2026-10-26",
-      "checked": "2026-10-28",
-      "updated": "2026-10-28",
-      "changeType": "未掲載補完",
-      "change": "ChromeOS長期サポート系列：10/26のセキュリティ修正を確認。公式公表と利用条件を照合して補完。",
-      "priority": "利用の有無と影響条件を確認し、対象環境で対策を判断",
-      "conditions": "ChromeOSのLTS-150採用端末。代表CVEのみ表示し、修正全件は公式記事を参照。通常Stable・LTC・LTSは別の配信系列。",
-      "impact": "メモリ破損や解放後使用を含む修正。Chromeブラウザだけの版を確認しても、OSの更新完了とは限らない。",
-      "fix": "LTS-150は150.0.7871.287／Platform 16700.68.0への配信を確認。別系列へこの番号を適用せず、管理ポリシー・端末の対象配信と再起動を確認。",
+      "sourceUpdated": "2026-11-27",
+      "checked": "2026-11-30",
+      "updated": "2026-11-30",
+      "changeType": "続報更新",
+      "change": "11/27 LTS-150更新でCritical 2件・High複数を含む選択修正と配信版を更新。",
+      "priority": "LTS-150採用端末の150.0.7871.290配信・適用状況を優先確認",
+      "conditions": "ChromeOS／ChromeOS FlexのLTS-150採用端末。通常Stable・LTC・LTSは別系列で、段階配信。",
+      "impact": "ServiceWorker・CSSのCriticalな解放後使用、複数のHighメモリ安全性・認可不備・情報漏えい等。",
+      "fix": "LTS-150 150.0.7871.290（Platform 16700.71.0）へ更新。管理コンソールの配信設定と端末上の実適用・再起動を確認。",
       "investigation": "端末台帳・自動更新期限・更新保留・固定チャネル設定を確認。管理コンソールの配信と端末上の適用済み版を照合。",
       "bcp": "授業・試験前の再起動計画と予備端末を用意し、LMS・オンライン試験・無線接続を検証。",
       "tech": "public",
@@ -48992,16 +49201,33 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       "exploitationTone": "amber",
       "sources": [
         {
-          "label": "Google｜10/26 LTS更新を含む月次公表",
-          "url": "https://chromereleases.googleblog.com/2026/10/"
+          "label": "Google｜11/27 ChromeOS LTS-150更新",
+          "url": "https://chromereleases.googleblog.com/2026/11/"
         }
       ],
-      "sourceNote": "2026-10-28（JST）に公的機関・提供元の公開本文または検索取得本文を照合。未確認のCVE・修正版・悪用状況は補っていない。",
+      "sourceNote": "Google公式本文を2026-11-30 JSTに確認。LTS系列・段階配信・選択修正を通常Stableと区別。",
       "history": [
         {
           "date": "2026-10-28",
           "type": "未掲載補完",
           "note": "ChromeOS長期サポート系列：10/26のセキュリティ修正を確認"
+        },
+        {
+          "date": "2026-11-30",
+          "type": "続報更新",
+          "note": "LTS-150 150.0.7871.290と選択修正を反映。",
+          "previous": {
+            "title": "ChromeOS長期サポート系列：10/26のセキュリティ修正を確認",
+            "identifiers": [
+              "CVE-2026-113279",
+              "CVE-2026-113271",
+              "CVE-2026-110922"
+            ],
+            "sourceUpdated": "2026-10-26",
+            "fix": "LTS-150は150.0.7871.287／Platform 16700.68.0への配信を確認。別系列へこの番号を適用せず、管理ポリシー・端末の対象配信と再起動を確認。",
+            "checked": "2026-10-28",
+            "updated": "2026-10-28"
+          }
         }
       ]
     },
@@ -54682,31 +54908,19 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
   "updateHighlights": [
     {
       "kind": "incident",
-      "id": "inc-shimamura-karte-20261127"
+      "id": "inc-gmo-pepabo-lolipop-20261127"
     },
     {
       "kind": "incident",
-      "id": "inc-premiumwater-karte-20261127"
+      "id": "inc-zozo-system-breach-20261127"
     },
     {
       "kind": "incident",
-      "id": "inc-atgp-karte-20261127"
-    },
-    {
-      "kind": "incident",
-      "id": "inc-mie-kodomo-nursery-karte-20261128"
-    },
-    {
-      "kind": "incident",
-      "id": "inc-matsuya-premiumwater-karte-20261127"
+      "id": "inc-minkabu-assetplanner-20261127"
     },
     {
       "kind": "vuln",
-      "id": "v-geoserver-cve-2026-120705-129243"
-    },
-    {
-      "kind": "vuln",
-      "id": "v-drupal-cve-2026-136716"
+      "id": "v-chromeos-lts-202610"
     }
   ],
   "actorTimeline": [
