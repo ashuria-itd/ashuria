@@ -151,6 +151,16 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 .bi-timeline-details{margin-top:10px}.bi-timeline-details summary{cursor:pointer;font-size:12px;color:var(--teal);font-weight:650}.bi-legacy{border:1px solid var(--line);border-radius:12px;background:white;margin:15px 0}.bi-legacy>summary{display:flex;justify-content:space-between;gap:12px;align-items:center;cursor:pointer;padding:16px 20px;list-style:none}.bi-legacy>summary::-webkit-details-marker{display:none}.bi-legacy>summary:after{content:'＋';font-size:22px;color:var(--teal)}.bi-legacy[open]>summary:after{content:'−'}.bi-legacy-content{padding:0 16px 18px;display:grid;gap:16px}.bi-legacy-content>.card{box-shadow:none}.bi-legacy-content .grid.two{gap:16px}
 @media(max-width:1000px){.bi-control-grid{grid-template-columns:1fr 1fr}.bi-main-grid{grid-template-columns:1fr!important}}
 @media(max-width:620px){.bi-control-grid{grid-template-columns:1fr;padding:10px}.bi-primary-card{padding:14px}.bi-legacy>summary{flex-wrap:wrap}.bi-legacy>summary .fine{flex-basis:100%}.bi-stack-layout{height:230px}.bi-stack-track{height:175px}}
+
+/* v2 dashboard layout */
+.hub-sidebar{position:fixed;left:0;top:78px;bottom:0;width:228px;display:flex;flex-direction:column;align-items:stretch;gap:3px;overflow:auto;background:#142b41;color:#dce7ee;padding:16px 12px;z-index:19;max-width:none;margin:0;border:0}.hub-sidebar .nav-btn{display:block;text-align:left;white-space:normal;border:0;border-radius:7px;padding:9px 12px;color:#e0eaf0;background:transparent;font-size:13px;line-height:1.5}.hub-sidebar .nav-btn:hover,.hub-sidebar .nav-btn[aria-current=page]{background:#254b61;color:#fff}.hub-sidebar .nav-btn[aria-current=page]{box-shadow:inset 3px 0 #5eead4}.side-label{font-size:10px;color:#9fb8c9;letter-spacing:.06em;padding:13px 12px 3px}.side-foot{font-size:11px;color:#9fb8c9;padding:16px 12px;margin-top:auto}.top-inner{max-width:none;min-height:78px}.top{background:white}.hub-sidebar~main,.hub-sidebar~footer,.hub-sidebar~.stale-banner{margin-left:228px;max-width:none}.update-row{grid-template-columns:minmax(150px,190px) minmax(0,1fr) auto}.hub-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 16px}.hub-stat{background:white;border:1px solid var(--line);border-radius:10px;text-align:left;padding:16px;color:var(--ink)}.hub-stat span{display:block;font-size:12px;color:var(--muted)}.hub-stat strong{display:block;font-size:30px;color:var(--teal);line-height:1.5}.hub-quick{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}.impact-table td{vertical-align:top;min-width:120px}.impact-table select,.impact-table input{width:100%;min-width:120px;border:1px solid var(--line);border-radius:5px;padding:5px}.impact-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.impact-controls input{max-width:100%}.impact-table td:nth-child(3){min-width:210px}.impact-table td:nth-child(4){min-width:180px}
+@media(max-width:900px){.hub-sidebar{position:sticky;top:78px;width:100%;height:auto;bottom:auto;flex-direction:row;overflow-x:auto;padding:7px;gap:4px}.hub-sidebar .nav-btn{white-space:nowrap;flex-shrink:0}.side-label,.side-foot{display:none}.hub-sidebar~main,.hub-sidebar~footer,.hub-sidebar~.stale-banner{margin-left:0}.hub-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.update-row{grid-template-columns:1fr}.top-inner{min-height:64px}.hub-sidebar{top:64px}.hub-quick{align-items:start;flex-direction:column}}@media print{.hub-sidebar{display:none!important}.hub-sidebar~main{margin-left:0}.impact-controls{display:none!important}}
+
+/* v2 dashboard refinement — home only */
+#view-home .dash-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:4px 0 20px}#view-home .dash-head h1{font-size:30px;letter-spacing:-.045em;margin:3px 0 0;color:#142b41}#view-home .dash-date{font-size:12px;color:#61758a;white-space:nowrap}#view-home .dash-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:16px;align-items:stretch}#view-home .dash-panel{background:#fff;border:1px solid #e0e7ed;border-radius:14px;padding:20px;min-width:0;box-shadow:0 3px 14px #142b4108}#view-home .dash-panel h2{font-size:16px;margin:0;color:#142b41;letter-spacing:-.02em}#view-home .dash-panel-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}#view-home .dash-metric{display:flex;align-items:baseline;gap:10px;margin:8px 0 0}#view-home .dash-metric strong{font-size:38px;line-height:1.2;color:#142b41;font-variant-numeric:tabular-nums;letter-spacing:-.05em}#view-home .dash-metric span{font-size:12px;color:#61758a}#view-home .dash-chart{display:block;width:100%;height:auto;margin-top:8px}#view-home .dash-chart text{font-size:11px;fill:#61758a;font-family:inherit}#view-home .dash-chart rect:hover{fill:#164e63}#view-home .dash-watch{display:grid;gap:0}#view-home .dash-watch-item{display:grid;grid-template-columns:8px minmax(0,1fr) 15px;align-items:center;gap:10px;width:100%;text-align:left;border:0;border-bottom:1px solid #edf1f4;background:white;padding:7px 0;color:#142b41}#view-home .dash-watch-item small.line-clamp-2{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#view-home .dash-watch-item small:not(.line-clamp-2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#view-home .dash-watch-item:last-child{border-bottom:0}#view-home .dash-watch-item:hover{background:#f3f8fa}#view-home .dash-watch-item strong{display:block;font-size:13px;line-height:1.45}#view-home .dash-watch-item small{display:block;color:#61758a;font-size:11px;line-height:1.5;margin-top:3px}#view-home .dash-dot{width:7px;height:7px;border-radius:50%;background:#b45309}#view-home .dash-dot.red{background:#b91c1c}#view-home .dash-shortcuts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#view-home .dash-shortcut{display:flex;align-items:center;gap:12px;border:1px solid #e0e7ed;border-radius:10px;background:white;text-align:left;padding:12px;color:#142b41;min-width:0}#view-home .dash-shortcut:hover{border-color:#087f83;background:#f3f8fa}#view-home .dash-shortcut .dash-symbol{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:9px;background:#e7f3f3;color:#087f83;font-size:20px}#view-home .dash-shortcut strong{font-size:13px;display:block}#view-home .dash-shortcut small{font-size:11px;color:#61758a;display:block}#view-home .dash-section{margin-top:18px}#view-home .dash-section .section-top{margin:0 0 10px}#view-home .dash-section .section-top h2{font-size:16px}#view-home .dash-section .update-row{padding:11px 0}#view-home .dash-section .card{box-shadow:none;border-radius:14px}#view-home .dash-section .update-row .org{font-size:14px}#view-home .dash-section .update-row p{font-size:12px}#view-home .dash-history{margin-top:16px} @media(max-width:1100px){#view-home .dash-grid{grid-template-columns:1fr}}@media(max-width:650px){#view-home .dash-shortcuts{grid-template-columns:1fr}#view-home .dash-head{align-items:flex-start;flex-direction:column;gap:4px}#view-home .dash-panel{padding:14px}}
+
+/* Compact collection metrics */
+#view-home .dash-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 16px}#view-home .dash-kpi{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;text-align:left;background:#fff;border:1px solid #e0e7ed;border-radius:12px;padding:12px 16px;color:#142b41;box-shadow:0 3px 14px #142b4108;cursor:pointer}#view-home .dash-kpi:hover{border-color:#13858a;background:#f7fbfb}#view-home .dash-kpi:focus-visible{outline:2px solid #13858a;outline-offset:2px}#view-home .dash-kpi-label{font-size:12px;color:#61758a;font-weight:600}#view-home .dash-kpi-value{font-size:28px;line-height:1.15;font-weight:750;letter-spacing:-.04em;font-variant-numeric:tabular-nums}#view-home .dash-kpi-unit{font-size:11px;color:#61758a;margin-left:5px;font-weight:400;letter-spacing:0}@media(max-width:780px){#view-home .dash-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -163,20 +173,17 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
   </button>
   <div class="top-actions"><div class="edition" id="edition"></div><button class="btn ghost" data-action="about">使い方</button><button class="btn emergency" data-action="emergency">緊急時の初動対応</button></div>
  </div>
- <nav class="nav-inner" aria-label="主な機能">
-  <button class="nav-btn" data-nav="home" aria-current="page">今回の更新</button>
-  <button class="nav-btn" data-nav="incidents">インシデント一覧</button>
-  <button class="nav-btn" data-nav="bi">BI分析</button>
-  <button class="nav-btn" data-nav="threats">脅威・脆弱性</button>
-  <button class="nav-btn" data-nav="response-patterns">対策プレイブック</button>
-  <button class="nav-btn" data-nav="ai-selfcheck">AIで自衛</button>
-  <button class="nav-btn" data-nav="bcp-tools">IT-BCPツール</button>
- </nav>
 </header>
+<nav class="nav-inner hub-sidebar" aria-label="主な機能">
+<div class="side-label">概況 / OVERVIEW</div><button class="nav-btn" data-nav="home">ダッシュボード</button>
+<div class="side-label">情報収集・分析</div><button class="nav-btn" data-nav="incidents">インシデント</button><button class="nav-btn" data-threat-tab="vulnerabilities">脆弱性・製品情報</button><button class="nav-btn" data-threat-tab="actors">脅威インテリジェンス</button><button class="nav-btn" data-nav="bi">データ分析</button>
+<div class="side-label">実務支援</div><button class="nav-btn" data-nav="impact">システム影響調査</button><button class="nav-btn" data-nav="response-patterns">対策プレイブック</button><button class="nav-btn" data-bcp-tab="checks">セキュリティ点検・IT-BCP</button><button class="nav-btn" data-bcp-tab="notices">注意喚起文案</button>
+<div class="side-label">学習・資料</div><button class="nav-btn" data-nav="ai-selfcheck">AIで自衛</button><button class="nav-btn" data-bcp-tab="bcp-docs">ガイドライン・公式資料</button><div class="side-foot">ローカル閲覧対応<br><span id="side-version"></span></div></nav>
 <div id="stale-banner" class="stale-banner" hidden></div>
 <main id="main" tabindex="-1">
  <noscript><div class="callout red">このHTMLはJavaScriptを有効にして開いてください。外部ライブラリ・ログイン・ネットワーク接続は不要です。緊急時は自組織の責任者・保守会社へ既知の連絡手段で連絡してください。</div></noscript>
  <div id="shared-filters" hidden></div>
+ <section id="view-impact" aria-label="システム影響調査" hidden></section>
  <section id="view-home" aria-label="今回の更新"></section>
  <section id="view-incidents" aria-label="インシデント一覧" hidden></section>
  <section id="view-bi" aria-label="BI分析" hidden></section>
@@ -198,26 +205,26 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 {
   "meta": {
     "schemaVersion": "1.0",
-    "version": "1.0.63",
+    "version": "2.0.0",
     "title": "セキュリティインテリジェンスハブ",
-    "compiledDate": "2026-11-30",
-    "incidentSnapshotDate": "2026-11-30",
+    "compiledDate": "2026-12-01",
+    "incidentSnapshotDate": "2026-12-01",
     "technicalReviewed": "2026-10-25",
     "timezone": "Asia/Tokyo",
-    "incidentSource": "v1.0.62の670事例・全IDを保持。独立3事案を追加。",
-    "coverage": "2026-11-29 07:01 JST～2026-11-30 07:00 JSTを主対象に、直近7日・30日、大学・委託先・追跡対象を照合。",
-    "vulnerabilityCoverage": "既存130テーマを保持。主要公式ソースを独立確認し、ChromeOS LTS-150を続報更新。",
-    "verification": "670事例・130テーマ・16アクター・28動向を基準に、673事例・130テーマ・16アクター・28動向へ更新。JSON・ID・参照・JavaScript・単一HTML・ZIPを検証。実ブラウザー確認範囲は完了報告に記載。",
+    "incidentSource": "v1.0.63の673事例・全IDを保持。独立5事案・関連2組織を追加し、既存4事例を更新。",
+    "coverage": "2026-11-30 07:01 JST～2026-12-01 07:00 JSTを主対象に、直近7日・30日、大学・教育、委託先波及、追跡対象を照合。",
+    "vulnerabilityCoverage": "既存130テーマを保持。AWS Strands Agents Toolsを追加し、Siemens 11月月例を11/30更新へ反映。",
+    "verification": "673事例・130テーマ・16アクター・28動向を基準に、680事例・131テーマ・16アクター・28動向へ更新。JSON・ID・参照・JavaScript・単一HTML・ZIPを検証。実ブラウザー確認範囲は完了報告に記載。",
     "reconciliation": {
       "newerRows": 180,
       "olderBiRows": 155,
       "preservedIds": 345,
       "addedAgainstBi": 28,
-      "previousRows": 670,
-      "addedThisUpdate": 3,
-      "updatedThisUpdate": 0,
-      "currentRows": 673,
-      "associationThisUpdate": 0,
+      "previousRows": 673,
+      "addedThisUpdate": 7,
+      "updatedThisUpdate": 4,
+      "currentRows": 680,
+      "associationThisUpdate": 2,
       "referenceFixesThisUpdate": 0
     },
     "changelog": [
@@ -539,11 +546,21 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "date": "2026-11-30",
         "version": "1.0.63",
         "text": "ロリポップ／GMOペパボ、ZOZO自社環境、MINKABUの独立3事案を追加。ChromeOS LTS-150を更新。673事例・130脆弱性・16アクター・28動向。"
+      },
+      {
+        "date": "2026-12-01",
+        "version": "1.0.64",
+        "text": "独立5事案（CrossMeetz、フェリシモ、大丸松坂屋、あいおいニッセイ同和損保、厚労省）と関連2組織（山形銀行、東京ビジネス・アカデミー）を追加。日本大学、武蔵野大学、SmartNews、マネーフォワードを続報・訂正。Strands Agents Toolsを追加し、Siemens月例を更新。680事例・131脆弱性・16アクター・28動向。"
+      },
+      {
+        "date": "2026-12-01",
+        "version": "2.0.0",
+        "text": "正式版移行。左側メニュー、主要4指標、30日公表推移、重点ウォッチ、実務支援ショートカット、システム影響調査（CSV突合・判定・出力）を採用。調査データ・基準日・日次差分はv1.0.64から変更なし。"
       }
     ],
     "playbookReviewed": "2026-11-06",
     "actorReviewed": "2026-10-25",
-    "uiReviewed": "2026-11-06",
+    "uiReviewed": "2026-12-01",
     "researchNotes": "11/25日次：JAXA、カード情報、委託先波及、SaaS JavaScript注入、実悪用KEV、大学・医療研究・認証基盤・メール・AI運用を重点確認。",
     "vulnerabilitySupplementChecked": "2026-11-24",
     "actorSupplementChecked": "2026-11-24"
@@ -3857,29 +3874,43 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "ランサムウェア",
         "情報漏えい"
       ],
-      "status": "漏えい確認",
-      "info": "共有フォルダ内の複数ファイル。氏名・住所を含む個人情報を確認。その他の項目・対象者・件数は調査中。",
-      "impact": "6月15日にサーバーが感染。バックアップから復旧し、学校運営は継続。",
-      "scope": "対象人数は調査中。",
-      "exclude": "情報の不正利用は未確認。",
-      "action": "学校からの個別通知・続報を確認。氏名や住所を知る相手からの連絡でも、送金や認証情報の要求には公式窓口で確認する。",
+      "status": "8,242人の個人情報漏えい確認・攻撃者サイト掲載確認・調査完了",
+      "info": "学生・生徒・園児6,204人、教職員1,546人、取引先等492人、計8,242人。氏名、住所、連絡先、学籍・教職員番号、成績・評価、口座・勤務情報等の不正取得を確認。",
+      "impact": "6月15日に不正アクセス・ランサムウェア感染を確認。バックアップから復旧し、各学校の運営に支障はない。流出データの攻撃者専用サイト掲載を確認。",
+      "scope": "VPNシステムの脆弱性と、フィッシング等で不正取得された認証情報が悪用された可能性が高いと調査。対象人数は非在籍者を含む。11月30日から個別通知。",
+      "exclude": "マイナンバー・クレジットカード情報の流出は未確認。個人情報の不正利用、なりすまし、金銭被害は公表時点で確認されていない。",
+      "action": "VPN利用見直し、全学生・教職員の認証情報変更とMFA、ネットワーク分離、EDR、バックアップ環境、個別通知と攻撃者掲載後の悪用監視を確認する。",
       "sources": [
         {
           "label": "公式発表",
           "url": "https://ef.musashino-u.ac.jp/news/20260907-8715.html"
+        },
+        {
+          "label": "武蔵野大学｜11/30第三報",
+          "url": "https://ef.musashino-u.ac.jp/news/20261130-9041.html"
         }
       ],
-      "note": "第二報。発生は6月15日。",
-      "history": [],
-      "batch": "以前",
-      "sourceUpdated": "2026-09-07",
+      "note": "発生は6月15日。11月30日第三報で調査完了・対象人数・原因評価・攻撃者サイト掲載を確認。",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "text": "第三報に基づき8,242人の内訳、VPN脆弱性・不正取得認証情報の悪用可能性、攻撃者サイト掲載、対象外・二次被害を更新。"
+        }
+      ],
+      "batch": "2026-12-01日次更新",
+      "sourceUpdated": "2026-11-30",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "changeType": "続報更新",
+      "change": "8,242人の対象内訳と情報項目、原因評価、攻撃者サイト掲載、復旧・再発防止策を第三報から反映。",
+      "evidence": "2026-12-01 JSTに学校法人武蔵野大学の第三報本文を確認。攻撃者サイト掲載と二次被害確認を分離。",
       "id": "inc-e00975cdfe",
       "industry": "教育・研究",
       "secondary": {
-        "status": "未分類・未確認",
-        "date": "",
-        "text": "二次被害の有無を今回個別に確定していない。未分類は被害なしを意味しない。",
-        "checked": ""
+        "status": "攻撃者サイト掲載確認・不正利用等は公表時点で未確認",
+        "date": "2026-11-30",
+        "text": "流出データの攻撃者サイト掲載は確認。個人情報の不正利用、なりすまし、金銭被害は公表時点で確認されていない。",
+        "checked": "2026-12-01"
       }
     },
     {
@@ -16690,24 +16721,24 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       "org": "スマートニュース／SmartNews",
       "date": "2026-11-01",
       "dateBasis": "初回公表日",
-      "sourceUpdated": "2026-11-01 15:00",
-      "checked": "2026-11-02",
-      "updated": "2026-11-02",
-      "batch": "日次追加",
-      "changeType": "新規追加",
+      "sourceUpdated": "2026-11-30",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "batch": "2026-12-01日次更新",
+      "changeType": "続報更新",
       "industry": "IT・通信",
-      "status": "不正操作確認・影響調査中・一部停止",
+      "status": "不正アクセスによる項目別情報漏えい確認・不正操作調査継続",
       "cat": [
         "不正アクセス",
         "不正利用",
         "サービス停止",
         "アカウント影響調査中"
       ],
-      "info": "10月31日から11月1日にかけて一部システムへの第三者の不正アクセスと、ポイント・特典システムの不正操作を確認。利用者アカウントへの影響は調査中。",
-      "scope": "ポイント交換を一時停止。パーソナライズ、プッシュ通知、一部特典を停止・制限し、対応中は断続的に利用しにくくなる場合がある。広告配信は継続しているが、広告関連システム・情報への影響は調査中。",
-      "impact": "該当システムを停止し、認証情報の無効化・更新を実施中。10月22日に公表したセキュリティ事案とは別事案として対応。",
-      "exclude": "不正操作の確認は全利用者アカウントのポイント被害や個人情報漏えいの確定を意味しない。広告配信の継続を広告関連への影響なしと扱わない。",
-      "action": "ポイント・特典台帳の差分と不審操作を照合し、認証情報・セッションを失効。機能別に停止影響、代替手段、再開条件を決め、利用者は心当たりのないポイント・特典変化を公式窓口へ連絡する。",
+      "info": "利用者はメール約2,600件、ハッシュ化メール約13,300件、電話約2,500件、氏名1件、内部ID約80,800件、ポイント残高等約59,300件。媒体・コンテンツパートナー、広告主、その他取引先にも氏名・メール・内部ID等の項目別対象を確認。",
+      "scope": "区分・項目間に重複があり、件数を人数として合算しない。ポイント・特典システムの不正操作と各情報区分の影響調査・通知を継続。",
+      "impact": "内部IDやポイント残高を使う詐称連絡、媒体・広告主を狙う標的型連絡、停止機能の代替と再開条件が論点。",
+      "exclude": "内部IDはログインID・パスワードではなく単独で個人特定・ログイン・ポイント利用はできない。パスワード・カード情報は対象外。",
+      "action": "項目別件数と対象者通知、ポイント台帳・不審操作、認証情報・セッション、媒体・広告主向け正規連絡、停止機能の代替・再開条件を確認する。",
       "secondary": {
         "status": "不正操作確認・利用者影響調査中",
         "date": "2026-11-01",
@@ -16722,14 +16753,22 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         {
           "label": "SmartNews｜11/1初報",
           "url": "https://about.smartnews.com/ja/news/2615.html"
+        },
+        {
+          "label": "SmartNews｜11/30第二報",
+          "url": "https://about.smartnews.com/ja/news/2629.html"
         }
       ],
-      "evidence": "2026-11-02（JST）に運営会社の公式本文を確認。発生期間・公表日・確認日・反映日と、確認済みの不正操作・調査中の利用者影響を区別。",
-      "change": "不正アクセス、ポイント・特典の不正操作、一部機能停止と認証情報更新を追加。",
+      "evidence": "2026-12-01 JSTに運営会社の11月30日第二報本文を確認。項目別件数、重複、内部IDの意味、対象外を区別。",
+      "change": "利用者・媒体・広告主・取引先の項目別件数、内部IDの意味、対象外情報を第二報から更新。",
       "history": [
         {
           "date": "2026-11-02",
           "text": "不正アクセス、ポイント・特典の不正操作、一部機能停止と認証情報更新を追加。"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "第二報に基づき項目別件数、重複注意、内部IDの意味、対象外情報を更新。"
         }
       ]
     },
@@ -25534,22 +25573,26 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       "date": "2026-11-17",
       "org": "日本大学／全学統合Web基盤",
       "industry": "教育・研究",
-      "status": "24サイト改ざん・非公開情報閲覧のおそれ・調査中",
+      "status": "24サイト改ざん・310名／19,184件の非公開情報閲覧のおそれ・調査継続",
       "cat": [
         "不正アクセス",
         "Web改ざん",
         "情報漏えいの可能性",
         "認証情報"
       ],
-      "info": "全学統合Web基盤で24サイト（本部3サイトを含む）への不正アクセスとファイル改ざんを確認。Web管理アカウント、バックアップ内のフォーム入力・非公開ファイル、11月5～10日に通信教育部サイトへ入力されたID・パスワードは閲覧されたおそれ。",
-      "scope": "外部への一括持ち出しや不正利用は確認されていない。連絡先を特定できる対象者へ順次通知。",
+      "info": "全学統合Web基盤の24サイト（本部3サイトを含む）で改ざん・不審ファイルを確認。Web管理アカウント310名の氏名・メール、バックアップ等の非公開データ19,184件（重複含む）は管理者権限の不正利用により閲覧されたおそれ。",
+      "scope": "発生は10月22日以降、検知は11月5日。外部への一括持ち出し・大量流出の痕跡や不正利用は未確認。連絡先を特定できる対象者へ順次通知。",
       "impact": "共通ファイル基盤により一サイトの侵害が複数サイトへ波及。大学TOP、学部、入試・通信教育等の公開継続と分離復旧が必要。",
-      "exclude": "クレジットカード・金融機関口座等は保持しておらず対象外。具体的な製品・CVE・攻撃者は未公表。",
+      "exclude": "通信教育部サイトの学生・受講生の認証情報は漏えい対象外と確認。決済・財務情報は非保有。病院等の電子カルテ・院内医療業務システムは基盤外。具体的な製品・CVE・攻撃者は未公表。",
       "action": "部科校サイト間のファイル権限分離、管理画面のIdP連携・MFA、改ざん検知、バックアップとフォームデータの保管分離、該当期間の認証情報変更を確認。",
       "sources": [
         {
           "label": "日本大学｜11/17第一報",
           "url": "https://www.nihon-u.ac.jp/hojin_news/others/20261117-314.html"
+        },
+        {
+          "label": "日本大学｜11/30第二報",
+          "url": "https://www.nihon-u.ac.jp/hojin_news/others/20261130-327.html"
         }
       ],
       "secondary": {
@@ -25560,16 +25603,20 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       },
       "change": "全学統合Web基盤の24サイト改ざん、共通基盤による横展開、認証情報・非公開データ閲覧のおそれを追加。",
       "dateBasis": "初回公表日",
-      "sourceUpdated": "2026-11-17",
-      "checked": "2026-11-18",
-      "updated": "2026-11-18",
-      "batch": "2026-11-18日次更新",
-      "changeType": "新規追加",
-      "evidence": "2026-11-18（JST）に被害組織または提供元の公式本文・公式PDFを確認。公表事実、対象外、調査中、二次被害を区別。",
+      "sourceUpdated": "2026-11-30",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "batch": "2026-12-01日次更新",
+      "changeType": "続報・訂正",
+      "evidence": "2026-12-01 JSTに日本大学第二報本文を確認。閲覧のおそれ、対象外、二次被害、発生・検知日を区別。",
       "history": [
         {
           "date": "2026-11-18",
           "text": "全学統合Web基盤の24サイト改ざん、共通基盤による横展開、認証情報・非公開データ閲覧のおそれを追加。"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "第二報で310名・19,184件の閲覧のおそれを更新し、学生・受講生の認証情報は対象外と訂正。"
         }
       ]
     },
@@ -28433,13 +28480,13 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       "date": "2026-11-20",
       "org": "マネーフォワード／マネーフォワードエックス・KARTE",
       "industry": "金融・SaaS利用組織",
-      "status": "識別子・所在地・メールアドレス等の漏えい確認",
+      "status": "識別子・所在地・メールアドレス・従業員連絡先等の漏えい確認",
       "cat": [
         "委託先",
         "情報漏えい",
         "金融"
       ],
-      "info": "マネーフォワードのシステム固有識別子59,998件・企業所在地625件、マネーフォワードエックスのMikatano利用者識別子22,443件・メールアドレス19,648件、および同社従業員の識別子・メールアドレス。",
+      "info": "マネーフォワードのシステム固有識別子62,394件・企業所在地625件、マネーフォワードエックスのMikatano利用者識別子22,484件・メールアドレス19,648件、および従業員の識別子・メール・氏名・電話。",
       "scope": "11月14日にKARTE連携停止・連携認証情報を無効化。連絡先を把握する対象者へ順次個別通知予定。",
       "impact": "金融・業務支援サービスを装うフィッシングと、SaaS連携認証情報の失効、下流サービスへの影響説明が重要。",
       "exclude": "項目別件数には同一人物の重複があり得るため合算しない。パスワード・カード・口座情報は対象外。クラウド・ME等の本番環境への不正アクセス・漏えいはない。",
@@ -28458,17 +28505,21 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       },
       "change": "KARTE利用2社の項目別件数・対象外・認証情報無効化を公式本文で確認して追加。",
       "dateBasis": "初回公表日",
-      "sourceUpdated": "2026-11-20",
-      "checked": "2026-11-23",
-      "updated": "2026-11-23",
-      "batch": "2026-11-23日次更新",
-      "changeType": "関連組織の確認結果",
-      "evidence": "2026-11-23（JST）に被害組織・提供元の公式本文または公式PDFを確認。確定・可能性・対象外・二次被害を区別。",
+      "sourceUpdated": "2026-11-30",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "batch": "2026-12-01日次更新",
+      "changeType": "続報更新",
+      "evidence": "2026-12-01 JSTに11月30日更新の公式本文を確認。訂正前後の件数、従業員連絡先、対象外、二次被害を区別。",
       "group": "KARTE関連",
       "history": [
         {
           "date": "2026-11-23",
           "text": "公式一次資料で対象範囲と件数を確認して追加。"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "システム固有識別子59,998→62,394件、Mikatano識別子22,443→22,484件へ訂正し、従業員の氏名・電話を追加。"
         }
       ]
     },
@@ -31578,6 +31629,319 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         {
           "date": "2026-11-30",
           "text": "公式PDF・公式お知らせに基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-nssol-crossmeetz-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "提供元の初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "日鉄ソリューションズ／CrossMeetz",
+      "industry": "SaaS・金融関連",
+      "cat": [
+        "不正アクセス",
+        "脆弱性悪用",
+        "情報漏えい",
+        "サービス停止",
+        "委託先"
+      ],
+      "status": "アプリ脆弱性悪用・1行環境からの情報取得確認・サービス停止",
+      "info": "11月24日夜にCrossMeetzのアプリケーション脆弱性を悪用した不正アクセスが発生し、1行の利用環境に保存された情報が取得された。11月25日朝に検知。",
+      "scope": "影響は公表時点で1行の環境のみ。他の銀行環境への侵入は確認されていない。サービスを停止し、侵入経路遮断と脆弱性修正を実施。安全性確認後に再開予定。",
+      "impact": "外国送金の受付・関連書類管理を担うSaaS停止により、利用銀行で代替受付と顧客連絡が必要。提供元の修正完了と利用者側のログ・再開条件を分けて確認する。",
+      "exclude": "具体的なCVE・脆弱性種別・攻撃者は未公表。他行環境で侵入が確認されなかったことを、全利用先の調査完了と同一視しない。",
+      "action": "利用有無、停止中の外国送金代替、脆弱性修正・経路遮断、環境分離、アクセスログ・認証情報、顧客通知、再開判定を提供元と照合する。",
+      "sources": [
+        {
+          "label": "日鉄ソリューションズ｜11/27公式",
+          "url": "https://www.nssol.nipponsteel.com/press/2026/20261127_173000.html"
+        }
+      ],
+      "secondary": {
+        "status": "公表時点で二次被害未確認",
+        "date": "2026-11-27",
+        "checked": "2026-12-01",
+        "text": "利用組織は不正送金・不正ログイン等を公表時点で確認していない。"
+      },
+      "change": "CrossMeetzの脆弱性悪用、1行環境の情報取得、停止・修正・再開条件を提供元公式から新規掲載。",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "batch": "2026-12-01日次更新",
+      "changeType": "新規掲載",
+      "evidence": "2026-12-01 JSTに提供元公式本文を確認。侵害確認環境、未確認範囲、製品対応を区別。",
+      "group": "CrossMeetz関連",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "text": "提供元公式公表に基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-yamagata-crossmeetz-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "利用組織の初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "山形銀行／外国送金Web受付サービス・CrossMeetz",
+      "industry": "金融・SaaS利用組織",
+      "cat": [
+        "委託先",
+        "情報漏えい",
+        "脆弱性悪用",
+        "サービス停止",
+        "金融"
+      ],
+      "status": "法人10社・外国送金22件の情報取得確認・サービス停止",
+      "info": "CrossMeetzのログイン前PDF表示機能に関する脆弱性を悪用され、法人10社の外国送金依頼22件に関する送金人・受取人・銀行・口座・金額・送金理由等と、添付ファイル名が取得された。",
+      "scope": "利用者情報にはユーザーID、ログイン履歴、IP、OS・ブラウザー、不可逆保存のパスワード情報、期限切れOTPを含む。サービスを停止し、外国送金は個別対応。",
+      "impact": "送金内容を知る相手を装うBEC・送金先変更詐欺、法人顧客対応、SaaS停止中の代替受付、再開時の本人確認と監視が必要。",
+      "exclude": "サーバー・DBへの直接アクセス、不正送金、不正ログイン、二次被害は公表時点で未確認。22件は送金依頼件数で人数ではない。",
+      "action": "法人10社への通知、送金先変更の二経路確認、ログ・ユーザーID・セッション、パスワード再設定要否、OTP、代替受付、再開後監視を確認する。",
+      "sources": [
+        {
+          "label": "山形銀行｜11/27公式PDF",
+          "url": "https://www.yamagatabank.co.jp/release/pdf/3470.pdf"
+        },
+        {
+          "label": "日鉄ソリューションズ｜11/27公式",
+          "url": "https://www.nssol.nipponsteel.com/press/2026/20261127_173000.html"
+        }
+      ],
+      "secondary": {
+        "status": "公表時点で二次被害未確認",
+        "date": "2026-11-27",
+        "checked": "2026-12-01",
+        "text": "不正送金、不正ログイン、情報の不正利用は公表時点で確認されていない。"
+      },
+      "change": "CrossMeetz同一侵害の利用組織として、法人10社・外国送金22件、対象項目、代替対応を関連付け。",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "batch": "2026-12-01日次更新",
+      "changeType": "関連組織の確認結果",
+      "evidence": "2026-12-01 JSTに山形銀行公式PDFと提供元公式本文を確認。件数単位、直接アクセス未確認、二次被害を区別。",
+      "group": "CrossMeetz関連",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "text": "提供元と利用銀行の公表を照合し関連項目として追加。"
+        }
+      ]
+    },
+    {
+      "id": "inc-felissimo-system-20261128",
+      "date": "2026-11-28",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-28",
+      "org": "フェリシモ／メール配信・旧Webサービス関連システム",
+      "industry": "EC・小売",
+      "cat": [
+        "不正アクセス",
+        "情報漏えいの可能性",
+        "クレジットカード",
+        "旧システム"
+      ],
+      "status": "最大166万2,210件のメール等と旧サービス情報の漏えいのおそれ・調査中",
+      "info": "メール配信対象のメール最大1,662,210件、旧@Bookport最大6,818件、旧ギフトサービス最大660件、従業員等最大2,664件が対象。旧サービスには氏名・住所・生年月日、期限切れカード番号等を含む。",
+      "scope": "侵害対象期間は11月23日0時頃～24日16時頃。11月24日に検知して関連システムをネットワークから遮断し、外部専門機関が調査継続。各件数は区分が異なり人数として合算しない。",
+      "impact": "大量メールと過去の属性・配送先を使う標的型詐欺、長期保存された終了サービス情報、期限切れカード番号の照会、旧基盤の隔離・廃止判断が論点。",
+      "exclude": "現行フェリシモWebサイトへの不正アクセスは未確認。現行決済は2018年5月からカード非保持。旧カード情報は期限切れでセキュリティコードを含まないが、漏えいのおそれ自体を否定しない。",
+      "action": "終了済みサービスの残存データ・削除期限、カード番号保管、メール配信基盤、隔離範囲、対象者通知、明細確認、不審連絡監視、旧基盤廃止を確認する。",
+      "sources": [
+        {
+          "label": "フェリシモ｜11/28公式",
+          "url": "https://www.felissimo.co.jp/company/contents/press/news/hotline261128/"
+        }
+      ],
+      "secondary": {
+        "status": "公表時点で二次被害未確認",
+        "date": "2026-11-28",
+        "checked": "2026-12-01",
+        "text": "個人情報の不正利用等は公表時点で確認されていない。カード明細確認は予防的注意喚起。"
+      },
+      "change": "現行メール配信と2005～2008年の終了サービスを分離し、期限切れカード・件数単位・現行決済対象外を新規掲載。",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "batch": "2026-12-01日次更新",
+      "changeType": "新規掲載",
+      "evidence": "2026-12-01 JSTに本人公式本文を確認。漏えいのおそれ、区分別件数、期限切れカード、現行サイト対象外を区別。",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "text": "本人公式公表に基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-daimaru-addressbook-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-29",
+      "org": "大丸松坂屋百貨店／オンラインストア・アドレス帳",
+      "industry": "EC・小売",
+      "cat": [
+        "不正アクセス",
+        "情報漏えい",
+        "サービス停止"
+      ],
+      "status": "アドレス帳882,519件漏えい・サービス再開、一部機能停止継続",
+      "info": "アドレス帳ダウンロード機能への不正アクセスにより、退会者を含む依頼主・届け先の法人名、氏名、フリガナ、住所、電話、メモ計882,519件の漏えいを確認。",
+      "scope": "オンラインストアとスマショピを一時閉鎖し、11月28日に調査終了、29日9時にサービス再開。対象者へ個別メール。購入履歴詳細PDF表示機能は停止継続。",
+      "impact": "配送先・贈答関係を使う詐欺、偽配送連絡、アドレス帳APIの認可・大量取得制御、段階再開と停止機能の代替が論点。",
+      "exclude": "会員情報、ログインパスワード、クレジットカード、決済情報は対象外。882,519件はアドレス帳情報件数で独立人数とは限らない。",
+      "action": "アドレス帳の認可・取得量制限、退会後削除、APIログ、対象者通知、偽配送・贈答連絡、PDF機能再開条件を確認する。",
+      "sources": [
+        {
+          "label": "大丸松坂屋｜11/27公式・11/29更新",
+          "url": "https://dmdepart.jp/news/254.html"
+        }
+      ],
+      "secondary": {
+        "status": "注意喚起のみ・被害確認なし",
+        "date": "2026-11-29",
+        "checked": "2026-12-01",
+        "text": "便乗詐欺の可能性を注意喚起。実際の不正利用・金銭被害の確認とはされていない。"
+      },
+      "change": "アドレス帳882,519件の確定漏えい、対象外、サービス再開と一部機能停止を新規掲載。",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "batch": "2026-12-01日次更新",
+      "changeType": "新規掲載",
+      "evidence": "2026-12-01 JSTに本人公式本文・公式PDFを確認。件数単位、対象外、段階再開を区別。",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "text": "本人公式公表に基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-aioi-agent-system-20261130",
+      "date": "2026-11-30",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-30",
+      "org": "あいおいニッセイ同和損保／募集人情報管理システム",
+      "industry": "金融・保険",
+      "cat": [
+        "不正アクセス",
+        "情報漏えい",
+        "サービス停止"
+      ],
+      "status": "募集人等1,788件の個人情報漏えい確認",
+      "info": "10月28日に不正アクセスを検知。IPA社員として在籍していた人と、代理店に勤務・過去勤務した募集人の氏名、生年月日、募集人ID1,788件、うちメール2件の漏えいを確認。",
+      "scope": "検知当日に対象システムをネットワークから切り離して停止。関連システムを含むログ調査では追加の不正アクセス・漏えいは確認されていない。対象者へ順次個別案内。",
+      "impact": "募集人・代理店の属性を使う保険契約者へのなりすまし、代理店支援業務の停止、退職者連絡、正規案内の識別が論点。",
+      "exclude": "メール2件は1,788件の内数。漏えい情報の不正使用は公表時点で未確認。募集人IDだけで顧客契約情報が漏えいしたとは確認されていない。",
+      "action": "募集人IDの用途、代理店・退職者通知、システム分離、認証・セッション、ログ、契約者向け正規連絡、再開条件を確認する。",
+      "sources": [
+        {
+          "label": "あいおいニッセイ同和損保｜11/30公式PDF",
+          "url": "https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2026/news_2026113001536.pdf"
+        }
+      ],
+      "secondary": {
+        "status": "公表時点で二次被害未確認",
+        "date": "2026-11-30",
+        "checked": "2026-12-01",
+        "text": "漏えい情報の不正使用は公表時点で確認されていない。メール・SMS・電話への注意喚起は被害確認ではない。"
+      },
+      "change": "募集人等1,788件、メール2件は内数、停止・ログ調査・通知を公式PDFから新規掲載。",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "batch": "2026-12-01日次更新",
+      "changeType": "新規掲載",
+      "evidence": "2026-12-01 JSTに本人公式PDFを確認。件数単位、内数、追加侵害未確認、二次被害を区別。",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "text": "本人公式公表に基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-mhlw-labour-files-20261130",
+      "date": "2026-11-30",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-30",
+      "org": "厚生労働省労働基準局／行政文書4ファイル",
+      "industry": "行政",
+      "cat": [
+        "紛失",
+        "情報漏えいの可能性",
+        "要配慮情報"
+      ],
+      "status": "約1,400人分を含む行政文書4ファイル紛失・外部流出未確認",
+      "info": "2011～2013年の研修関係行政文書4ファイルを紛失。厚労省職員等の氏名、所属・役職、自宅住所、電話、メール、性別、生年月日、年齢、健康診断結果等、約1,400人分を含む。",
+      "scope": "省外講師や他省庁職員の氏名・所属等も含む。文書管理・引継ぎが不十分だったとして所在と経緯を調査。",
+      "impact": "健康診断結果を含む要配慮情報の紙文書管理、長期保管・廃棄、異動時引継ぎ、対象者通知と問い合わせ対応が必要。",
+      "exclude": "外部流出・不正利用は公表時点で確認されていない。約1,400は対象人数の概数で、ファイル数4件と合算しない。",
+      "action": "現物台帳、保管場所、貸出・移管・廃棄記録、異動時引継ぎ、要配慮情報の分離、対象者連絡、二次被害監視を確認する。",
+      "sources": [
+        {
+          "label": "厚生労働省｜11/30公式",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77699.html"
+        }
+      ],
+      "secondary": {
+        "status": "公表時点で外部流出・二次被害未確認",
+        "date": "2026-11-30",
+        "checked": "2026-12-01",
+        "text": "紛失は確認されたが、外部流出や不正利用は公表時点で確認されていない。"
+      },
+      "change": "健康診断結果等を含む行政文書4ファイル・約1,400人の紛失を新規掲載。",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "batch": "2026-12-01日次更新",
+      "changeType": "新規掲載",
+      "evidence": "2026-12-01 JSTに厚生労働省公式本文を確認。ファイル数、人数、外部流出未確認を区別。",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "text": "本人公式公表に基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-tba-arara-20261130",
+      "date": "2026-11-30",
+      "dateBasis": "学校の初回公表日",
+      "sourceUpdated": "2026-11-30",
+      "org": "専門学校東京ビジネス・アカデミー／アララメッセージ",
+      "industry": "教育・SaaS利用組織",
+      "cat": [
+        "委託先",
+        "情報漏えい",
+        "メール配信"
+      ],
+      "status": "入学検討者2,654名の氏名・メールアドレス流出確認",
+      "info": "アララメッセージへの不正アクセスにより、高校1・2年生の入学検討者2,654名の氏名・メールアドレスの流出を確認。",
+      "scope": "オープンキャンパス・進路ガイダンス案内に利用。10月28日に提供元が侵害を確認し、学校が利用状況と配信対象者を照合。",
+      "impact": "学校名・進路関心を使う標的型フィッシング、入試・オープンキャンパス案内の正規性確認、未成年者・保護者への周知が論点。",
+      "exclude": "学校の入学検討者管理システムへの不正アクセスではない。提供元で管理した氏名・メール以外の流出報告はない。悪用報告も公表時点で未確認。",
+      "action": "メール配信SaaSの連携項目・削除期限、入学検討者と保護者への通知、正規ドメイン、不審メール監視、提供元調査・再開条件を確認する。",
+      "sources": [
+        {
+          "label": "東京ビジネス・アカデミー｜11/30公式",
+          "url": "https://www.tsb-yyg.ac.jp/news/2026/1130-31249.html"
+        }
+      ],
+      "secondary": {
+        "status": "公表時点で悪用報告なし",
+        "date": "2026-11-30",
+        "checked": "2026-12-01",
+        "text": "対象情報の悪用報告は公表時点で受けていない。注意喚起は被害確認ではない。"
+      },
+      "change": "アララ同一侵害の教育機関関連として、入学検討者2,654名と対象項目を追加。",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "batch": "2026-12-01日次更新",
+      "changeType": "関連組織の確認結果",
+      "evidence": "2026-12-01 JSTに学校公式本文を確認。提供元侵害、学校基幹への影響、人数、二次被害を区別。",
+      "group": "アララ関連",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "text": "学校公式公表を提供元事案の関連項目として追加。"
         }
       ]
     }
@@ -45444,6 +45808,109 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       ],
       "notice": "leak",
       "ir": "phishing"
+    },
+    "inc-nssol-crossmeetz-20261127": {
+      "techs": [
+        "public",
+        "supplier",
+        "api"
+      ],
+      "checks": [
+        "ck-public",
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "supplier",
+      "ir": "supplier",
+      "entry": "SaaSアプリケーションの脆弱性悪用",
+      "weakness": "具体的なCVE・脆弱性種別は未公表",
+      "actor": "確認情報なし",
+      "basis": "提供元公式公表に基づく関連付け。"
+    },
+    "inc-yamagata-crossmeetz-20261127": {
+      "techs": [
+        "supplier",
+        "api",
+        "identity"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-identity",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "supplier",
+      "ir": "supplier",
+      "entry": "CrossMeetzのログイン前PDF表示機能に関する脆弱性悪用",
+      "weakness": "利用銀行公表の範囲を超えて具体的CVEを認定しない",
+      "actor": "確認情報なし",
+      "basis": "提供元・利用銀行の公式公表を照合。"
+    },
+    "inc-felissimo-system-20261128": {
+      "techs": [
+        "public",
+        "sharing"
+      ],
+      "checks": [
+        "ck-public",
+        "ck-data",
+        "ck-backup",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "web"
+    },
+    "inc-daimaru-addressbook-20261127": {
+      "techs": [
+        "api",
+        "public"
+      ],
+      "checks": [
+        "ck-public",
+        "ck-data",
+        "ck-identity",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "web"
+    },
+    "inc-aioi-agent-system-20261130": {
+      "techs": [
+        "identity",
+        "sharing"
+      ],
+      "checks": [
+        "ck-identity",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "account"
+    },
+    "inc-mhlw-labour-files-20261130": {
+      "techs": [
+        "sharing"
+      ],
+      "checks": [
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "leak"
+    },
+    "inc-tba-arara-20261130": {
+      "techs": [
+        "supplier",
+        "phishing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "supplier",
+      "ir": "supplier"
     }
   },
   "techniques": [
@@ -49618,20 +50085,20 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
     {
       "id": "v-siemens-products-202610-update",
       "product": "Siemens製品（2026年10月更新）",
-      "title": "Siemens製品：2026年11月の4更新（Node2Shell／PHP2Shell／Node-RED等）",
+      "title": "Siemens製品：2026年11月の新規15件・更新18件（OT／Mendix／Node.js系等）",
       "identifiers": [
         "JVNVU#90141693"
       ],
       "published": "2026-10-14",
-      "sourceUpdated": "2026-11-05",
-      "checked": "2026-11-06",
-      "updated": "2026-11-06",
+      "sourceUpdated": "2026-11-30",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
       "changeType": "更新",
       "exploitation": "製品・CVEごとに異なる。実悪用の一括確認ではない",
       "exploitationTone": "amber",
       "priority": "Siemens製品を製品・版・組込みコンポーネント単位で照合し、各SSAの修正版・緩和策を適用",
-      "conditions": "WinCC、SIMATIC S7/HMI、Industrial Edge、RUGGEDCOM等、各アドバイザリの製品・版・機能条件に依存。22件追加・22件更新はCVE件数ではない。",
-      "impact": "認証済み遠隔コード実行、権限昇格、サービス妨害、情報露出等。製品ごとに影響が異なる。",
+      "conditions": "Simcenter Femap、SIMATIC／PCS 7／WinCC、RUGGEDCOM、Industrial Edge／IOT2050、Mendix、CP 61850等、各アドバイザリの製品・版・機能条件に依存。新規15件・更新18件はCVE件数ではない。",
+      "impact": "コマンド注入、認証回避、遠隔コード実行、権限昇格、サービス妨害、情報露出等。Node2Shell／Brotli／NGINX／PHP等の組込みコンポーネントを含み、製品ごとに影響が異なる。",
       "fix": "Siemensの各SSAで修正版・緩和策を確認し、該当製品へ適用。",
       "investigation": "資産台帳、保守会社、ネットワーク境界、管理ログ、設定変更を突合。",
       "bcp": "制御停止窓、冗長系切替、現場手動運用、復旧後の安全確認、ロールバックを設備部門と計画。",
@@ -49639,7 +50106,7 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       "check": "ck-public",
       "sources": [
         {
-          "label": "JVNVU#98354779｜11/5",
+          "label": "JVNVU#98354779｜11/30更新",
           "url": "https://jvn.jp/vu/JVNVU98354779/index.html"
         },
         {
@@ -49647,8 +50114,8 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
           "url": "https://productcert.siemens.com/news/"
         }
       ],
-      "sourceNote": "JVNの11月月例とSiemens ProductCERTを2026-11-06 JSTに確認。",
-      "change": "11月月例でNode2Shell、PHP2Shell、RUGGEDCOM APE1808、SIMATIC IoT2050上のNode-RED認証不備の4更新を確認。",
+      "sourceNote": "JVNの11月月例更新とSiemens ProductCERTを2026-12-01 JSTに確認。アドバイザリ件数とCVE件数を区別。",
+      "change": "11月30日更新で新規15アドバイザリ・更新18アドバイザリを確認。OT、Mendix、IOT2050、組込みNode.js／Brotli／NGINX／PHP等を製品・版単位で照合する。",
       "history": [
         {
           "date": "2026-11-03",
@@ -49663,6 +50130,16 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
             "title": "産業・制御系製品の複数アドバイザリ更新",
             "sourceUpdated": "2026-11-02",
             "change": "Siemens 2026年10月アドバイザリ束の11/2更新を集約テーマとして追加。"
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "type": "更新",
+          "note": "JVN 11月30日更新に基づき、新規15件・更新18件と対象製品群を反映。アドバイザリ数をCVE数と扱わない。",
+          "before": {
+            "title": "Siemens製品：2026年11月の4更新（Node2Shell／PHP2Shell／Node-RED等）",
+            "sourceUpdated": "2026-11-05",
+            "change": "11月月例で4更新を確認。"
           }
         }
       ]
@@ -52678,6 +53155,44 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
           "note": "Drupal公式とCISA KEVに基づき追加。"
         }
       ]
+    },
+    {
+      "id": "v-strands-agents-tools-cve-2026-137930",
+      "product": "Strands Agents Tools／http_request tool",
+      "title": "CVE-2026-137930：クロスホストリダイレクトでX-API-Keyが転送される可能性",
+      "identifiers": [
+        "CVE-2026-137930"
+      ],
+      "published": "2026-11-30",
+      "sourceUpdated": "2026-11-30",
+      "exploitation": "AWS公式は脆弱性と修正版を公表。実悪用の確認は記載されていない",
+      "exploitationTone": "amber",
+      "priority": "Strands Agents Toolsのhttp_requestをAPIキー認証で利用していた環境を優先照合",
+      "conditions": "0.8.8未満のhttp_request toolで、HTTP_REQUEST_TOKEN_CONFIGのapi_key認証を許可ホストへ設定し、攻撃者がエージェントに読ませる内容を置けて、許可ホスト上のリダイレクト先を把握している場合。",
+      "impact": "許可ホストへのX-API-Keyが別ホストへのリダイレクトでも転送され、APIキー窃取・外部サービス悪用につながる可能性。",
+      "fix": "0.8.8以上へ更新。http_requestは0.8.9で非推奨、パッケージは0.9.0で非推奨のためStrands Agents SDKへの移行を計画。旧版で使ったAPIキーをローテーションし、派生・フォークも修正を確認。",
+      "investigation": "エージェントのツール呼出し、HTTPリダイレクト、外向き通信、X-API-Key送信先、API側の利用履歴を保全・確認。Authorizationヘッダー方式はクロスホストで除去されるが、設定変更だけで過去漏えい可能性を解消しない。",
+      "bcp": "AIエージェント停止・キー失効時の代替処理、SDK移行・回帰試験、秘密情報ローテーションの順序と依存サービスへの影響を整理。",
+      "tech": "api",
+      "check": "ck-identity",
+      "sources": [
+        {
+          "label": "AWS Security Bulletin AWS-2026-204",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-204-aws/"
+        }
+      ],
+      "sourceNote": "2026-12-01 JSTにAWS公式本文を確認。対象版、成立条件、修正版・非推奨、実悪用未記載を区別。",
+      "change": "AIエージェントのHTTPツールがリダイレクト先へAPIキーを転送する条件と、更新・キー交換・SDK移行を新規掲載。",
+      "checked": "2026-12-01",
+      "updated": "2026-12-01",
+      "changeType": "新規掲載",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "type": "新規掲載",
+          "note": "AWS公式セキュリティブリテンに基づき追加。"
+        }
+      ]
     }
   ],
   "actors": [
@@ -54908,19 +55423,35 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
   "updateHighlights": [
     {
       "kind": "incident",
-      "id": "inc-gmo-pepabo-lolipop-20261127"
+      "id": "inc-e00975cdfe"
     },
     {
       "kind": "incident",
-      "id": "inc-zozo-system-breach-20261127"
+      "id": "inc-nihonu-integrated-web-20261117"
     },
     {
       "kind": "incident",
-      "id": "inc-minkabu-assetplanner-20261127"
+      "id": "inc-felissimo-system-20261128"
+    },
+    {
+      "kind": "incident",
+      "id": "inc-nssol-crossmeetz-20261127"
+    },
+    {
+      "kind": "incident",
+      "id": "inc-daimaru-addressbook-20261127"
+    },
+    {
+      "kind": "incident",
+      "id": "inc-aioi-agent-system-20261130"
     },
     {
       "kind": "vuln",
-      "id": "v-chromeos-lts-202610"
+      "id": "v-strands-agents-tools-cve-2026-137930"
+    },
+    {
+      "kind": "vuln",
+      "id": "v-siemens-products-202610-update"
     }
   ],
   "actorTimeline": [
@@ -56127,7 +56658,7 @@ const state={view:'home',filters:defaultFilters(),sort:'new',page:0,pageSize:20,
  homeFilter:'all',biSpan:'daily30',biAxis:'category',biPeriod:'week',biMetric:'count',biUnit:'items',vulnQuery:'',vulnFilter:'all',bcpTab:'checks',
  threatTab:'vulnerabilities',actorTab:'directory',actorQuery:'',actorCategory:'',actorEvidence:'',checkId:'',checkAnswers:{},checkNotes:{},noticeType:'general',noticeAudience:'user',
  noticeReference:null,noticeText:'',noticeContact:'',noticeScope:'',irId:'',irChecks:{},irMemos:{},caseId:'',patternFocus:''};
-const views=['home','incidents','bi','threats','response-patterns','ai-selfcheck','bcp-tools','checks','notices'];
+const views=['impact','home','incidents','bi','threats','response-patterns','ai-selfcheck','bcp-tools','checks','notices'];
 const dateLabel={date:'公表日（初回等）',sourceUpdated:'続報・情報日',updated:'一覧反映日'};
 const basisNote=r=>r.dateBasis?(typeof r.dateBasis==='string'?r.dateBasis:'続報日（初回未確認）'):'';
 // dateBasis is a descriptive note, not a Boolean 'not first publication' flag.
@@ -56171,6 +56702,25 @@ function kpis(rows){const confirmed=rows.filter(r=>['漏えい確認','一部漏
   [rows.length,'掲載項目','項目'],[aggregateCount(rows),'関連集約キー','キー'],
   [confirmed,'漏えい・不正閲覧等確認','項目'],[rows.filter(r=>(r.cat||[]).includes('サービス停止')).length,'サービス停止の分類あり','項目']
  ].map(x=>'<div class="kpi"><div class="label">'+x[1]+'</div><div class="value">'+x[0]+'<span class="unit">'+x[2]+'</span></div></div>').join('')+'</div>';}
+function dashTrend(){
+ const end=new Date(DATA.meta.incidentSnapshotDate+'T00:00:00Z');
+ const days=Array.from({length:30},(_,i)=>{const d=new Date(end);d.setUTCDate(d.getUTCDate()-29+i);return d.toISOString().slice(0,10)});
+ const counts=Object.fromEntries(days.map(d=>[d,0]));
+ DATA.incidents.forEach(r=>{if(isFirstPublicationDate(r)&&Object.hasOwn(counts,r.date))counts[r.date]++});
+ const vals=days.map(d=>counts[d]),total=vals.reduce((a,b)=>a+b,0),max=Math.max(4,Math.ceil(Math.max(...vals)/4)*4),W=640,H=220,L=34,R=10,T=14,B=34,plotH=H-T-B,step=(W-L-R)/30;
+ const grid=Array.from({length:5},(_,i)=>{const y=T+plotH*i/4;return `<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#e6edf2"/><text x="${L-7}" y="${y+4}" text-anchor="end">${max-max*i/4}</text>`}).join('');
+ const bars=vals.map((n,i)=>{const h=n/max*plotH,x=L+i*step+2,y=T+plotH-h;return `<rect x="${x}" y="${y}" width="${step-4}" height="${h}" rx="2" fill="${i===29?'#142b41':'#13858a'}"><title>${days[i]}：${n}項目</title></rect>`}).join('');
+ const labels=days.map((d,i)=>[0,5,10,15,20,25,29].includes(i)?`<text x="${L+(i+.5)*step}" y="${H-12}" text-anchor="middle">${d.slice(5).replace('-','/')}</text>`:'').join('');
+ return '<div class="dash-panel"><div class="dash-panel-head"><h2>インシデント公表推移</h2>'+btn('詳細分析 →','data-nav="bi"','small ghost')+'</div><div class="dash-metric"><strong>'+total+'</strong><span>直近30日間の掲載項目</span></div><svg class="dash-chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="直近30日の日別公表項目数">'+grid+bars+labels+'</svg><div class="fine">'+days[0]+' 〜 '+days[29]+' ｜ 初回公表日基準・初回不明を除外。国内全体の発生件数ではありません。</div></div>';
+}
+function dashWatch(){
+ const watchDate=v=>[v.sourceUpdated,v.published,v.checked].map(x=>String(x||'').match(/^\d{4}-\d{2}-\d{2}/)?.[0]).find(Boolean)||''; const order=(a,b)=>watchDate(b).localeCompare(watchDate(a));
+ const recent=[...DATA.vulnerabilities].sort(order),confirmed=recent.filter(v=>v.exploitationTone==='red');
+ const watch=[...confirmed.slice(0,4),...recent.filter(v=>!confirmed.slice(0,4).includes(v)).slice(0,2)];
+ return '<div class="dash-panel"><div class="dash-panel-head"><h2>重点ウォッチ</h2>'+btn('全件 →','data-threat-tab="vulnerabilities"','small ghost')+'</div><div class="dash-watch">'+watch.map(v=>'<button class="dash-watch-item" data-vuln="'+esc(v.id)+'"><span class="dash-dot '+(v.exploitationTone==='red'?'red':'')+'"></span><span><strong>'+esc(v.product)+'</strong><small>'+esc(vulnReference(v))+' · '+esc(v.sourceUpdated||v.published||'日付不明')+'</small><small class="line-clamp-2">'+esc(v.exploitation||'悪用状況未確認')+'</small></span><span aria-hidden="true">›</span></button>').join('')+'</div><div class="fine">既存カードの赤表示（悪用等の注意情報）4件と最近の更新2件を優先。自組織の該当条件は詳細で確認。</div></div>';
+}
+function dashShortcuts(){return '<div class="dash-section"><div class="section-top"><h2>実務支援ショートカット</h2></div><div class="dash-shortcuts">'+[['✓','セキュリティ点検','点検シート・IT-BCP','data-bcp-tab="checks"'],['✉','注意喚起文案','教職員・管理者向け','data-bcp-tab="notices"'],['▤','対策プレイブック','症状別の対応手順','data-nav="response-patterns"']].map(([icon,title,sub,attr])=>'<button class="dash-shortcut" '+attr+'><span class="dash-symbol" aria-hidden="true">'+icon+'</span><span><strong>'+title+'</strong><small>'+sub+'</small></span></button>').join('')+'</div></div>';}
+function dashKpis(){return '<div class="dash-kpis" aria-label="収録データ件数">'+[['インシデント',DATA.incidents.length,'掲載項目','data-nav="incidents"'],['脆弱性',DATA.vulnerabilities.length,'テーマ','data-threat-tab="vulnerabilities"'],['攻撃アクター',DATA.actors.length,'グループ','data-threat-tab="actors" data-actor-tab="directory"'],['犯罪・脅威動向',DATA.actorTimeline.length,'掲載項目','data-threat-tab="actors" data-actor-tab="timeline"']].map(([label,count,unit,attr])=>'<button type="button" class="dash-kpi" '+attr+'><span class="dash-kpi-label">'+label+'</span><span class="dash-kpi-value">'+count.toLocaleString('ja-JP')+'<span class="dash-kpi-unit">'+unit+'</span></span></button>').join('')+'</div>';}
 function renderHome(){
  const updates=DATA.incidents.filter(r=>r.updated===DATA.meta.incidentSnapshotDate).sort((a,b)=>(b.sourceUpdated||b.date).localeCompare(a.sourceUpdated||a.date));
  const vulnUpdates=DATA.vulnerabilities.filter(v=>v.updated===DATA.meta.compiledDate).sort((a,b)=>b.sourceUpdated.localeCompare(a.sourceUpdated));
@@ -56181,7 +56731,7 @@ function renderHome(){
  const filteredEntries=allOrdered.filter(e=>state.homeFilter==='all'?true:state.homeFilter==='incident'?e.kind==='incident':e.kind==='vuln');
  const visible=state.homeFilter==='all'?filteredEntries.slice(0,12):filteredEntries;
  const updateRows=visible.map(e=>{const v=e.item,isVuln=e.kind==='vuln';return '<article class="update-row"><div>'+badge(isVuln?v.kindLabel||'脆弱性':v.batch||v.changeType||'更新',isVuln?'teal':v.batch==='続報'?'amber':'teal')+(isVuln?badge(v.exploitation,v.exploitationTone||'red'):badge(v.status,statusTone(v.status)))+'<div class="fine tabular">'+esc(v.sourceUpdated||v.date)+'</div></div><div><div class="org">'+esc(isVuln?v.product+'：'+vulnReference(v):v.org)+'</div><p class="line-clamp-2" title="'+esc(v.change||v.title||v.impact)+'">'+esc(v.change||v.title||v.impact)+'</p><div class="exclude-tags">'+(isVuln?'':extractExcludeTags(v).map(t=>'<span class="exclude-tag">'+esc(t)+'</span>').join(''))+'</div></div>'+btn(isVuln?'脆弱性の詳細':'事例の詳細',(isVuln?'data-vuln="':'data-case="')+v.id+'"','small primary')+'</article>';}).join('');
- $('view-home').innerHTML=head("WHAT'S NEW / BRIEFING",'今回の更新（'+esc(DATA.meta.incidentSnapshotDate)+' 時点）','直近で追加・続報されたインシデントと脆弱性の差分を最優先で確認できます。気になる事案から詳細確認やIT-BCPツールでの点検へ進めます。',btn('インシデント一覧を検索','data-nav="incidents"','primary')+btn('IT-BCPツールを開く','data-nav="bcp-tools"'))+
+ $('view-home').innerHTML='<div class="dash-head"><div><div class="eyebrow">SECURITY OVERVIEW</div><h1>ダッシュボード</h1></div><div class="dash-date">情報基準日　'+esc(DATA.meta.incidentSnapshotDate)+'</div></div>'+dashKpis()+'<div class="dash-grid">'+dashTrend()+dashWatch()+'</div>'+dashShortcuts()+'<div class="dash-section">'+
   '<div class="section-top" style="margin-top:4px"><div><h2>本日の追加・更新一覧 <span class="subtle tabular">（全'+entries.length+'件：インシデント '+updates.length+'件 ／ 脆弱性 '+vulnUpdates.length+'件）</span></h2><p class="fine">訂正・対応判断に関わる重要更新を優先表示しています。日付は公表・続報日です。</p></div>'+
   '<div class="tools" role="group" aria-label="更新種別の絞り込み">'+
    '<button type="button" class="pill-btn" data-home-filter="all" aria-pressed="'+(state.homeFilter==='all'?'true':'false')+'">すべて（主要'+Math.min(12,allOrdered.length)+'件）</button>'+
@@ -56189,11 +56739,7 @@ function renderHome(){
    '<button type="button" class="pill-btn" data-home-filter="vuln" aria-pressed="'+(state.homeFilter==='vuln'?'true':'false')+'">🛡️ 脆弱性・製品対応（'+vulnUpdates.length+'件すべて）</button>'+
   '</div></div>'+
   '<div class="card">'+updateRows+'<div class="tools" style="margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)"><span class="fine">一覧画面でさらに詳しく絞り込む：</span>'+btn('インシデントの更新分を一覧表で開く','data-action="updates"','small')+btn('脆弱性ウォッチ全件を開く','data-threat-tab="vulnerabilities"','small')+'</div></div>'+
-  '<div class="section-top"><div><h2>関連テーマから点検・周知へ進む <span class="badge teal">IT-BCPツール連動</span></h2><p class="fine">掲載情報に関連する点検テーマについて、自組織の環境点検や社内周知文の作成へワンクリックで進めます。</p></div>'+btn('IT-BCPツールへ','data-nav="bcp-tools"','small')+'</div>'+
-  '<div class="action-shortcut-grid">'+
-  DATA.actions.map((a,i)=>'<article class="action-shortcut"><div><div class="num" style="margin-bottom:3px">PRIORITY CHECK 0'+(i+1)+'</div><h3>'+esc(a.title)+'</h3><p class="condition">対象条件：'+esc(a.condition)+'</p><p class="subtle">'+esc(a.why)+'</p><div class="tools">'+btn('✓ 自組織を点検','data-check="'+a.check+'"','small primary')+btn('✉ 注意喚起文を作成','data-notice="'+a.notice+'"','small')+btn('関連事例を見る','data-theme="'+a.tech+'"','small ghost')+'</div></div></article>').join('')+'</div>'+
-  '<div class="section-top"><h2>収録データ全体のサマリー</h2><span class="fine">独立した攻撃件数・国内全件の統計ではありません</span></div>'+
-  kpis(DATA.incidents)+
+  '</div>'+
   '<details class="card" style="margin-top:16px"><summary><span><h3>更新履歴</h3><span class="fine">情報基準 '+esc(DATA.meta.incidentSnapshotDate)+' ／ 画面改訂 '+esc(DATA.meta.uiReviewed)+' ／ v'+esc(DATA.meta.version)+'</span></span></summary><div class="content">'+[...DATA.meta.changelog].reverse().map(h=>'<div class="history-row"><time>'+esc(h.date)+'</time><div>'+badge(h.version||'初版')+esc(h.text)+'</div></div>').join('')+'</div></details>'+
   '<div class="callout amber">情報を利用するときは、各項目の確認日・調査状況・出典を確認してください。いま異常が起きている場合は画面右上の「緊急時の初動対応」から症状別の初動手順を確認できます。</div>';
 }
@@ -56748,7 +57294,7 @@ function goCheck(id,caseId=''){closeDialogs();state.checkId=id;state.checkCaseId
 function goNotice(type,reference=null){closeDialogs();state.noticeType=type;state.noticeReference=reference;state.noticeText='';state.bcpTab='notices';go('bcp-tools');}
 function focusTech(id){closeDialogs();state.threatTab='techniques';go('threats');const d=$('tech-'+id);if(d){d.open=true;d.scrollIntoView({block:'start'});}}
 function focusVuln(id){if(!byId(DATA.vulnerabilities,id))return;state.vulnQuery='';state.vulnFilter='all';closeDialogs();state.threatTab='vulnerabilities';go('threats');const el=$(id);if(el){el.open=true;el.scrollIntoView({block:'start'});}}
-function csvCell(v){let s=String(v==null?'':v);if(/^[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}
+function csvCell(v){let s=String(v==null?'':v);if(/^[\s\uFEFF]*[=+\-@]|^[\t\r\n]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}
 function csvText(rows){return '\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n');}
 function download(name,content,type='text/plain;charset=utf-8'){
  const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
@@ -56826,14 +57372,34 @@ function renderAbout(){
   '<div class="tools">'+btn('使い方を印刷','data-action="print"')+'</div>';
  openDialog('about-dialog');
 }
+const impactHeaders=['管理ID','種別','システム・HP名','所管部署','提供事業者','製品・サービス名','技術・ミドルウェア','バージョン','公開範囲','認証方式','MFA','重要度','URL','照合キーワード'];
+const impactState={assets:[],hits:[],message:'',ran:false};
+function parseImpactCsv(text){
+ text=text.replace(/^\uFEFF/,'');let rows=[],row=[],cell='',quoted=false,closed=false;
+ for(let i=0;i<text.length;i++){let c=text[i];if(quoted){if(c==='"'){if(text[i+1]==='"'){cell+='"';i++;}else{quoted=false;closed=true;}}else cell+=c;continue;}
+ if(c==='"'&&!cell&&!closed){quoted=true;continue;}if(c===','||c==='\r'||c==='\n'){row.push(cell);cell='';closed=false;if(c!==','){if(c==='\r'&&text[i+1]==='\n')i++;rows.push(row);row=[];}continue;}if(closed||c==='"')throw Error('CSVの引用符が不正です');cell+=c;}
+ if(quoted)throw Error('CSVの引用符が閉じていません');if(cell||row.length||closed){row.push(cell);rows.push(row);}return rows.filter(r=>r.some(x=>x.trim()));
+}
+const impactNorm=x=>String(x||'').normalize('NFKC').toLowerCase().trim();
+function impactContains(text,term){const t=impactNorm(term),s=impactNorm(text);if(!t)return false;if(/^[a-z0-9 ._+/-]+$/.test(t)){const q=t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return new RegExp('(^|[^a-z0-9])'+q+'($|[^a-z0-9])','i').test(s);}return s.includes(t);}
+function impactTerms(a){const excluded=new Set(['web','http','https','api','saas','cloud','クラウド','サーバー','システム','不明','なし','その他','vpn','mfa','sso','id','os','cms']);return [...new Set([a[2],a[4],...a[5].split(/[;；、\n]/),...a[6].split(/[;；、\n]/),...a[13].split(/[;；、\n]/)].map(x=>x.trim()).filter(x=>x.length>=2&&!excluded.has(impactNorm(x))))];}
+function runImpact(assets){const hits=[];const records=[...DATA.incidents.map(r=>({kind:'incident',id:r.id,name:r.org,date:r.sourceUpdated||r.date,status:r.status,fields:[['組織名',r.org],['対象範囲',r.scope],['経緯・影響',r.impact]],sources:r.sources,action:r.action})),...DATA.vulnerabilities.map(v=>({kind:'vuln',id:v.id,name:v.product+'：'+v.title,date:v.sourceUpdated||v.published,status:v.exploitation,fields:[['製品名',v.product],['識別子',(v.identifiers||[]).join(' ')],['タイトル',v.title],['対象条件',v.conditions],['事業者',(v.providers||[]).map(p=>p.provider).join(' / ')]],sources:v.sources,action:v.fix}))];
+ for(const a of assets){const terms=impactTerms(a);for(const r of records){const evidence=[];for(const term of terms)for(const [label,val] of r.fields)if(impactContains(val,term))evidence.push(term+'（'+label+'）');if(evidence.length)hits.push({asset:a,record:r,evidence:[...new Set(evidence)],decision:'未確認',note:''});}}return hits.sort((a,b)=>String(b.record.date||'').localeCompare(String(a.record.date||'')));}
+function renderImpact(){const st=impactState;const count=st.assets.length,matched=new Set(st.hits.map(h=>h.asset[0])).size;
+ $('view-impact').innerHTML=head('SYSTEM IMPACT REVIEW','システム影響調査','学内システム・HP台帳とインシデント・脆弱性をローカルで突合し、確認候補を抽出します。')+'<div class="card"><h2>1. 台帳の読み込み</h2><p>UTF-8 CSV（指定ヘッダー）。製品・技術・照合キーワードはセミコロン区切りで複数指定できます。台帳は外部送信・永続保存しません。</p><div class="impact-controls"><button class="btn" id="impact-template">CSVテンプレート</button><input type="file" id="impact-file" accept=".csv,text/csv" aria-label="台帳CSV"><button class="btn primary" id="impact-run" '+(!count?'disabled':'')+'>突合を実行</button><button class="btn" id="impact-clear">クリア</button></div><p role="status" class="fine">'+esc(st.message||'台帳未読込')+'</p><div class="callout amber">文字列一致は影響確認の候補です。対象バージョン・利用期間・構成・公開範囲・責任分界は担当者が確認してください。一致なしは安全を意味しません。</div></div><div class="hub-overview" style="margin-top:16px">'+[[count,'読み込み台帳'],[matched,'候補あり（台帳数）'],[st.ran?count-matched:'—','候補なし（台帳数）'],[st.hits.length,'候補（組合せ数）']].map(([n,l])=>'<div class="hub-stat"><span>'+l+'</span><strong>'+n+'</strong></div>').join('')+'</div><div class="card"><div class="section-top"><h2>2. 確認候補と判定</h2><div class="tools no-print"><button class="btn" id="impact-export" '+(!st.ran?'disabled':'')+'>レポートCSV出力</button><button class="btn" data-action="print">印刷・PDF</button></div></div><p class="fine">情報基準 '+esc(DATA.meta.incidentSnapshotDate)+' ／ 候補の判定・メモはこの画面内で編集できます。</p><div class="table-wrap"><table class="data-table impact-table"><thead><tr><th>台帳</th><th>区分・公表日</th><th>関連情報・出典</th><th>一致根拠</th><th>判定・メモ</th></tr></thead><tbody>'+st.hits.map((h,i)=>'<tr><td>'+esc(h.asset[0]+' '+h.asset[2])+'<br><span class="fine">'+esc(h.asset[3])+'</span></td><td>'+esc(h.record.kind==='incident'?'インシデント':'脆弱性')+'<br>'+esc(h.record.date)+'</td><td>'+btn(h.record.name,h.record.kind==='incident'?'data-case="'+esc(h.record.id)+'"':'data-vuln="'+esc(h.record.id)+'"','small')+sources(h.record.sources)+'</td><td>'+esc(h.evidence.join('、'))+'</td><td><select data-impact-decision="'+i+'" aria-label="判定">'+['未確認','確認中','影響あり','影響なし','対象外'].map(v=>'<option '+(v===h.decision?'selected':'')+'>'+v+'</option>').join('')+'</select><input data-impact-note="'+i+'" aria-label="確認メモ" placeholder="確認根拠・対応" value="'+esc(h.note)+'"></td></tr>').join('')+'</tbody></table></div>'+(!st.hits.length?'<p class="fine">'+(st.ran?'一致候補なし。台帳の記載漏れや別名も確認してください。':'突合実行後に候補が表示されます。')+'</p>':'')+'</div>';}
+function impactReport(){const rows=[['情報基準','管理ID','種別','システム・HP名','所管部署','提供事業者','製品・サービス名','技術','バージョン','公開範囲','認証方式','MFA','重要度','URL','区分','情報ID','関連情報','公表・続報日','公表状況','一致根拠','判定','確認メモ','公表元対応・修正','出典URL']];for(const a of impactState.assets){const hits=impactState.hits.filter(h=>h.asset===a);for(const h of hits.length?hits:[null])rows.push([DATA.meta.incidentSnapshotDate,...a.slice(0,13),h?(h.record.kind==='incident'?'インシデント':'脆弱性'):'候補なし',h?.record.id||'',h?.record.name||'',h?.record.date||'',h?.record.status||'',h?.evidence.join('、')||'',h?.decision||'未確認',h?.note||'',h?.record.action||'',(h?.record.sources||[]).map(s=>s.url).join(' ; ')]);}return rows;}
+document.addEventListener('change',async e=>{if(e.target.id==='impact-file'){const file=e.target.files[0];if(!file)return;try{if(file.size>2e6)throw Error('2MB以下のCSVを指定してください');const rows=parseImpactCsv(await file.text());if(!rows.length||rows[0].join('\0')!==impactHeaders.join('\0'))throw Error('指定ヘッダーと一致しません。テンプレートをご利用ください');const assets=rows.slice(1);if(assets.length>1000||assets.some(r=>r.length!==impactHeaders.length||!r[0].trim()||!r[2].trim())||new Set(assets.map(r=>r[0].trim())).size!==assets.length)throw Error('1000行以下、管理ID・名称必須、ID重複不可、列数一致が必要です');impactState.assets=assets;impactState.hits=[];impactState.ran=false;impactState.message=assets.length+'件を読み込みました。';}catch(err){impactState.assets=[];impactState.hits=[];impactState.ran=false;impactState.message='読み込みエラー：'+err.message;}if(state.view==='impact')renderImpact();}else if(e.target.dataset.impactDecision!==undefined){impactState.hits[+e.target.dataset.impactDecision].decision=e.target.value;}});
+document.addEventListener('input',e=>{if(e.target.dataset.impactNote!==undefined)impactState.hits[+e.target.dataset.impactNote].note=e.target.value;});
+document.addEventListener('click',e=>{const id=e.target.closest('button')?.id;if(id==='impact-template')download('system_inventory_template.csv',csvText([impactHeaders]),'text/csv;charset=utf-8');if(id==='impact-run'){impactState.hits=runImpact(impactState.assets);impactState.ran=true;impactState.message=impactState.assets.length+'件の突合が完了しました。';renderImpact();}if(id==='impact-clear'){Object.assign(impactState,{assets:[],hits:[],ran:false,message:''});renderImpact();}if(id==='impact-export')download('system_impact_report.csv',csvText(impactReport()),'text/csv;charset=utf-8');});
+
 function renderView(){
  if(state.view==='checks'){state.bcpTab='checks';state.view='bcp-tools';}
  if(state.view==='notices'){state.bcpTab='notices';state.view='bcp-tools';}
  $('shared-filters').hidden=!['incidents','bi'].includes(state.view);
  for(const v of views){const sec=$('view-'+v);if(sec)sec.hidden=v!==state.view;}
- document.querySelectorAll('[data-nav]').forEach(el=>{if(el.classList.contains('nav-btn')){if(el.dataset.nav===state.view)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');}});
+ document.querySelectorAll('.hub-sidebar .nav-btn').forEach(el=>{const d=el.dataset;const active=d.nav===state.view||(state.view==='threats'&&(d.threatTab===state.threatTab||(state.threatTab==='techniques'&&d.threatTab==='actors')))||(state.view==='bcp-tools'&&d.bcpTab===state.bcpTab);if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
  if(['incidents','bi'].includes(state.view))renderFilters();
- ({home:renderHome,incidents:renderIncidents,bi:renderBi,threats:renderThreats,'response-patterns':renderResponsePatterns,'ai-selfcheck':renderAiSelfCheck,'bcp-tools':renderBcpTools,checks:renderBcpTools,notices:renderBcpTools}[state.view])();
+ ({impact:renderImpact,home:renderHome,incidents:renderIncidents,bi:renderBi,threats:renderThreats,'response-patterns':renderResponsePatterns,'ai-selfcheck':renderAiSelfCheck,'bcp-tools':renderBcpTools,checks:renderBcpTools,notices:renderBcpTools}[state.view])();
 }
 function go(view,hash=true){if(!views.includes(view))return;state.view=view;renderView();if(hash&&location.hash!=='#'+view)location.hash=view;$('main').focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});}
 function printCurrent(){document.body.classList.toggle('print-dialog',!!document.querySelector('dialog[open]'));window.print();}
@@ -56865,7 +57431,7 @@ document.addEventListener('click',async e=>{
  if(d.techCheck){goCheck(matchingChecks(d.techCheck)[0]?.id||'');return;}
  if(d.theme){closeDialogs();state.filters=defaultFilters();state.filters.theme=d.theme;state.page=0;go('incidents');return;}
  if(d.ir){showEmergency(d.ir);return;}
- if(d.actorTab){state.actorTab=d.actorTab;renderThreats();return;}
+ if(d.actorTab){state.actorTab=d.actorTab;if(d.threatTab){state.threatTab=d.threatTab;closeDialogs();go('threats');}else renderThreats();return;}
  if(d.actorReset){state.actorQuery='';state.actorCategory='';renderThreats();return;}
  if(d.actorFocus){state.threatTab='actors';state.actorTab='directory';state.actorQuery='';state.actorCategory='';go('threats');const el=$(d.actorFocus);if(el){el.open=true;el.scrollIntoView({block:'start'});el.querySelector('summary').focus();}return;}
  if(d.homeFilter){state.homeFilter=d.homeFilter;renderHome();return;}
@@ -56894,7 +57460,7 @@ document.addEventListener('click',async e=>{
   else{state.filters.start=d.day;state.filters.end=d.day;}
   state.page=0;renderFilters();renderDataViews();return;
  }
- if(d.bcpTab){state.bcpTab=d.bcpTab;if(state.view!=='bcp-tools')go('bcp-tools');else renderBcpTools();return;}
+ if(d.bcpTab){state.bcpTab=d.bcpTab;if(state.view!=='bcp-tools')go('bcp-tools');else renderView();return;}
  if(d.vulnFilter){state.vulnFilter=d.vulnFilter;renderThreats();return;}
  if(d.vulnExpand!==undefined){document.querySelectorAll('[data-vuln-card]').forEach(el=>{if(!el.hidden)el.open=d.vulnExpand==='1';});return;}
  if(d.vulnBcp){
@@ -56988,7 +57554,7 @@ function handleHash(){
  else if(views.includes(hash)){if(hash!==state.view)go(hash,false);}
 }
 window.addEventListener('hashchange',handleHash);
-$('edition').innerHTML='事例基準 '+esc(DATA.meta.incidentSnapshotDate)+'<br>画面改訂 '+esc(DATA.meta.uiReviewed)+' ／ v'+esc(DATA.meta.version);
+$('side-version').textContent='v'+DATA.meta.version; $('edition').innerHTML='v'+esc(DATA.meta.version)+'<br>事例基準 '+esc(DATA.meta.incidentSnapshotDate)+'<br>画面改訂 '+esc(DATA.meta.uiReviewed);
 const ageDays=Math.floor((Date.now()-Date.parse(DATA.meta.compiledDate+'T00:00:00+09:00'))/86400000);
 if(ageDays>7){$('stale-banner').textContent='この配布版の生成から'+ageDays+'日経過しています。個々の情報確認日と公式の最新情報を確認してください。';$('stale-banner').hidden=false;}
 renderView();handleHash();
