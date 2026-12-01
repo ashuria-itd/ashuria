@@ -205,27 +205,27 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 {
   "meta": {
     "schemaVersion": "1.0",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "title": "セキュリティインテリジェンスハブ",
-    "compiledDate": "2026-12-01",
-    "incidentSnapshotDate": "2026-12-01",
+    "compiledDate": "2026-12-02",
+    "incidentSnapshotDate": "2026-12-02",
     "technicalReviewed": "2026-10-25",
     "timezone": "Asia/Tokyo",
-    "incidentSource": "v1.0.63の673事例・全IDを保持。独立5事案・関連2組織を追加し、既存4事例を更新。",
-    "coverage": "2026-11-30 07:01 JST～2026-12-01 07:00 JSTを主対象に、直近7日・30日、大学・教育、委託先波及、追跡対象を照合。",
-    "vulnerabilityCoverage": "既存130テーマを保持。AWS Strands Agents Toolsを追加し、Siemens 11月月例を11/30更新へ反映。",
-    "verification": "673事例・130テーマ・16アクター・28動向を基準に、680事例・131テーマ・16アクター・28動向へ更新。JSON・ID・参照・JavaScript・単一HTML・ZIPを検証。実ブラウザー確認範囲は完了報告に記載。",
+    "incidentSource": "v2.0.0の680事例・全IDを保持。独立9事案・関連1組織を追加し、既存1事例を続報更新。",
+    "coverage": "2026-12-01 07:06 JST～2026-12-02 06:56 JSTを主対象に、直近7日・30日、大学・研究、委託先波及、追跡対象を照合。",
+    "vulnerabilityCoverage": "既存131テーマを保持。Movable Type実悪用とApache Struts 2複数脆弱性を追加し、ロリポップ・MT Cloudの事業者対応を同じカードへ反映。",
+    "verification": "680事例・131テーマ・16アクター・28動向を基準に、690事例・133テーマ・16アクター・28動向へ更新。JSON・ID・参照・JavaScript・単一HTML・ZIPを検証。実ブラウザー確認範囲は完了報告に記載。",
     "reconciliation": {
       "newerRows": 180,
       "olderBiRows": 155,
       "preservedIds": 345,
       "addedAgainstBi": 28,
-      "previousRows": 673,
-      "addedThisUpdate": 7,
-      "updatedThisUpdate": 4,
-      "currentRows": 680,
-      "associationThisUpdate": 2,
-      "referenceFixesThisUpdate": 0
+      "previousRows": 680,
+      "addedThisUpdate": 10,
+      "updatedThisUpdate": 1,
+      "currentRows": 690,
+      "associationThisUpdate": 1,
+      "referenceFixesThisUpdate": 1
     },
     "changelog": [
       {
@@ -556,14 +556,19 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "date": "2026-12-01",
         "version": "2.0.0",
         "text": "正式版移行。左側メニュー、主要4指標、30日公表推移、重点ウォッチ、実務支援ショートカット、システム影響調査（CSV突合・判定・出力）を採用。調査データ・基準日・日次差分はv1.0.64から変更なし。"
+      },
+      {
+        "date": "2026-12-02",
+        "version": "2.0.1",
+        "text": "独立9事案・Fireworks AI関連1組織を追加し、リサーチパネルを続報更新。Movable Typeの実悪用とApache Struts 2の複数脆弱性を追加し、ロリポップ・MT Cloudの対応を整理。690事例・133脆弱性・16アクター・28動向。v2正式UIとシステム影響調査を維持。"
       }
     ],
     "playbookReviewed": "2026-11-06",
     "actorReviewed": "2026-10-25",
     "uiReviewed": "2026-12-01",
-    "researchNotes": "11/25日次：JAXA、カード情報、委託先波及、SaaS JavaScript注入、実悪用KEV、大学・医療研究・認証基盤・メール・AI運用を重点確認。",
-    "vulnerabilitySupplementChecked": "2026-11-24",
-    "actorSupplementChecked": "2026-11-24"
+    "researchNotes": "12/2日次：研究・教育、公開CMS、メールSaaS、M365、外部ストレージ、AI再委託先を重点確認。件数単位・対象外・二次被害を分離。",
+    "vulnerabilitySupplementChecked": "2026-12-02",
+    "actorSupplementChecked": "2026-12-02"
   },
   "incidents": [
     {
@@ -28655,11 +28660,11 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
     },
     {
       "dateBasis": "初回公表日",
-      "checked": "2026-11-24",
-      "updated": "2026-11-24",
-      "batch": "2026-11-24日次更新",
-      "changeType": "新規追加",
-      "evidence": "2026-11-24（JST）に被害組織または提供元の公式本文を確認。公表事実・可能性・対象外・調査中を区別。",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "batch": "2026-12-02日次更新",
+      "changeType": "続報更新",
+      "evidence": "2026-12-02（JST）に本人公式の12月1日更新本文を確認。確定漏えい、可能性、件数単位、認証対応を区別。",
       "id": "inc-ill-saas-testenv-20261122",
       "date": "2026-11-22",
       "sourceUpdated": "2026-11-22",
@@ -28707,38 +28712,46 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       "evidence": "2026-11-24（JST）に被害組織または提供元の公式本文を確認。公表事実・可能性・対象外・調査中を区別。",
       "id": "inc-research-panel-20261121",
       "date": "2026-11-21",
-      "sourceUpdated": "2026-11-21",
+      "sourceUpdated": "2026-12-01",
       "org": "リサーチパネル",
       "industry": "調査・ポイントサービス",
-      "status": "検索機能の脆弱性を悪用した不正アクセス、ログイン情報を含む登録情報が閲覧された可能性",
+      "status": "検索機能等への不正アクセス、6,955件の漏えい確認と別経路の追加影響可能性",
       "cat": [
         "不正アクセス",
         "脆弱性悪用",
         "情報漏えいの可能性",
         "パスワード"
       ],
-      "info": "11月20日23:10に不正アクセスを検知し、23:36に検索機能を停止。ログイン用メールアドレス・パスワード、氏名、性別、郵便番号、リサーチパネルID、ECナビIDが閲覧された可能性。",
-      "scope": "一部パスワードが不可逆変換されていない状態で保存されていたため、該当パスワードを無効化。範囲・件数は調査中。11月21日05:10に改修後、検索機能を再開。",
+      "info": "11月20日に検索機能への不正アクセスを検知。会員6,955件についてログイン用メールアドレス・パスワード、氏名、性別、郵便番号、リサーチパネルID、ECナビIDの漏えいを確認。別の入口から、退会者最大47,367件とメールアドレスのみ最大62,550件にもアクセスされた可能性が判明。",
+      "scope": "別経路では少なくとも9件（うち退会者1件）が閲覧され、ほか少数は対象特定不能。不可逆変換されていなかった一部パスワードを削除・無効化し、11月26日23時に全会員をログアウト。件数は重複し得るため人数として合算しない。",
       "impact": "認証情報の再利用による他サービス侵害やポイント交換の不正利用を想定し、本人確認と監視が必要。",
-      "exclude": "クレジットカード情報、マイナンバーは収集しておらず対象外。具体的なポイント不正交換は公表時点で未確認。",
+      "exclude": "クレジットカード情報、マイナンバーは収集しておらず対象外。11月26日時点でポイントの不正交換は確認されていない。",
       "action": "該当者のパスワード無効化と再設定、セッション・APIトークン、ポイント交換、検索機能ログ、同一資格情報の横断利用を確認。",
       "sources": [
         {
           "label": "リサーチパネル｜11/21公式",
           "url": "https://research-panel.jp/faq/?article_id=1743&genre_id=0&mode=article_simple"
+        },
+        {
+          "label": "リサーチパネル｜12/1更新",
+          "url": "https://research-panel.jp/faq/?article_id=1743&genre_id=0&mode=article_simple"
         }
       ],
       "secondary": {
         "status": "報告なし（公表日時点）",
-        "date": "2026-11-21",
-        "checked": "2026-11-24",
-        "text": "ポイント交換の監視強化は、具体的な不正利用確認とは区別。"
+        "date": "2026-12-01",
+        "checked": "2026-12-02",
+        "text": "11月26日時点でポイントの不正交換は確認されていない。注意喚起・監視と被害確認を区別。"
       },
-      "change": "検索機能の脆弱性悪用と、平文相当で保存された一部パスワードの無効化を区別して追加。",
+      "change": "6,955件の漏えい確認、別経路の最大47,367件・62,550件、少なくとも9件閲覧、全セッション失効を続報反映。",
       "history": [
         {
           "date": "2026-11-24",
           "text": "検索機能の脆弱性悪用と、平文相当で保存された一部パスワードの無効化を区別して追加。"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "12月1日公式更新に基づき、確定漏えい6,955件、別経路の追加可能性、閲覧確認、全セッション失効を反映。"
         }
       ]
     },
@@ -31942,6 +31955,453 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         {
           "date": "2026-12-01",
           "text": "学校公式公表を提供元事案の関連項目として追加。"
+        }
+      ]
+    },
+    {
+      "id": "inc-nims-webservers-20261201",
+      "date": "2026-12-01",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-01",
+      "org": "物質・材料研究機構（NIMS）／公開Webサーバ",
+      "industry": "研究機関・教育",
+      "cat": [
+        "不正アクセス",
+        "情報漏えいの可能性",
+        "サービス停止"
+      ],
+      "status": "複数Webサーバに不正アクセス痕跡、約1,300人分は漏えい有無を調査中",
+      "info": "11月20日、研究情報の公開やイベント申込に使う複数Webサーバへの不正アクセス痕跡を確認。参加者等の氏名、所属、役職、メール、住所、電話等約1,300人分を保有していた。",
+      "scope": "対象サーバを停止し、影響可能性のある他サーバも外部アクセスを遮断。漏えい有無・侵入経路・影響範囲は調査中。",
+      "impact": "研究・イベント公開、申込受付の停止と代替、公開Webと研究データ基盤の分離、長期ログ保全が論点。",
+      "exclude": "非公開の機微な研究データは対象サーバに保管されておらず、NIMS Materials Data Platform関連システム・データへの影響は公表時点で確認されていない。漏えい確定ではない。",
+      "action": "公開Web・受付フォームの資産台帳、外向き遮断、ログ・Webシェル・改変、静的告知と代替受付、研究系との認証・ネットワーク分離を確認する。",
+      "sources": [
+        {
+          "label": "NIMS｜12/1第1報",
+          "url": "https://www.nims.go.jp/info/2026/202612011.html"
+        }
+      ],
+      "secondary": {
+        "status": "注意喚起のみ・被害未確認",
+        "date": "2026-12-01",
+        "checked": "2026-12-02",
+        "text": "NIMSをかたる不審メールへの注意喚起はあるが、具体的二次被害の確認ではない。"
+      },
+      "change": "公開Web複数台の侵害痕跡、約1,300人分の保有情報、研究データ基盤の影響未確認を分けて追加。",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "batch": "2026-12-02日次更新",
+      "changeType": "新規掲載",
+      "evidence": "本人公式本文を確認。侵害痕跡、保有情報、漏えい調査中、対象外を区別。",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "text": "本人公式第1報に基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-kanken-webservices-20261201",
+      "date": "2026-12-01",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-01",
+      "org": "日本漢字能力検定協会／Webサービス",
+      "industry": "教育・検定",
+      "cat": [
+        "不正アクセス",
+        "情報漏えいの可能性",
+        "サービス停止"
+      ],
+      "status": "複数Webサービスへの不正アクセスを確認し一部停止、個人情報影響は調査中",
+      "info": "協会が運営する一部Webサービスで不正アクセスを確認し、影響拡大防止のため検定結果照会、個人・団体向けページ等のアクセスを停止。",
+      "scope": "影響範囲、個人情報への影響、今後の対策、復旧時期を調査中。必要な場合は対象者へサービス別に連絡する。",
+      "impact": "検定結果照会・申込・団体業務の停止が長期化する場合の問い合わせ、証明、代替受付と再開判断が必要。",
+      "exclude": "対象サービスはクレジットカードを含む決済情報を保持しておらず、決済情報は漏えいしていないと公表。その他の情報漏えいは調査中。",
+      "action": "停止サービスと業務依存、代替照会・受付、認証情報・セッション、Webログ、利用者周知、段階再開条件を確認する。",
+      "sources": [
+        {
+          "label": "日本漢字能力検定協会｜12/1第1報",
+          "url": "https://www.kanken.or.jp/topics/2026/120115865.html"
+        }
+      ],
+      "secondary": {
+        "status": "未公表・未確認",
+        "date": "2026-12-01",
+        "checked": "2026-12-02",
+        "text": "具体的な不正利用・金銭被害は公表されていない。"
+      },
+      "change": "複数サービス停止、個人情報影響調査中、決済情報対象外を分けて追加。",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "batch": "2026-12-02日次更新",
+      "changeType": "新規掲載",
+      "evidence": "本人公式第1報本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "text": "本人公式第1報に基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-infonet-infocms-20261122",
+      "date": "2026-11-22",
+      "dateBasis": "提供元の初回公表日",
+      "sourceUpdated": "2026-12-01",
+      "org": "インフォネット／infoCMS運用サーバ",
+      "industry": "IT・CMS提供元",
+      "cat": [
+        "不正アクセス",
+        "脆弱性悪用",
+        "情報漏えいの可能性",
+        "委託先",
+        "サービス停止"
+      ],
+      "status": "Webアプリ脆弱性を悪用、顧客11組織・96,663人分に外部送信痕跡",
+      "info": "運用サーバ上のWebアプリケーション脆弱性を悪用された。顧客11組織について、氏名・連絡先等を含む個人データが外部送信された痕跡を確認。",
+      "scope": "11組織を合わせ組織内重複を除外した96,663人分。ほかの環境では外部送信痕跡を確認していない。対象サーバを停止・隔離し証拠保全、静的HTMLの暫定サイトへ順次切替。",
+      "impact": "大学・企業等の公開サイト、フォーム、会員機能停止、委託先からの個別通知、静的告知・代替受付が必要。",
+      "exclude": "96,663は11組織を横断した公表単位で、独立攻撃件数ではない。二次被害は公表時点で確認されていない。",
+      "action": "infoCMS利用有無、対象環境、フォーム・会員DB、ログ・改変、静的代替、個別通知、再開条件を提供元と確認する。",
+      "sources": [
+        {
+          "label": "インフォネット｜11/22初報",
+          "url": "https://www.e-infonet.jp/news/detail.html?dispmid=594&itemid=1067"
+        },
+        {
+          "label": "インフォネット｜12/1第4報",
+          "url": "https://www.e-infonet.jp/news/detail.html?dispmid=594&itemid=1071"
+        }
+      ],
+      "secondary": {
+        "status": "公表時点で確認なし",
+        "date": "2026-12-01",
+        "checked": "2026-12-02",
+        "text": "個人情報を悪用した二次被害は確認されていない。"
+      },
+      "change": "提供元事案として、成立原因、11組織・96,663人、静的暫定サイトと機能停止を追加。",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "batch": "2026-12-02日次更新",
+      "changeType": "新規掲載",
+      "evidence": "提供元公式初報・第4報を確認。",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "text": "提供元公式第4報までを照合し新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-whi-cydas-storage-20261125",
+      "date": "2026-11-25",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-01",
+      "org": "WHI Holdings／サイダス・外部クラウドストレージ",
+      "industry": "人事SaaS・委託先",
+      "cat": [
+        "不正アクセス",
+        "認証情報の悪用",
+        "情報漏えい",
+        "委託先",
+        "攻撃者による公開"
+      ],
+      "status": "従業員1アカウントを不正利用、顧客10社の2,222ファイルを取得・一部公開",
+      "info": "11月15日、海外IPから従業員1名のアカウントへ不正ログイン。CTM2.0導入支援に使う外部ストレージから顧客10社の2,222ファイルがダウンロードされ、一部が攻撃者サイトに掲載された。",
+      "scope": "対象情報の内容・量・原因・再発防止は外部専門家と調査継続。CTM2.0本体への侵害とは区別。",
+      "impact": "導入支援ファイルには従業員・設定・資格情報等が含まれ得るため、顧客別の影響確認、資格情報交換、SaaS導入工程の情報管理が必要。",
+      "exclude": "顧客10社の従業員約12万人は漏えい人数ではない。攻撃者サイト掲載の範囲と対象人数は調査中。",
+      "action": "外部ストレージのMFA・セッション・共有範囲・ダウンロードログ、導入資料内の秘密情報、顧客別通知と資格情報交換を確認する。",
+      "sources": [
+        {
+          "label": "WHI Holdings｜12/1第2報",
+          "url": "https://www.whi-holdings.co.jp/ja/news/news-20261201.html"
+        }
+      ],
+      "secondary": {
+        "status": "攻撃者サイト掲載を確認・不正利用は未公表",
+        "date": "2026-12-01",
+        "checked": "2026-12-02",
+        "text": "一部情報の公開は確認されたが、情報を使った金銭被害等は公表されていない。"
+      },
+      "change": "10社・2,222ファイルと一部公開を、約12万人という顧客母数と分離して追加。",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "batch": "2026-12-02日次更新",
+      "changeType": "新規掲載",
+      "evidence": "提供元公式第2報本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "text": "提供元公式第2報に基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-iij-isp-mailsaas-20261130",
+      "date": "2026-11-30",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-30",
+      "org": "IIJ／ISP向けMailSaaSソリューション",
+      "industry": "通信・メールSaaS",
+      "cat": [
+        "不正アクセス",
+        "情報漏えいの可能性",
+        "パスワード",
+        "委託先"
+      ],
+      "status": "1サーバへの不正アクセス、最大13事業者・メール認証情報最大309,342件が対象",
+      "info": "11月19日の不審利用相談を受け調査し、26日に構成サーバ1台の不正アクセス痕跡と外部参照を確認。",
+      "scope": "最大13事業者、メールアドレスとメールパスワード情報最大309,342件。実際に取得された範囲・件数は調査中。サーバを切り離し対象事業者が変更案内に着手。",
+      "impact": "メール乗っ取り、転送・不審送信、パスワード再利用、ISP利用者への大規模通知が必要。",
+      "exclude": "一般法人向けIIJセキュアMX、他xSP向けメール、IIJmio等で本件被害は確認されていない。最大件数は確定漏えい件数ではない。",
+      "action": "対象サービス・事業者を確認し、パスワード変更、全セッション・アプリパスワード失効、転送・送信ログ、同一パスワード利用を点検する。",
+      "sources": [
+        {
+          "label": "IIJ｜11/30公式",
+          "url": "https://www.iij.ad.jp/news/pressrelease/2026/1130.html"
+        }
+      ],
+      "secondary": {
+        "status": "未公表・未確認",
+        "date": "2026-11-30",
+        "checked": "2026-12-02",
+        "text": "不審利用記録は検知契機だが、利用者の具体的二次被害は公表されていない。"
+      },
+      "change": "最大13事業者・309,342件、対象外サービス、実取得範囲調査中を分けて追加。",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "batch": "2026-12-02日次更新",
+      "changeType": "新規掲載",
+      "evidence": "提供元公式本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "text": "提供元公式公表に基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-asean-japan-m365-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "国際機関日本アセアンセンター／Microsoft 365",
+      "industry": "国際機関・行政",
+      "cat": [
+        "フィッシング",
+        "認証情報の悪用",
+        "不正アクセス",
+        "情報漏えいの可能性"
+      ],
+      "status": "偽装メールを起点にM365アカウントを不正利用、監査ログ上4,110通へアクセス",
+      "info": "2026年6月の偽装メールをきっかけに別職員のM365アカウントが不正利用され、7月30日の関係機関連絡で把握。",
+      "scope": "監査ログ上4,110通の閲覧記録。氏名、所属、メール、本文・添付の情報が対象となる可能性があり、人数は調査中。",
+      "impact": "長期滞在、メール・添付の機密性、関係者へのなりすまし、国際連絡の継続が論点。",
+      "exclude": "パスポート番号、銀行口座情報、パスワードの漏えい事実は確認されていない。4,110はメール通数で人数ではない。",
+      "action": "耐フィッシングMFA、全セッション失効、受信規則・OAuth同意、監査ログ、関係者通知、正規連絡の識別を確認する。",
+      "sources": [
+        {
+          "label": "日本アセアンセンター｜11/27公式",
+          "url": "https://www.asean.or.jp/announcement/20261127/"
+        }
+      ],
+      "secondary": {
+        "status": "未公表・未確認",
+        "date": "2026-11-27",
+        "checked": "2026-12-02",
+        "text": "具体的な二次被害は公表されていない。"
+      },
+      "change": "4,110通と対象人数を分離し、偽装メール起点・検知時期・対象外情報を追加。",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "batch": "2026-12-02日次更新",
+      "changeType": "新規掲載",
+      "evidence": "本人公式本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "text": "本人公式公表に基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-okinawa-ogb-m365-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "沖縄総合事務局／Microsoft 365",
+      "industry": "行政",
+      "cat": [
+        "認証情報の悪用",
+        "不正アクセス",
+        "情報漏えいの可能性"
+      ],
+      "status": "M365の15アカウントを不正利用、68,091通に個人情報漏えいのおそれ",
+      "info": "2024年6月から2026年7月までに15アカウントで送受信された68,091通の一部が外部へ漏えいしたおそれ。",
+      "scope": "氏名7,900件、所属1,432件、メール9,567件、電話1,343件、住所107件等を項目別に公表。調査・再発防止対応を終了し対象者へ順次通知。",
+      "impact": "行政とのやり取りを使う標的型詐欺、長期ログ、退職・異動アカウント、関係者通知が必要。",
+      "exclude": "項目別件数は人数として合算しない。機微情報・カード情報と具体的二次被害は公表時点で確認されていない。",
+      "action": "全セッション・トークン・受信規則、MFA再登録、過去ログ、対象者通知、正規ドメイン周知を確認する。",
+      "sources": [
+        {
+          "label": "沖縄総合事務局｜11/27公式PDF",
+          "url": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf"
+        }
+      ],
+      "secondary": {
+        "status": "公表時点で確認なし",
+        "date": "2026-11-27",
+        "checked": "2026-12-02",
+        "text": "具体的な不正利用・金銭被害は公表されていない。"
+      },
+      "change": "15アカウント・68,091通と項目別件数を人数と分けて追加。",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "batch": "2026-12-02日次更新",
+      "changeType": "新規掲載",
+      "evidence": "本人公式PDF本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "text": "本人公式PDFに基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-nikkanren-dbbackup-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "日本マンション管理士会連合会／Webシステム",
+      "industry": "団体・住宅",
+      "cat": [
+        "不正アクセス",
+        "脆弱性悪用",
+        "情報漏えいの可能性",
+        "銀行口座"
+      ],
+      "status": "Web脆弱性悪用の可能性、DBバックアップが外部取得されたおそれ",
+      "info": "11月2日に不正アクセス、3日の調査で情報漏えいのおそれを把握。登録マンション管理士等2,626人分と診断サービス3,699案件が対象。",
+      "scope": "2,626人のうち銀行口座情報739人分。氏名、住所、連絡先、生年月日、ハッシュ化パスワード等を含む。診断案件の実人数は重複精査中。",
+      "impact": "口座・住宅管理情報を使う詐欺、パスワード再利用、専門職・関係者通知、診断業務継続が論点。",
+      "exclude": "3,699は案件数で人数ではない。漏えい確定範囲と具体的二次被害は調査中。",
+      "action": "バックアップ公開経路、Web・DBログ、ハッシュ方式、資格情報変更、口座情報対象者通知、診断受付の代替を確認する。",
+      "sources": [
+        {
+          "label": "日本マンション管理士会連合会｜11/27公式",
+          "url": "https://www.nikkanren.org/info/20261127/"
+        }
+      ],
+      "secondary": {
+        "status": "未公表・未確認",
+        "date": "2026-11-27",
+        "checked": "2026-12-02",
+        "text": "具体的な不正利用・金銭被害は公表されていない。"
+      },
+      "change": "2,626人、口座739人、3,699案件を単位別に分けて追加。",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "batch": "2026-12-02日次更新",
+      "changeType": "新規掲載",
+      "evidence": "本人公式本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "text": "本人公式公表に基づき新規掲載。"
+        }
+      ]
+    },
+    {
+      "id": "inc-aspit-fireworks-ai-20261127",
+      "date": "2026-11-27",
+      "dateBasis": "利用組織の初回公表日",
+      "sourceUpdated": "2026-11-27",
+      "org": "ASPIT／Notion AI・Fireworks AI",
+      "industry": "ITサービス利用組織",
+      "cat": [
+        "委託先",
+        "情報漏えい",
+        "AIサービス"
+      ],
+      "status": "Notion AI対話の一部から顧客・取引先・従業員87人分の漏えい確認",
+      "info": "Notionの委託先Fireworks AIへの不正アクセスにより、Notion AIへ入力したテキスト・応答の一部が漏えい。",
+      "scope": "顧客・取引先37人、従業員50人の計87人。氏名、会社名、一部メール・電話を含む。Notion AIを停止し対象者へ個別連絡。",
+      "impact": "AI入力ルール、再委託先、氏名・連絡先を使う便乗詐欺、AI停止時の代替運用が必要。",
+      "exclude": "ASPIT自社システムへの直接侵害ではない。公表時点で個人情報の不正利用等は確認されていない。",
+      "action": "生成AIへの入力データ、再委託先、保存・削除、対象者通知、AI停止時の代替、正規連絡を確認する。",
+      "sources": [
+        {
+          "label": "ASPIT｜11/27公式",
+          "url": "https://aspit.jp/news/news20261127/"
+        }
+      ],
+      "secondary": {
+        "status": "公表時点で確認なし",
+        "date": "2026-11-27",
+        "checked": "2026-12-02",
+        "text": "個人情報の不正利用等による二次被害は確認されていない。"
+      },
+      "change": "Fireworks AI同一侵害の関連組織として87人分を追加。",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "batch": "2026-12-02日次更新",
+      "changeType": "関連組織の確認結果",
+      "evidence": "利用組織公式本文を確認。",
+      "group": "Fireworks AI／Notion AI関連",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "text": "利用組織公式公表を同一侵害の関連項目として追加。"
+        }
+      ]
+    },
+    {
+      "id": "inc-daisen-ransomware-20260803",
+      "date": "2026-08-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-01",
+      "org": "大仙／社内システム",
+      "industry": "製造",
+      "cat": [
+        "ランサムウェア",
+        "不正アクセス",
+        "情報漏えい",
+        "サービス停止"
+      ],
+      "status": "外部接続環境を経由したランサムウェア、サーバ内データの一部流出を確認",
+      "info": "8月1日にシステム障害を検知し業務システムを停止。調査で第三者が外部接続環境を経由して侵入したことを主因と確認。",
+      "scope": "サーバに保存されていたデータの一部流出を確認。外部接続環境を廃止し新環境へ移行、監視・認証・アクセス制御を強化。",
+      "impact": "製造・受発注等の停止、遠隔接続の再構築、バックアップ復旧、漏えい対象者対応が必要。",
+      "exclude": "流出データの具体的項目・件数と二次被害は第3報本文で確定できる範囲を超えて推測しない。",
+      "action": "遠隔接続のMFA・端末制限・ログ、AD・仮想基盤、バックアップ隔離、流出範囲、段階再開条件を確認する。",
+      "sources": [
+        {
+          "label": "大仙｜8/3第1報",
+          "url": "https://www.daisen.co.jp/news/000229.html"
+        },
+        {
+          "label": "大仙｜12/1第3報",
+          "url": "https://www.daisen.co.jp/news/000239.html"
+        }
+      ],
+      "secondary": {
+        "status": "未公表・未確認",
+        "date": "2026-12-01",
+        "checked": "2026-12-02",
+        "text": "流出データを使った具体的二次被害は公表されていない。"
+      },
+      "change": "8月初報を保持し、12月1日第3報の侵入口・一部流出確認・対策を後追い追加。",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "batch": "2026-12-02日次更新",
+      "changeType": "未掲載事案の後追い追加",
+      "evidence": "本人公式第1報・第3報本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "text": "8月初報と12月1日第3報を照合し未掲載事案として追加。"
         }
       ]
     }
@@ -45911,6 +46371,144 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       ],
       "notice": "supplier",
       "ir": "supplier"
+    },
+    "inc-nims-webservers-20261201": {
+      "techs": [
+        "public",
+        "supplier"
+      ],
+      "checks": [
+        "ck-public",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "web"
+    },
+    "inc-kanken-webservices-20261201": {
+      "techs": [
+        "public",
+        "identity"
+      ],
+      "checks": [
+        "ck-public",
+        "ck-identity",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "web"
+    },
+    "inc-infonet-infocms-20261122": {
+      "techs": [
+        "public",
+        "supplier"
+      ],
+      "checks": [
+        "ck-public",
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "supplier",
+      "ir": "supplier"
+    },
+    "inc-whi-cydas-storage-20261125": {
+      "techs": [
+        "identity",
+        "sharing",
+        "supplier"
+      ],
+      "checks": [
+        "ck-identity",
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "supplier",
+      "ir": "supplier"
+    },
+    "inc-iij-isp-mailsaas-20261130": {
+      "techs": [
+        "identity",
+        "supplier",
+        "phishing"
+      ],
+      "checks": [
+        "ck-identity",
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "supplier",
+      "ir": "account"
+    },
+    "inc-asean-japan-m365-20261127": {
+      "techs": [
+        "phishing",
+        "identity"
+      ],
+      "checks": [
+        "ck-identity",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "phishing"
+    },
+    "inc-okinawa-ogb-m365-20261127": {
+      "techs": [
+        "phishing",
+        "identity"
+      ],
+      "checks": [
+        "ck-identity",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "account"
+    },
+    "inc-nikkanren-dbbackup-20261127": {
+      "techs": [
+        "public",
+        "sharing"
+      ],
+      "checks": [
+        "ck-public",
+        "ck-data",
+        "ck-identity",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "web"
+    },
+    "inc-aspit-fireworks-ai-20261127": {
+      "techs": [
+        "supplier",
+        "sharing"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "supplier",
+      "ir": "supplier"
+    },
+    "inc-daisen-ransomware-20260803": {
+      "techs": [
+        "remote",
+        "ransom",
+        "identity"
+      ],
+      "checks": [
+        "ck-identity",
+        "ck-backup",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "notice": "leak",
+      "ir": "ransom"
     }
   },
   "techniques": [
@@ -53193,6 +53791,145 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
           "note": "AWS公式セキュリティブリテンに基づき追加。"
         }
       ]
+    },
+    {
+      "id": "v-movabletype-125615-20261201",
+      "product": "Movable Type",
+      "title": "CVE-2026-125615／JVN#73624238：mt-wizard.cgiの未認証OSコマンドインジェクション",
+      "identifiers": [
+        "CVE-2026-125615",
+        "JVN#73624238"
+      ],
+      "published": "2026-12-01",
+      "sourceUpdated": "2026-12-01",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "changeType": "新規掲載",
+      "exploitation": "開発元が本脆弱性を狙った攻撃を確認。JVN/JPCERT/CCも実悪用を明記。",
+      "exploitationTone": "red",
+      "priority": "公開Movable Type、古い簡単インストール・移行元ディレクトリを最優先で確認",
+      "conditions": "Movable Type 9.3.1、9.0.11、8.8.7以前、各Premium影響版およびサポート終了版で、mt-wizard.cgiへ遠隔到達できる場合。Movable Type 9も対象。",
+      "impact": "未認証の攻撃者がWebサーバ権限で任意OSコマンドを実行し、改ざん、認証情報・DB取得、横展開、停止につながる可能性。",
+      "fix": "Movable Type 9.3.2、9.0.12、8.8.8、Premium 9.3.2／9.0.12／2.20以降へ更新。直ちに更新できない場合はmt-wizard.cgiを削除。移行元・バックアップ展開先など古い公開ディレクトリも確認する。",
+      "investigation": "更新・削除前にWebアクセスログ、mt-wizard.cgiへの要求、Web/PHP/プロセスログ、追加ファイル・管理者・cron、認証情報利用を保全・調査。パッチ適用だけで既侵害を否定しない。",
+      "bcp": "CMS停止、静的ページ・別環境での告知、バックアップ、プラグイン互換性、クリーン再構築と再開条件を準備。",
+      "tech": "public",
+      "check": "ck-public",
+      "ir": "web",
+      "notice": "leak",
+      "sources": [
+        {
+          "label": "JVN｜JVN#73624238",
+          "url": "https://jvn.jp/jp/JVN73624238/"
+        },
+        {
+          "label": "シックス・アパート｜12/1アドバイザリ",
+          "url": "https://www.sixapart.jp/press_releases/2026/12/01-1100.html"
+        },
+        {
+          "label": "JPCERT/CC｜注意喚起",
+          "url": "https://www.jpcert.or.jp/at/2026/at260027.html"
+        }
+      ],
+      "sourceNote": "JVN、JPCERT/CC、開発元、ホスティング事業者の公式本文を2026-12-02 JSTに確認。実悪用、対象版、修正版、緩和策、利用者責任を区別。",
+      "providers": [
+        {
+          "id": "sixapart-mt-cloud-125615",
+          "provider": "シックス・アパート／Movable Type Cloud",
+          "status": "12月1日に修正版適用済み",
+          "tone": "teal",
+          "sourceAsOf": "2026-12-01",
+          "checked": "2026-12-02",
+          "finding": "クラウド環境は提供元が修正版を適用。オンプレミス・他社ホスティング・旧設置物は利用者側で別途対応が必要。",
+          "action": "クラウド利用の確認だけで旧サーバ・移行元が安全とせず、公開DNS・ファイル配置を棚卸し。",
+          "sources": [
+            {
+              "label": "シックス・アパート公式",
+              "url": "https://www.sixapart.jp/press_releases/2026/12/01-1100.html"
+            }
+          ]
+        },
+        {
+          "id": "lolipop-mt-125615",
+          "provider": "ロリポップ！レンタルサーバー",
+          "status": "利用者へ緊急更新・ファイル削除を案内",
+          "tone": "red",
+          "sourceAsOf": "2026-12-01",
+          "checked": "2026-12-02",
+          "finding": "簡単インストールで導入した旧版を含め、Movable Type 9も対象。古い設置先に残るmt-wizard.cgiも攻撃対象になり得る。",
+          "action": "バックアップを取得して修正版へ更新し、現行・旧ディレクトリのmt-wizard.cgiを削除。アクセスログと改ざん痕跡を確認。",
+          "sources": [
+            {
+              "label": "ロリポップ｜12/1案内",
+              "url": "https://lolipop.jp/info/news/8288/"
+            }
+          ]
+        }
+      ],
+      "change": "実悪用中の未認証OSコマンド実行として追加し、ロリポップとMT Cloudの責任分界を整理。",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "type": "新規掲載",
+          "note": "JVN・JPCERT/CC・開発元・ロリポップ公式情報に基づき追加。"
+        }
+      ]
+    },
+    {
+      "id": "v-apache-struts-s2080-s2088-20261201",
+      "product": "Apache Struts 2",
+      "title": "JVNVU#91472227：S2-080～S2-088を含む2026年11月の複数脆弱性",
+      "identifiers": [
+        "JVNVU#91472227",
+        "S2-080",
+        "S2-081",
+        "S2-082",
+        "S2-083",
+        "S2-084",
+        "S2-085",
+        "S2-086",
+        "S2-087",
+        "S2-088"
+      ],
+      "published": "2026-11-25",
+      "sourceUpdated": "2026-12-01",
+      "checked": "2026-12-02",
+      "updated": "2026-12-02",
+      "changeType": "新規掲載",
+      "exploitation": "JVN・Apache公式本文で実悪用確認の記載は確認できず。未確認を悪用なしとはしない。",
+      "exploitationTone": "amber",
+      "priority": "Struts 2の6.x／7.x、利用プラグイン・Interceptor・設定を棚卸しし個別Bulletinと照合",
+      "conditions": "9件はFetch Metadata Interceptor、Bean Validation、Execute and Wait／Token、Javatemplates、BigDecimal、Action mapping等で成立条件が異なる。版番号だけでなく利用機能を各Bulletinで確認する。",
+      "impact": "条件に応じて入力検証・アクセス制御の回避、式評価、サービス妨害、情報漏えい等につながる可能性。",
+      "fix": "Apacheは7.5.0または6.13.0への更新を案内し、S2-088は7.5.0のみで修正と明記。7.xは現行7.5.1を含むサポート版、6.xは6.13.0以降へ更新し、各Bulletinの適用条件を再確認。EOL版は移行する。",
+      "investigation": "公開Action、拒否されるべきHTTPメソッド・クロスサイト要求、異常な式・数値入力、認可外パス、例外・高負荷ログを保全・確認。",
+      "bcp": "Javaアプリ停止、互換性・回帰試験、再起動後の実稼働JAR、切戻し、代替受付・静的告知を準備。",
+      "tech": "public",
+      "check": "ck-public",
+      "ir": "web",
+      "sources": [
+        {
+          "label": "JVN｜JVNVU#91472227",
+          "url": "https://jvn.jp/vu/JVNVU91472227/index.html"
+        },
+        {
+          "label": "Apache Struts｜Security Bulletins",
+          "url": "https://struts.apache.org/security/"
+        },
+        {
+          "label": "Apache Struts｜7.5.1 GA",
+          "url": "https://struts.apache.org/"
+        }
+      ],
+      "sourceNote": "JVNとApache公式のSecurity Bulletins一覧・最新リリースを2026-12-02 JSTに確認。9件を一つのテーマとして管理し、既掲載RESTプラグイン別件と重複させない。",
+      "change": "11月公表の9件を、機能別条件・6.x／7.x・S2-088の修正範囲を保って新規掲載。",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "type": "新規掲載",
+          "note": "JVNとApache公式情報に基づき追加。"
+        }
+      ]
     }
   ],
   "actors": [
@@ -55423,35 +56160,35 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
   "updateHighlights": [
     {
       "kind": "incident",
-      "id": "inc-e00975cdfe"
+      "id": "inc-nims-webservers-20261201"
     },
     {
       "kind": "incident",
-      "id": "inc-nihonu-integrated-web-20261117"
+      "id": "inc-kanken-webservices-20261201"
     },
     {
       "kind": "incident",
-      "id": "inc-felissimo-system-20261128"
+      "id": "inc-infonet-infocms-20261122"
     },
     {
       "kind": "incident",
-      "id": "inc-nssol-crossmeetz-20261127"
+      "id": "inc-whi-cydas-storage-20261125"
     },
     {
       "kind": "incident",
-      "id": "inc-daimaru-addressbook-20261127"
+      "id": "inc-iij-isp-mailsaas-20261130"
     },
     {
       "kind": "incident",
-      "id": "inc-aioi-agent-system-20261130"
+      "id": "inc-research-panel-20261121"
     },
     {
       "kind": "vuln",
-      "id": "v-strands-agents-tools-cve-2026-137930"
+      "id": "v-movabletype-125615-20261201"
     },
     {
       "kind": "vuln",
-      "id": "v-siemens-products-202610-update"
+      "id": "v-apache-struts-s2080-s2088-20261201"
     }
   ],
   "actorTimeline": [
