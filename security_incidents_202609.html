@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light">
 <meta name="description" content="公開インシデントを、自組織の点検・社内注意喚起・初動対応・IT-BCPへつなげる情シス向け実務資料。">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTMiIGZpbGw9IiMxNDJiNDEiLz48cGF0aCBkPSJNMTggMTRoMjl2OEgyN2MtMyAwLTUgMi01IDRzMiA0IDUgNGgxMGM5IDAgMTQgNiAxNCAxMyAwIDktNyAxNC0xNiAxNEgxNnYtOWgyMGM0IDAgNi0yIDYtNXMtMi01LTYtNUgyN2MtOSAwLTE0LTYtMTQtMTMgMC03IDYtMTEgMTMtMTFaIiBmaWxsPSIjZmZmZmZmIi8+PHJlY3QgeD0iNyIgeT0iNTMiIHdpZHRoPSIxNiIgaGVpZ2h0PSI1IiByeD0iMi41IiBmaWxsPSIjMTRiOGE2Ii8+PC9zdmc+">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MCA4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiByeD0iMTUiIGZpbGw9IiNmZmZmZmYiLz48cGF0aCBkPSJNNDAgMTIgTDY0IDIyIFY0MSBRNjQgNTggNDAgNjkgUTE2IDU4IDE2IDQxIFYyMiBaIiBmaWxsPSIjMDc4YjhjIi8+PHBhdGggZD0iTTIzIDQxIEgzMiBMMzcgMjkgTDQ0IDUyIEw0OSAzOSBINTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==">
 <title>セキュリティインテリジェンスハブ</title>
 <style>
 :root{--navy:#142b41;--teal:#087f83;--teal-light:#eaf6f4;--red:#b33640;--red-light:#fff2f2;--amber:#9b6814;--amber-light:#fff8e8;--ink:#203547;--muted:#607281;--line:#dce4e9;--bg:#f4f7f9;--white:#fff;--radius:12px;--shadow:0 4px 18px #16314807}
@@ -168,7 +168,7 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 <header class="top">
  <div class="top-inner">
   <button class="brand" data-nav="home" aria-label="今回の更新へ">
-   <svg viewBox="0 0 36 42" aria-hidden="true"><path d="M18 2 33 8v12c0 10-8 16-15 20C11 36 3 30 3 20V8Z" fill="#e2f1f0" stroke="#087f83" stroke-width="1.5"/><path d="m11 21 5 5 10-12" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <svg aria-hidden="true" viewBox="0 0 80 80"><rect width="80" height="80" rx="15" fill="#ffffff"/><path d="M40 12 L64 22 V41 Q64 58 40 69 Q16 58 16 41 V22 Z" fill="#078b8c"/><path d="M23 41 H32 L37 29 L44 52 L49 39 H57" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
    <span><small>SECURITY INTELLIGENCE / IT-BCP</small><strong>セキュリティインテリジェンスハブ</strong></span>
   </button>
   <div class="top-actions"><div class="edition" id="edition"></div><button class="btn ghost" data-action="about">使い方</button><button class="btn emergency" data-action="emergency">緊急時の初動対応</button></div>
@@ -205,27 +205,27 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 {
   "meta": {
     "schemaVersion": "1.0",
-    "version": "2.0.3",
+    "version": "2.0.5",
     "title": "セキュリティインテリジェンスハブ",
-    "compiledDate": "2026-12-03",
-    "incidentSnapshotDate": "2026-12-03",
+    "compiledDate": "2026-12-04",
+    "incidentSnapshotDate": "2026-12-04",
     "technicalReviewed": "2026-10-25",
     "timezone": "Asia/Tokyo",
-    "incidentSource": "追加調査で未掲載10項目（独立4事案・関連6公表）を補完、既存提供元2項目の関連付けを更新。CBT等朝の掲載と全IDを保持。712掲載項目・135脆弱性・16アクター・29動向。",
-    "coverage": "2026-12-02 06:57 JST～2026-12-03 07:01 JSTを主対象に、直近7日・30日、大学・教育、委託先波及、追跡対象を照合。 同日追加調査：主要国内事案・委託先波及を再検索。",
-    "vulnerabilityCoverage": "既存133テーマを保持。AWS Language ServersとWTW-NEKOを追加し、GROWI・OpenSSL・Siemensを更新。",
-    "verification": "既存702件のID保持、JSON・参照・JS構文・ZIP検証。追加調査はインシデント中心。",
+    "incidentSource": "追加調査：独立4事案・関連2公表追加、既存2項目の関連情報更新。アクルの分析基盤侵害・ログ欠落を重点掲載。D案ファビコンとヘッダーロゴへ変更。",
+    "coverage": "2026-12-03 07:02 JST～2026-12-04 06:58 JSTを主対象に、直近7日・30日、大学・教育、委託先波及、追跡対象を照合。 追加調査では6件の公式本文を確認。",
+    "vulnerabilityCoverage": "JVN/JPCERT、CISA KEV、CERT/CC、Red Hat、Ubuntu、Debian、SUSE、AWS、MSRC、ChromeOS、Mozillaを独立確認。Strands Boxを追加し、SHIRASAGI・ChromeOS Stableを更新。",
+    "verification": "既存726ID保持、JSON・参照・JS構文・ビルド・ZIP検証。実ブラウザー未確認。",
     "reconciliation": {
       "newerRows": 180,
       "olderBiRows": 155,
       "preservedIds": 345,
       "addedAgainstBi": 28,
-      "previousRows": 702,
-      "addedThisUpdate": 10,
-      "updatedThisUpdate": 0,
-      "currentRows": 712,
-      "associationThisUpdate": 6,
-      "referenceFixesThisUpdate": 2
+      "previousRows": 726,
+      "addedThisUpdate": 6,
+      "updatedThisUpdate": 2,
+      "currentRows": 732,
+      "associationThisUpdate": 2,
+      "referenceFixesThisUpdate": 0
     },
     "changelog": [
       {
@@ -571,6 +571,16 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "date": "2026-12-03",
         "version": "2.0.3",
         "text": "追加調査で未掲載10項目（独立4事案・関連6公表）を補完、既存提供元2項目の関連付けを更新。CBT等朝の掲載と全IDを保持。712掲載項目・135脆弱性・16アクター・29動向。"
+      },
+      {
+        "date": "2026-12-04",
+        "version": "2.0.4",
+        "text": "独立7事案・関連7公表、既存1続報、脆弱性1テーマ追加・2テーマ更新を反映。726事例・136脆弱性・16アクター・29動向。白背景のH案ファビコン／ブランドマークを正式適用。"
+      },
+      {
+        "date": "2026-12-04",
+        "version": "2.0.5",
+        "text": "追加調査：独立4事案・関連2公表追加、既存2項目の関連情報更新。アクルの分析基盤侵害・ログ欠落を重点掲載。D案ファビコンとヘッダーロゴへ変更。"
       }
     ],
     "playbookReviewed": "2026-11-06",
@@ -26396,7 +26406,7 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       "date": "2026-11-18",
       "org": "オープングループ／BizRobo! mini",
       "industry": "IT・SaaS",
-      "status": "クラウド侵害・約560社約1,000アカウントの認証情報へ不正アクセス",
+      "status": "第2報：社外個人・法人情報延べ8,868件の外部送信を確認",
       "cat": [
         "不正アクセス",
         "認証情報",
@@ -26404,14 +26414,18 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "サービス停止"
       ],
       "info": "11月12日にクラウド環境へ侵入され、BizRobo! mini利用約560社・約1,000アカウントの認証ID・パスワードがある認証サーバへの不正アクセスログを確認。同一環境の他サーバ・サービスへのアクセスも確認。",
-      "scope": "侵入経路・原因、保存情報への影響は調査中。認証サーバを隔離し、使用していない環境と攻撃者作成リソースを停止。",
-      "impact": "RPA認証情報の悪用は業務自動化・接続先への連鎖リスク。サービスは継続し、11月21日に緊急メンテナンス予定。",
-      "exclude": "約560社は利用企業数、約1,000はアカウント数で人数ではない。認証情報が実際に窃取・悪用されたかは未公表。",
-      "action": "ID・パスワード変更だけでなくセッション・API鍵・接続先資格情報を失効し、ロボット実行履歴、作成リソース、緊急メンテナンス後の再開条件を確認。",
+      "scope": "社外のお客様の個人情報・法人情報延べ8,868件（各サービス合計で重複を含む）。氏名、メール、電話、ハッシュ化パスワード、診断回答・評価結果等。",
+      "impact": "対象者・取引先への通知、資格情報変更、クラウド隔離後の安全な再開が必要。",
+      "exclude": "延べ件数であり独立人数ではない。全顧客・全サービスが同一範囲で影響を受けたとは限らない。",
+      "action": "対象サービス、ハッシュ方式、強制変更・セッション失効、データ持出し、クラウドリソース・鍵を確認。",
       "sources": [
         {
           "label": "オープングループ｜11/18",
           "url": "https://open-group.co.jp/info/2026/11/202611-unauthorized-access/"
+        },
+        {
+          "label": "オープン株式会社 第2報 2026-12-03",
+          "url": "https://open.co.jp/blog/202612031500/"
         }
       ],
       "secondary": {
@@ -26420,18 +26434,22 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "checked": "2026-11-19",
         "text": "具体的な不正利用・金銭被害等は公式本文から確定していない。"
       },
-      "change": "RPAクラウド環境侵害と認証サーバへの不正アクセス、緊急メンテナンスを追加。",
+      "change": "第2報で外部送信データと延べ8,868件を確認",
       "dateBasis": "初回公表日",
-      "sourceUpdated": "2026-11-18",
-      "checked": "2026-11-19",
-      "updated": "2026-11-19",
-      "batch": "2026-11-19日次更新",
-      "changeType": "新規追加",
+      "sourceUpdated": "2026-12-03",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "続報更新",
       "evidence": "2026-11-19（JST）に被害組織または提供元の公式本文を確認。公表事実・可能性・対象外・調査中を区別。",
       "history": [
         {
           "date": "2026-11-19",
           "text": "RPAクラウド環境侵害と認証サーバへの不正アクセス、緊急メンテナンスを追加。"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "第2報を反映。社外の個人・法人情報延べ8,868件の外部送信を確認。重複を含む延べ件数として保持。"
         }
       ]
     },
@@ -32095,6 +32113,10 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         {
           "label": "インフォネット｜12/1第4報",
           "url": "https://www.e-infonet.jp/news/detail.html?dispmid=594&itemid=1071"
+        },
+        {
+          "label": "日華化学公式 2026-12-02",
+          "url": "https://www.nicca.co.jp/topics/company/1084.html"
         }
       ],
       "secondary": {
@@ -32103,9 +32125,9 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "checked": "2026-12-02",
         "text": "個人情報を悪用した二次被害は確認されていない。"
       },
-      "change": "提供元事案として、成立原因、11組織・96,663人、静的暫定サイトと機能停止を追加。",
+      "change": "日華化学の関連公表を追加",
       "checked": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "batch": "2026-12-02日次更新",
       "changeType": "新規掲載",
       "evidence": "提供元公式初報・第4報を確認。",
@@ -32113,8 +32135,13 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         {
           "date": "2026-12-02",
           "text": "提供元公式第4報までを照合し新規掲載。"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "日華化学12/2公表の共用サーバー侵害と関連付け。件数は合算しない。"
         }
-      ]
+      ],
+      "group": "インフォネット infoCMS運用サーバ 2026-11関連"
     },
     {
       "id": "inc-whi-cydas-storage-20261125",
@@ -33198,7 +33225,7 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
       "id": "inc-aoki-akuru-20261202",
       "date": "2026-12-02",
       "dateBasis": "初回公表日",
-      "sourceUpdated": "2026-12-02",
+      "sourceUpdated": "2026-12-03",
       "org": "AOKI・ORIHICA／アクル ASUKA Account Protection",
       "industry": "小売・EC",
       "cat": [
@@ -33206,15 +33233,19 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "情報漏えいの可能性"
       ],
       "status": "再委託先侵害、顧客情報漏えいのおそれ",
-      "info": "ダイアモンドヘッドの再委託先アクルで不正アクセス。侵入口遮断、調査中。",
+      "info": "ダイアモンドヘッドの再委託先アクルで不正アクセス。侵入口遮断、調査中。 提供元12/3公表では分析基盤侵害、一部保管領域のログ未取得を確認。",
       "scope": "会員ID、氏名、メール、電話、住所、IPアドレス等。件数調査中。",
       "exclude": "カード・パスワード対象外。持ち出し事実・痕跡は未確認。",
       "impact": "再委託先の連携情報と通知。",
-      "action": "再委託先台帳、共有項目、調査結果と連絡経路を確認。",
+      "action": "再委託先台帳、共有項目、調査結果と連絡経路を確認。 防御機能の完全性と代替防御も確認。",
       "sources": [
         {
           "label": "公表組織公式資料 2026-12-02",
           "url": "https://www.aoki-style.com/shop/topics/3126"
+        },
+        {
+          "label": "アクル公式 2026-12-03",
+          "url": "https://akuru-inc.com/news/2026-12-3/"
         }
       ],
       "secondary": {
@@ -33223,9 +33254,9 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "checked": "2026-12-03",
         "text": "今回確認した公表資料では具体的な二次被害は確認できない。"
       },
-      "change": "再委託先侵害、顧客情報漏えいのおそれ",
+      "change": "提供元公表と関連付け：分析基盤侵害・ログ欠落",
       "checked": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "batch": "2026-12-03追加調査",
       "changeType": "関連組織の確認結果",
       "evidence": "公表組織の公式資料本文を確認。",
@@ -33233,6 +33264,10 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         {
           "date": "2026-12-03",
           "text": "追加調査で未掲載を補完。再委託先侵害、顧客情報漏えいのおそれ"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "提供元12/3公式公表を追加。従来の再委託先侵害・漏えいのおそれの記載を保持。分析基盤侵害とログ欠落を補足。"
         }
       ],
       "group": "アクル ASUKA Account Protection関連"
@@ -33408,6 +33443,886 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         {
           "date": "2026-12-03",
           "text": "追加調査で未掲載を補完。第4報：外部クラウド連携情報悪用、口座情報も対象"
+        }
+      ]
+    },
+    {
+      "id": "inc-tripla-link-20261203",
+      "date": "2026-12-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "tripla／tripla Link",
+      "industry": "旅行・宿泊SaaS",
+      "cat": [
+        "不正アクセス",
+        "情報漏えい",
+        "認証・セッション",
+        "委託先"
+      ],
+      "status": "約2,000施設（国内38施設）の予約情報漏えいを確認",
+      "info": "11月21日以降、海外施設スタッフのログイン後セッション情報が悪用され、施設横断の認可不備により他施設の予約情報も取得された。11月26日に発覚。",
+      "scope": "宿泊者氏名、メールアドレス・電話番号、予約番号、施設名、宿泊日等。国内予約情報にカード情報は含まれない。",
+      "exclude": "決済機能へのアクセス、予約改ざんは公表時点で未確認。MFAが破られたとの公表ではなく、ログイン済みセッションの悪用。",
+      "impact": "予約・在庫連携の停止や利用施設への通知、セッション失効、施設単位の権限分離が必要。",
+      "action": "SaaSのセッション寿命・失効、施設横断APIの認可、異常な大量照会、PMS・OTA連携停止時の代替運用を確認。",
+      "sources": [
+        {
+          "label": "tripla公式IR 2026-12-03",
+          "url": "https://tripla.io/ir/"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "約2,000施設（国内38施設）の予約情報漏えいを確認",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "新規掲載",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。約2,000施設（国内38施設）の予約情報漏えいを確認"
+        }
+      ]
+    },
+    {
+      "id": "inc-iid-marbleasp-20261203",
+      "date": "2026-12-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "イード／marble ASP",
+      "industry": "EC・SaaS",
+      "cat": [
+        "不正アクセス",
+        "Web改ざん",
+        "カード情報",
+        "委託先",
+        "サービス停止"
+      ],
+      "status": "利用企業2社の購入画面等を改ざん、入力カード情報・個人情報の外部送信可能性",
+      "info": "11月17日に不審ファイルを発見。対象ECサイトと管理機能を停止し、フォレンジック調査を開始した。",
+      "scope": "対象サイトの購入画面で入力されたクレジットカード情報および個人情報。対象件数・期間は調査中。",
+      "exclude": "過去登録カードを用い購入画面でカード情報を入力しない決済は外部送信対象外と公表。全利用者の情報が対象ではない。",
+      "impact": "EC停止、対象者・カード会社との連携、復旧前の安全性確認が必要。",
+      "action": "購入画面・外部スクリプト・不審ファイル、認証情報・暗号鍵、管理機能、同一基盤の横断影響を確認。",
+      "sources": [
+        {
+          "label": "イード適時開示 2026-12-03",
+          "url": "https://www.iid.co.jp/"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "利用企業2社の購入画面等を改ざん、入力カード情報・個人情報の外部送信可能性",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "新規掲載",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。利用企業2社の購入画面等を改ざん、入力カード情報・個人情報の外部送信可能性"
+        }
+      ]
+    },
+    {
+      "id": "inc-hokkokubank-reservation-20261203",
+      "date": "2026-12-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "北國銀行／来店予約システム",
+      "industry": "金融",
+      "cat": [
+        "不正アクセス",
+        "情報漏えい",
+        "口座情報",
+        "サービス停止"
+      ],
+      "status": "延べ10,368名の来店予約情報漏えい、予約システム停止",
+      "info": "12月1日夜から2日朝に不審アクセス。異常な予約状況から発覚し、2日14時50分に停止した。",
+      "scope": "氏名、住所、電話番号、メール、予約日時、口座番号（入力時のみ）、手続内容。2026年10月21日から2027年2月28日来店分。",
+      "exclude": "非予約来店者は対象外。漏えい情報だけで預金送金・残高閲覧はできないと公表。",
+      "impact": "予約停止中は電話受付へ切替。口座・手続内容を使う精緻ななりすましに注意。",
+      "action": "公開予約システム、異常予約検知、口座番号入力の必要性、電話代替の要員・本人確認を確認。",
+      "sources": [
+        {
+          "label": "北國銀行公式PDF 2026-12-03",
+          "url": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261203.pdf"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "延べ10,368名の来店予約情報漏えい、予約システム停止",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "新規掲載",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。延べ10,368名の来店予約情報漏えい、予約システム停止"
+        }
+      ]
+    },
+    {
+      "id": "inc-mhlw-tomoiku-20261203",
+      "date": "2026-12-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "厚生労働省／共育（トモイク）プロジェクト",
+      "industry": "行政・委託事業",
+      "cat": [
+        "不正アクセス",
+        "情報漏えいの可能性",
+        "委託先",
+        "Web"
+      ],
+      "status": "委託・再委託先運用サイトで6,508名分の漏えいのおそれ",
+      "info": "受託者は博報堂、再委託先はコクーンエイト。不正IP遮断、不正プログラム撤去、一部改修を実施。",
+      "scope": "投稿・イベント申込者のメールアドレス・電話番号、一部企業担当者の氏名・連絡先等、合計6,508名分。",
+      "exclude": "データ改ざん・削除の形跡は未確認。公表時点で悪用・二次被害未確認。",
+      "impact": "委託事業サイトの停止・安全性確認、対象者通知、受付代替が必要。",
+      "action": "再委託先、公開フォーム、保守業者、不正プログラム、通知対象管理、代替受付を確認。",
+      "sources": [
+        {
+          "label": "厚生労働省 2026-12-03",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77767.html"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "委託・再委託先運用サイトで6,508名分の漏えいのおそれ",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "新規掲載",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。委託・再委託先運用サイトで6,508名分の漏えいのおそれ"
+        }
+      ]
+    },
+    {
+      "id": "inc-mizuno-bizmanager-20261202",
+      "date": "2026-12-02",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "ミズノ／施設運営管理システム BIZ MANAGER",
+      "industry": "施設・スポーツ",
+      "cat": [
+        "不正アクセス",
+        "情報漏えい",
+        "サービス停止"
+      ],
+      "status": "管理画面侵害、80施設・約5万5千件へ影響拡大",
+      "info": "11月25日に管理画面・関連環境への侵入を確認。画面閲覧、CSVダウンロード、内部機能へのアクセスが行われた。",
+      "scope": "氏名、生年月日、性別、連絡先、保護者氏名、学校名、施設利用履歴、料金・契約情報等。施設別件数を個別公表。",
+      "exclude": "カード番号、セキュリティコード、銀行口座情報はBIZ MANAGERで保有せず対象外。全項目が全利用者に該当するわけではない。",
+      "impact": "教室・施設運営、利用者通知、受付・予約の代替、学校・保護者対応が必要。",
+      "action": "施設ごとの保有項目、管理アカウント、CSV出力監視、個別通知、決済責任分界を確認。",
+      "sources": [
+        {
+          "label": "ミズノ公式 2026-12-02",
+          "url": "https://corp.mizuno.com/jp/news/20261202"
+        },
+        {
+          "label": "栃木県続報 2026-12-03",
+          "url": "https://www.pref.tochigi.lg.jp/c09/houdou/houdou/nikkanarenadainihou.html"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "管理画面侵害、80施設・約5万5千件へ影響拡大",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "新規掲載",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。管理画面侵害、80施設・約5万5千件へ影響拡大"
+        }
+      ]
+    },
+    {
+      "id": "inc-palcloset-20261202",
+      "date": "2026-12-02",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "パル／PAL CLOSET",
+      "industry": "小売・EC",
+      "cat": [
+        "不正アクセス",
+        "情報漏えいの可能性",
+        "サービス停止"
+      ],
+      "status": "サイト侵害と顧客情報漏えいの可能性、対策後に運営再開",
+      "info": "12月1日に不正アクセスを確認しメンテナンスへ移行。侵入経路遮断・強化後、2日21時35分に再開。",
+      "scope": "漏えいの可能性がある項目・対象範囲は専門機関と調査中。",
+      "exclude": "11月公表のKARTE事案、アララ事案とは別事象として管理。再開は漏えい調査完了と同義ではない。",
+      "impact": "EC停止時の注文・問い合わせ代替、再開条件、対象者通知が必要。",
+      "action": "侵入経路、Web・管理画面ログ、セッション、データ持出し、KARTE等の別事案との切分けを確認。",
+      "sources": [
+        {
+          "label": "PAL CLOSET公式 2026-12-02",
+          "url": "https://www.palcloset.jp/display/article/detail/?acd=261202all_004&ak=shopnews&b="
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "サイト侵害と顧客情報漏えいの可能性、対策後に運営再開",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "新規掲載",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。サイト侵害と顧客情報漏えいの可能性、対策後に運営再開"
+        }
+      ]
+    },
+    {
+      "id": "inc-uniaim-cashier-20261202",
+      "date": "2026-12-02",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "ユニエイム／CASHIER",
+      "industry": "POS・SaaS",
+      "cat": [
+        "不正アクセス",
+        "情報漏えい",
+        "SaaS"
+      ],
+      "status": "CASHIERサービス契約者情報の漏えいを確認",
+      "info": "提供者公式サイトで、第三者による不正アクセスとCASHIER契約者情報の漏えいを公表。個別本文の全項目は直接取得できず継続確認。",
+      "scope": "契約者情報。件数・項目は公式個別本文の再取得対象とし、推測で補わない。",
+      "exclude": "POS端末・決済情報・店舗側管理画面への影響は今回取得した公式本文範囲では未確認。",
+      "impact": "契約情報を使うなりすまし、POS運用・サポート連絡の真正性確認が必要。",
+      "action": "提供者管理画面、一括出力、契約者通知、端末・決済との責任分界、既知連絡先での照合を確認。",
+      "sources": [
+        {
+          "label": "ユニエイム公式 2026-12-02",
+          "url": "https://uniaim.co.jp/"
+        }
+      ],
+      "secondary": {
+        "status": "未公表・未確認",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公式一覧で漏えい公表を確認。二次被害と個別範囲は個別本文を再取得して追跡する。"
+      },
+      "change": "CASHIERサービス契約者情報の漏えいを確認",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "新規掲載",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。CASHIERサービス契約者情報の漏えいを確認"
+        }
+      ]
+    },
+    {
+      "id": "inc-sangetsu-nanotech-20261202",
+      "date": "2026-12-02",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "サンゲツ／陸前織物・コウン・ナノテック",
+      "industry": "製造・委託先",
+      "cat": [
+        "不正アクセス",
+        "情報漏えいの可能性",
+        "委託先",
+        "脆弱性悪用"
+      ],
+      "status": "縫製・運用委託先で50,500件の顧客情報漏えい可能性",
+      "info": "10月24日、運用委託先サーバーで侵入痕跡。サーバー上の他社ソフト脆弱性が悪用され不正プログラムが設置された。",
+      "scope": "氏名、住所、電話、注文内容、配送情報等50,500件。2021年11月7日から2026年10月25日まで閲覧可能状態のおそれ。",
+      "exclude": "カード等決済情報・要配慮個人情報は未登録で対象外。持出し記録・二次被害は未確認。",
+      "impact": "委託先・運用再委託・他社ソフトの連鎖、長期保有データの通知が必要。",
+      "action": "再委託台帳、ソフト資産・パッチ、データ保有期間、アクセスログ、配送連絡を装う詐欺を確認。",
+      "sources": [
+        {
+          "label": "サンゲツ公式 2026-12-02",
+          "url": "https://www.sangetsu.co.jp/information/detail/20261201133325.html"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "縫製・運用委託先で50,500件の顧客情報漏えい可能性",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "関連組織の確認結果",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。縫製・運用委託先で50,500件の顧客情報漏えい可能性"
+        }
+      ],
+      "group": "ナノテック運用サーバー関連"
+    },
+    {
+      "id": "inc-forstartups-karte-20261203",
+      "date": "2026-12-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "フォースタートアップス／STARTUP DB・KARTE",
+      "industry": "人材・情報サービス",
+      "cat": [
+        "委託先",
+        "情報漏えい",
+        "SaaS"
+      ],
+      "status": "解約済みKARTEの残存データ約26,878件が流出",
+      "info": "2024年9月に契約終了していたが、プレイド側の人的オペレーション・管理不備でデータが残存していた。",
+      "scope": "過去のSTARTUP DB利用者等の氏名、メールアドレス、会員ID、約26,878件。",
+      "exclude": "求職者情報、カード情報、ログインパスワードは対象外。現行サービス・社内システムへの侵害なし。二次被害未確認。",
+      "impact": "契約終了後もデータが残る供給者リスクと通知対応。",
+      "action": "解約時の削除証明、バックアップ・ログを含む消去、委託先の消去手順を確認。",
+      "sources": [
+        {
+          "label": "フォースタートアップス公式 2026-12-03",
+          "url": "https://www.forstartups.com/news/20261203"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "解約済みKARTEの残存データ約26,878件が流出",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "関連組織の確認結果",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。解約済みKARTEの残存データ約26,878件が流出"
+        }
+      ],
+      "group": "プレイド KARTE 2026-11関連"
+    },
+    {
+      "id": "inc-jbma-manaable-20261203",
+      "date": "2026-12-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "全国ビルメンテナンス協会／manaable",
+      "industry": "団体・資格研修",
+      "cat": [
+        "委託先",
+        "情報漏えいの可能性",
+        "脆弱性悪用"
+      ],
+      "status": "検定・講習受講者情報の漏えい可能性、対象人数は精査中",
+      "info": "manaableの一部内部処理脆弱性が11月25～27日に悪用された事案。12月3日11時51分に協会へ報告。",
+      "scope": "氏名（ふりがな）、メール、電話、生年月日、性別、住所。対象人数は提供元が調査中。",
+      "exclude": "二次被害は公表時点で未確認。提供元全体件数と協会対象人数を混同しない。",
+      "impact": "資格・講習申込、受講者通知、受付代替が必要。",
+      "action": "SaaS利用団体別の対象者、通知、資格受付、データ最小化、再開条件を確認。",
+      "sources": [
+        {
+          "label": "全国ビルメンテナンス協会 2026-12-03",
+          "url": "https://www.j-bma.or.jp/notice/122549"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "検定・講習受講者情報の漏えい可能性、対象人数は精査中",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "関連組織の確認結果",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。検定・講習受講者情報の漏えい可能性、対象人数は精査中"
+        }
+      ],
+      "group": "manaable 2026-11不正アクセス関連"
+    },
+    {
+      "id": "inc-jvnf-manaable-20261203",
+      "date": "2026-12-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "日本訪問看護財団／manaable",
+      "industry": "医療・研修",
+      "cat": [
+        "委託先",
+        "情報漏えいの可能性",
+        "脆弱性悪用"
+      ],
+      "status": "研修受講者の氏名（ふりがな）漏えい可能性、対象リスト待ち",
+      "info": "manaable提供元の不正アクセス事案。12月4日中に対象者リスト等の共有予定と公表。",
+      "scope": "当該財団では氏名（ふりがな）。人数・対象者は精査中。",
+      "exclude": "退会済み情報は取得されていない、パスワードは対象外と公表。二次被害未確認。",
+      "impact": "研修申込・通知、対象者確定後の個別連絡が必要。",
+      "action": "提供元の確報、団体別対象、パスワード対象外、受付・研修継続を確認。",
+      "sources": [
+        {
+          "label": "日本訪問看護財団 2026-12-03",
+          "url": "https://www.jvnf.or.jp/news/261203-2jvnf-tsuchi/"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "研修受講者の氏名（ふりがな）漏えい可能性、対象リスト待ち",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "関連組織の確認結果",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。研修受講者の氏名（ふりがな）漏えい可能性、対象リスト待ち"
+        }
+      ],
+      "group": "manaable 2026-11不正アクセス関連"
+    },
+    {
+      "id": "inc-hirosaki-anpic-20261203",
+      "date": "2026-12-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "弘前大学／ANPIC・アララメッセージ",
+      "industry": "大学・教育",
+      "cat": [
+        "委託先",
+        "情報漏えい",
+        "メール"
+      ],
+      "status": "学生・職員121名、メールアドレス135件の漏えいを確認",
+      "info": "ANPICが利用するアララメッセージへの侵害に関連。大学のネットワーク・システムへの侵害ではない。",
+      "scope": "学生79名・職員42名の計121名、メール135件。1名最大3件登録できるため人数と件数は異なる。",
+      "exclude": "氏名、所属、住所、電話等は対象外。公表時点で本件起因の被害未確認。",
+      "impact": "安否確認メールの信頼性、非常時の代替連絡経路が重要。",
+      "action": "安否確認の連絡先、外部配信基盤、フィッシング注意、メール停止時のSMS・Web・電話代替を確認。",
+      "sources": [
+        {
+          "label": "弘前大学 2026-12-03",
+          "url": "https://www.hirosaki-u.ac.jp/119129/"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "学生・職員121名、メールアドレス135件の漏えいを確認",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "関連組織の確認結果",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。学生・職員121名、メールアドレス135件の漏えいを確認"
+        }
+      ],
+      "group": "アララメッセージ 2026-10不正アクセス関連"
+    },
+    {
+      "id": "inc-miyazaki-arcadia-20261203",
+      "date": "2026-12-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "宮崎県／防災・防犯情報メール",
+      "industry": "行政・防災",
+      "cat": [
+        "委託先",
+        "情報漏えいの可能性",
+        "メール"
+      ],
+      "status": "アルカディア調査でDB不正アクセス痕跡、登録メール等の漏えい可能性を否定できず",
+      "info": "10月13日公表のアルカディア侵害について調査結果を受領。DBへの不正アクセス痕跡を確認。",
+      "scope": "登録者のメールアドレス等。県の公表範囲を保持し、未記載件数を推測しない。",
+      "exclude": "漏えい可能性であり、具体的な不正利用・金銭被害の確認とは区別。",
+      "impact": "災害時通知の信頼性、メール停止時の代替、防災情報の継続が必要。",
+      "action": "提供元調査結果、対象者通知、Web・アプリ・SNS・防災無線の代替経路を確認。",
+      "sources": [
+        {
+          "label": "宮崎県 2026-12-03",
+          "url": "https://www.pref.miyazaki.lg.jp/kiki-kikikanri/press/2026/12/20261203105510.html"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "アルカディア調査でDB不正アクセス痕跡、登録メール等の漏えい可能性を否定できず",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "関連組織の確認結果",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。アルカディア調査でDB不正アクセス痕跡、登録メール等の漏えい可能性を否定できず"
+        }
+      ],
+      "group": "アルカディア 2026-10不正アクセス関連"
+    },
+    {
+      "id": "inc-tabio-karte-20261203",
+      "date": "2026-12-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "Tabio／KARTE",
+      "industry": "小売・EC",
+      "cat": [
+        "委託先",
+        "情報漏えい",
+        "SaaS"
+      ],
+      "status": "確報：流出は会員ID589件のみ",
+      "info": "11月25日第1報後の調査が完了。外部流出情報を会員ID589件と確定した。",
+      "scope": "会員ID589件。",
+      "exclude": "氏名、メールアドレス、住所、電話番号等の個人情報は流出していないことを確認。",
+      "impact": "対象外項目を維持し、過大な注意喚起を避ける。",
+      "action": "KARTE連携項目、ID単独での影響、契約終了・削除、対象者通知を確認。",
+      "sources": [
+        {
+          "label": "Tabio公式確報 2026-12-03",
+          "url": "https://corporate.tabio.com/jp/corporate/news/topics/2026/20551/"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料では、本件に起因する具体的な二次被害は確認されていない。"
+      },
+      "change": "確報：流出は会員ID589件のみ",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04日次",
+      "changeType": "関連組織の確認結果",
+      "evidence": "公表組織・提供元・公的機関の一次公開資料本文を確認。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "日次調査で確認済み差分を反映。確報：流出は会員ID589件のみ"
+        }
+      ],
+      "group": "プレイド KARTE 2026-11関連"
+    },
+    {
+      "id": "inc-akuru-20261203",
+      "date": "2026-12-03",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-03",
+      "org": "アクル／ASUKA Account Protection・Chant",
+      "industry": "IT・SaaS",
+      "cat": [
+        "不正アクセス",
+        "情報漏えいの可能性",
+        "委託先"
+      ],
+      "status": "不正対策サービスの分析基盤侵害・ログ欠落",
+      "info": "11/19に漏えいのおそれを認識。分析システムへの不正アクセスを確認。一部保管領域のアクセスログが未取得。経路遮断・不正作成アカウント無効化。",
+      "scope": "氏名・メール等、契約により異なる。全体件数未公表。",
+      "exclude": "持ち出し未確認。検知機能の改ざん・無効化や全製品への影響は確認されていない。",
+      "impact": "セキュリティサービスへの依存、再委託先波及、証跡不足。防御機能への影響は一般的な検討事項であり本件の確認事実ではない。",
+      "action": "契約・再委託・共有データ、管理権限、ログ取得と保管、判定機能の完全性、障害時の代替防御・復旧条件を確認。",
+      "sources": [
+        {
+          "label": "公式公表 2026-12-03",
+          "url": "https://akuru-inc.com/news/2026-12-3/"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-03",
+        "checked": "2026-12-04",
+        "text": "公表資料の範囲。受信者等への二次被害は確定していない。"
+      },
+      "change": "不正対策サービスの分析基盤侵害・ログ欠落",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04追加調査",
+      "changeType": "新規掲載",
+      "evidence": "公式公表本文確認。対応案は編集上の提案。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "追加調査で反映。不正対策サービスの分析基盤侵害・ログ欠落"
+        }
+      ],
+      "group": "アクル ASUKA Account Protection関連"
+    },
+    {
+      "id": "inc-fda-akuru-20261130",
+      "date": "2026-11-30",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-11-30",
+      "org": "フジドリームエアラインズ／FDAメンバーズ",
+      "industry": "運輸",
+      "cat": [
+        "委託先",
+        "情報漏えいの可能性"
+      ],
+      "status": "アクル侵害に伴う会員情報漏えいのおそれ",
+      "info": "外部サービス提供元アクルの不正アクセス。会員ログイン・予約購入は通常通り。",
+      "scope": "会員ID・メールアドレス・IPアドレスのみ。人数調査中。",
+      "exclude": "パスワード・カード情報対象外。持ち出し未確認。",
+      "impact": "フィッシングへの警戒。",
+      "action": "連携項目と通知経路を確認。",
+      "sources": [
+        {
+          "label": "公式公表 2026-11-30",
+          "url": "https://www.fujidream.co.jp/wp-content/uploads/2026/12/082ea71ab3490ed87dfd900bef596dc3.pdf"
+        }
+      ],
+      "secondary": {
+        "status": "未公表・未確認",
+        "date": "2026-11-30",
+        "checked": "2026-12-04",
+        "text": "公表資料の範囲。受信者等への二次被害は確定していない。"
+      },
+      "change": "アクル侵害に伴う会員情報漏えいのおそれ",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04追加調査",
+      "changeType": "関連組織の確認結果",
+      "evidence": "公式公表本文確認。対応案は編集上の提案。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "追加調査で反映。アクル侵害に伴う会員情報漏えいのおそれ"
+        }
+      ],
+      "group": "アクル ASUKA Account Protection関連"
+    },
+    {
+      "id": "inc-fukoku-life-20261202",
+      "date": "2026-12-02",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-02",
+      "org": "富国生命／お客さまマイページ",
+      "industry": "金融・保険",
+      "cat": [
+        "不正アクセス",
+        "情報漏えい",
+        "サービス停止"
+      ],
+      "status": "個人情報漏えい確認・約52万人が対象の可能性",
+      "info": "12/1大量アクセス検知、漏えい確認後マイページ停止。未利用者も対象の可能性。",
+      "scope": "氏名、生年月日、性別、住所、電話、証券番号、口座振替契約の口座情報。約52万人は対象可能性であり確定漏えい人数ではない。",
+      "exclude": "企業向け保険のみの契約者、マイナンバー・カード情報は対象外。",
+      "impact": "顧客向けサービス停止、金融情報を利用した詐欺リスク。",
+      "action": "異常アクセス・認可・監査ログ、代替窓口、通知対象を確認。",
+      "sources": [
+        {
+          "label": "公式公表 2026-12-02",
+          "url": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-02",
+        "checked": "2026-12-04",
+        "text": "公表資料の範囲。受信者等への二次被害は確定していない。"
+      },
+      "change": "個人情報漏えい確認・約52万人が対象の可能性",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04追加調査",
+      "changeType": "新規掲載",
+      "evidence": "公式公表本文確認。対応案は編集上の提案。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "追加調査で反映。個人情報漏えい確認・約52万人が対象の可能性"
+        }
+      ]
+    },
+    {
+      "id": "inc-nicca-infonet-20261202",
+      "date": "2026-12-02",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-02",
+      "org": "日華化学／インフォネット",
+      "industry": "製造",
+      "cat": [
+        "委託先",
+        "情報漏えい",
+        "サービス停止"
+      ],
+      "status": "問い合わせ情報2,393件の流出確認",
+      "info": "11/20～21共用サーバー侵害、11/21サイト停止、11/30流出確認の連絡。",
+      "scope": "2018/10～2026/4の問い合わせ情報、重複除外2,393件。氏名・住所・電話・メール等。",
+      "exclude": "カード・口座・パスワード・本人確認書類は取得なし。他事業サイト対象外。",
+      "impact": "問い合わせ停止と詐欺リスク。",
+      "action": "委託先ログ、保管期間、代替受付、安全確認後の再開。",
+      "sources": [
+        {
+          "label": "公式公表 2026-12-02",
+          "url": "https://www.nicca.co.jp/topics/company/1084.html"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-02",
+        "checked": "2026-12-04",
+        "text": "公表資料の範囲。受信者等への二次被害は確定していない。"
+      },
+      "change": "問い合わせ情報2,393件の流出確認",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04追加調査",
+      "changeType": "関連組織の確認結果",
+      "evidence": "公式公表本文確認。対応案は編集上の提案。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "追加調査で反映。問い合わせ情報2,393件の流出確認"
+        }
+      ],
+      "group": "インフォネット infoCMS運用サーバ 2026-11関連"
+    },
+    {
+      "id": "inc-miyazaki-mitsubishi-20261202",
+      "date": "2026-12-02",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-02",
+      "org": "宮崎三菱自動車販売／Microsoft 365",
+      "industry": "小売",
+      "cat": [
+        "不正アクセス",
+        "情報漏えい",
+        "なりすまし"
+      ],
+      "status": "メールアカウント侵害・なりすましメール10,028件",
+      "info": "延岡店の1アカウント侵害。全社員パスワード変更後の不正ログイン未確認。",
+      "scope": "送信先氏名・メールアドレス漏えい。過去メール閲覧可能性。10,028は送信数、漏えい人数調査中。",
+      "exclude": "決済情報対象外。MFA状況・侵入経路未公表。",
+      "impact": "正規メールからの詐欺リスク。",
+      "action": "セッション失効、MFA登録、転送ルール、監査ログ、受信者通知を確認。",
+      "sources": [
+        {
+          "label": "公式公表 2026-12-02",
+          "url": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html"
+        }
+      ],
+      "secondary": {
+        "status": "未公表・未確認",
+        "date": "2026-12-02",
+        "checked": "2026-12-04",
+        "text": "公表資料の範囲。受信者等への二次被害は確定していない。"
+      },
+      "change": "メールアカウント侵害・なりすましメール10,028件",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04追加調査",
+      "changeType": "新規掲載",
+      "evidence": "公式公表本文確認。対応案は編集上の提案。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "追加調査で反映。メールアカウント侵害・なりすましメール10,028件"
+        }
+      ]
+    },
+    {
+      "id": "inc-mitsubishi-visit-20261201",
+      "date": "2026-12-01",
+      "dateBasis": "初回公表日",
+      "sourceUpdated": "2026-12-01",
+      "org": "三菱自動車／見学予約関連システム",
+      "industry": "製造",
+      "cat": [
+        "不正アクセス",
+        "情報漏えいの可能性",
+        "Web改ざん",
+        "サービス停止"
+      ],
+      "status": "予約情報2,062件取得のおそれ・サイト改ざん",
+      "info": "11/23不正アクセス確認。PHEV Worldと三菱オートギャラリーの改ざん確認。共通基盤の工場見学サイトも予防停止。",
+      "scope": "2017/3/23～2020/7/14の予約情報2,062件（氏名・メール・電話）。",
+      "exclude": "決済情報は取り扱いなし。工場見学サイトの改ざん・漏えい痕跡未確認。",
+      "impact": "旧サイトのデータ残存、共通基盤の停止。",
+      "action": "旧サイト棚卸し、データ保存期限、共通基盤権限分離、ログ・復旧確認。",
+      "sources": [
+        {
+          "label": "公式公表 2026-12-01",
+          "url": "https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261201/index.html"
+        }
+      ],
+      "secondary": {
+        "status": "公表日時点で確認なし",
+        "date": "2026-12-01",
+        "checked": "2026-12-04",
+        "text": "公表資料の範囲。受信者等への二次被害は確定していない。"
+      },
+      "change": "予約情報2,062件取得のおそれ・サイト改ざん",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "batch": "2026-12-04追加調査",
+      "changeType": "新規掲載",
+      "evidence": "公式公表本文確認。対応案は編集上の提案。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "追加調査で反映。予約情報2,062件取得のおそれ・サイト改ざん"
         }
       ]
     }
@@ -47718,6 +48633,407 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "P05",
         "P08"
       ]
+    },
+    "inc-tripla-link-20261203": {
+      "techs": [
+        "supplier",
+        "identity"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-identity",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-iid-marbleasp-20261203": {
+      "techs": [
+        "supplier",
+        "outage"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-bcp",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-hokkokubank-reservation-20261203": {
+      "techs": [
+        "outage"
+      ],
+      "checks": [
+        "ck-bcp",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "outage",
+      "notice": "outage",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P05"
+      ]
+    },
+    "inc-mhlw-tomoiku-20261203": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-mizuno-bizmanager-20261202": {
+      "techs": [
+        "outage"
+      ],
+      "checks": [
+        "ck-bcp",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "outage",
+      "notice": "outage",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P05"
+      ]
+    },
+    "inc-palcloset-20261202": {
+      "techs": [
+        "outage"
+      ],
+      "checks": [
+        "ck-bcp",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "outage",
+      "notice": "outage",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P05"
+      ]
+    },
+    "inc-uniaim-cashier-20261202": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-sangetsu-nanotech-20261202": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-forstartups-karte-20261203": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-jbma-manaable-20261203": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-jvnf-manaable-20261203": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-hirosaki-anpic-20261203": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-miyazaki-arcadia-20261203": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-tabio-karte-20261203": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-command"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "entry": "公式公表の不正アクセス・情報漏えい事象",
+      "weakness": "個別公表で確認された範囲のみ。未公表の技術要因は推定しない",
+      "actor": "確認情報なし",
+      "basis": "公式発表を基にした関連付け。点検案は自組織向けで、侵入原因や攻撃者の認定ではない。",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ]
+    },
+    "inc-akuru-20261203": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ],
+      "entry": "公表内容参照",
+      "weakness": "侵入原因は未確定",
+      "actor": "確認情報なし",
+      "basis": "点検テーマへの関連付け。侵入原因の認定ではない。"
+    },
+    "inc-fda-akuru-20261130": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ],
+      "entry": "公表内容参照",
+      "weakness": "侵入原因は未確定",
+      "actor": "確認情報なし",
+      "basis": "点検テーマへの関連付け。侵入原因の認定ではない。"
+    },
+    "inc-fukoku-life-20261202": {
+      "techs": [
+        "public"
+      ],
+      "checks": [
+        "ck-public",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "ir": "web",
+      "notice": "leak",
+      "responsePatterns": [
+        "P03",
+        "P05"
+      ],
+      "entry": "公表内容参照",
+      "weakness": "侵入原因は未確定",
+      "actor": "確認情報なし",
+      "basis": "点検テーマへの関連付け。侵入原因の認定ではない。"
+    },
+    "inc-nicca-infonet-20261202": {
+      "techs": [
+        "supplier"
+      ],
+      "checks": [
+        "ck-supplier",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "ir": "supplier",
+      "notice": "supplier",
+      "responsePatterns": [
+        "P06",
+        "P05"
+      ],
+      "entry": "公表内容参照",
+      "weakness": "侵入原因は未確定",
+      "actor": "確認情報なし",
+      "basis": "点検テーマへの関連付け。侵入原因の認定ではない。"
+    },
+    "inc-miyazaki-mitsubishi-20261202": {
+      "techs": [
+        "identity",
+        "phishing"
+      ],
+      "checks": [
+        "ck-identity",
+        "ck-people"
+      ],
+      "ir": "account",
+      "notice": "general",
+      "responsePatterns": [
+        "P01",
+        "P07"
+      ],
+      "entry": "公表内容参照",
+      "weakness": "侵入原因は未確定",
+      "actor": "確認情報なし",
+      "basis": "点検テーマへの関連付け。侵入原因の認定ではない。"
+    },
+    "inc-mitsubishi-visit-20261201": {
+      "techs": [
+        "public"
+      ],
+      "checks": [
+        "ck-public",
+        "ck-data",
+        "ck-bcp"
+      ],
+      "ir": "web",
+      "notice": "leak",
+      "responsePatterns": [
+        "P03",
+        "P05"
+      ],
+      "entry": "公表内容参照",
+      "weakness": "侵入原因は未確定",
+      "actor": "確認情報なし",
+      "basis": "点検テーマへの関連付け。侵入原因の認定ではない。"
     }
   },
   "techniques": [
@@ -51675,7 +52991,7 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
     {
       "id": "v-chromeos-stable-156-20261029",
       "product": "ChromeOS Stable M-156",
-      "title": "ChromeOS Stable 156：Criticalを含むOS・ブラウザ更新",
+      "title": "ChromeOS／ChromeOS Flex Stable 158：Critical複数を含むブラウザー・OS修正",
       "identifiers": [
         "CVE-2026-118339",
         "CVE-2026-118346",
@@ -51684,18 +53000,22 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "CVE-2026-121076",
         "CVE-2026-121208",
         "CVE-2026-79235",
-        "CVE-2026-121233"
+        "CVE-2026-121233",
+        "CVE-2026-141839",
+        "CVE-2026-141903",
+        "CVE-2026-141711",
+        "CVE-2026-141722"
       ],
       "published": "2026-10-29",
-      "sourceUpdated": "2026-11-06",
-      "checked": "2026-11-08",
-      "updated": "2026-11-08",
-      "changeType": "続報",
-      "change": "11/6 Stable配信情報・CVE追記（配信完了を意味しない）。",
-      "priority": "管理対象Chromebookのチャネル・配信・再起動を確認",
+      "sourceUpdated": "2026-12-02",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "changeType": "続報更新",
+      "change": "StableをOS 16868.37.0／Browser 158.0.8127.123へ更新。CriticalのUse-after-free等を含む修正を反映。",
+      "priority": "管理対象Chromebook／ChromeOS FlexのStableチャネル、OS・ブラウザー版、再起動待ちを確認",
       "conditions": "ChromeOS Stable M-156採用端末。LTS-150、LTC、ブラウザ単体とは別の配信系列。",
       "impact": "Animation・Compositingの解放後使用、FileAPIの不適切な入力検証（Critical）、UIの不適切な入力検証（High）の4件。",
-      "fix": "ChromeOS 16836.30.0、Chrome 156.0.8078.77以降の対象Stableへ更新し再起動。別チャネルへ同じ版番号を要求しない。 11/6 Stable Channel: ChromeOS 16836.32.0／Browser 156.0.8078.93を配信。管理対象端末の実際の配信・再起動・適用完了は別途確認。",
+      "fix": "Google管理コンソール等でOS 16868.37.0（Browser 158.0.8127.123）以降へ更新。段階配信のため端末ごとの実版を確認。",
       "investigation": "管理コンソールの配信、端末上の版、自動更新期限、更新保留・固定チャネルを照合。",
       "bcp": "授業・試験前の更新時間と予備端末を準備し、LMS・オンライン試験・無線・周辺機器を検証。",
       "tech": "public",
@@ -51710,6 +53030,10 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         {
           "label": "Google Chrome Releases｜ChromeOS Stable 11/6",
           "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-chromeos.html"
+        },
+        {
+          "label": "Google Chrome Releases 2026-12-02",
+          "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos.html"
         }
       ],
       "sourceNote": "Google公式ChromeOS Stable記事のCVE詳細を2026-10-31に再確認。実悪用確認の記載なし。 11/8：Google公式検索結果に11/6公開の版・CVEを確認。公式本文の直接openはアクセス制限。",
@@ -51728,6 +53052,11 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
           "date": "2026-11-08",
           "type": "続報",
           "note": "11/6 Google Chrome ReleasesのStable Channel Updateを確認。ChromeOS 16836.32.0（Browser 156.0.8078.93）と修正CVEを追記。"
+        },
+        {
+          "date": "2026-12-04",
+          "type": "続報更新",
+          "note": "Stable 158の配信版とCriticalを含む修正を反映。"
         }
       ]
     },
@@ -52268,23 +53597,25 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
     {
       "id": "v-shirasagi-117679-118869-20261105",
       "product": "SHIRASAGI",
-      "title": "JVN#55454512：XSSとOSコマンドインジェクション",
+      "title": "SHIRASAGI：XSS・OSコマンドインジェクション・SSRF（CVE-2026-137283）",
       "identifiers": [
         "JVN#55454512",
         "CVE-2026-117679",
-        "CVE-2026-118869"
+        "CVE-2026-118869",
+        "CVE-2026-137283",
+        "JVN#12986769"
       ],
       "published": "2026-11-05",
-      "sourceUpdated": "2026-11-05",
-      "updated": "2026-11-06",
-      "checked": "2026-11-06",
-      "changeType": "新規追加",
-      "change": "SHIRASAGI v1.12.0～1.21.0等に影響する2件を追加。v1.21.1で修正。",
+      "sourceUpdated": "2026-12-03",
+      "updated": "2026-12-04",
+      "checked": "2026-12-04",
+      "changeType": "続報更新",
+      "change": "既存テーマへ認証済み攻撃者によるSSRF（CVE-2026-137283）を追加。v1.21.1以前が対象、v1.21.2で修正。",
       "priority": "自治体・大学等の公開CMSで利用有無とバージョンを確認し、v1.21.1へ更新",
-      "conditions": "CVE-2026-117679はv1.12.0～1.21.0、CVE-2026-118869はv1.19.0～1.21.0。成立に必要な権限・操作はJVNと開発元情報を製品構成ごとに確認。",
-      "impact": "閲覧者ブラウザ上の任意スクリプト実行、またはSHIRASAGI稼働システム上の任意OSコマンド実行のおそれ。",
-      "fix": "SHIRASAGI v1.21.1へ更新。開発元の更新手順・互換性を確認。",
-      "investigation": "管理・操作ログ、Webアクセスログ、CMS権限、外部コマンド実行、Web配下・設定の不審変更を確認。更新だけで適用前侵害の調査完了としない。",
+      "conditions": "既存のXSS・OSコマンド注入とは条件が異なる。新規SSRFはSHIRASAGI v1.21.1以前で、認証済み攻撃者が必要。",
+      "impact": "既存の影響に加え、SHIRASAGIサーバーから到達可能な内部ネットワーク情報を取得される可能性。",
+      "fix": "既存の修正版条件に加え、SSRFはSHIRASAGI v1.21.2以降へ更新。利用版に応じ各JVNを照合する。",
+      "investigation": "Web・管理ログ、認証アカウント、外部URL入力、サーバーから内部宛てのHTTP通信、設定変更を保全・確認。",
       "bcp": "大学・自治体サイト、入試・広報ページ等の停止影響、静的ページ代替、DNS・告知、段階更新と切戻しを計画。",
       "tech": "public",
       "check": "ck-public",
@@ -52294,6 +53625,10 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         {
           "label": "JVN#55454512｜11/5",
           "url": "https://jvn.jp/jp/JVN55454512/index.html"
+        },
+        {
+          "label": "JVN#12986769",
+          "url": "https://jvn.jp/jp/JVN12986769/"
         }
       ],
       "sourceNote": "JVN本文を2026-11-06 JSTに確認。対象版、影響、修正版を確認。",
@@ -52302,6 +53637,11 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
           "date": "2026-11-06",
           "type": "新規追加",
           "note": "SHIRASAGI 2 CVEとv1.21.1修正を追加。"
+        },
+        {
+          "date": "2026-12-04",
+          "type": "続報更新",
+          "note": "CVE-2026-137283のSSRFを追加。"
         }
       ]
     },
@@ -55236,6 +56576,46 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
           "note": "JVN 12/2公表に基づき追加。"
         }
       ]
+    },
+    {
+      "id": "v-aws-strands-box-141517-20261202",
+      "product": "AWS Strands Box（macOS）",
+      "title": "CVE-2026-141517：代替パス表記でAIエージェントの封じ込め境界を回避し得る脆弱性",
+      "identifiers": [
+        "CVE-2026-141517",
+        "AWS-2026-207"
+      ],
+      "published": "2026-12-02",
+      "sourceUpdated": "2026-12-02",
+      "checked": "2026-12-04",
+      "updated": "2026-12-04",
+      "changeType": "新規掲載",
+      "change": "macOS上のStrands Box 0.2.0未満を対象に、AIエージェント実行端末の封じ込め設定を点検対象へ追加。",
+      "priority": "macOSでStrands Boxを用いるAIエージェント端末の版、box_dir、書込み許可を確認",
+      "conditions": "Strands Box 0.2.0未満。box_dirへ代替パス表記で到達するファイルシステム許可と、sandbox内ワークロードをローカル攻撃者が制御できることが前提。",
+      "impact": "封じ込めヘルパーの置換と組み合わさると、sandbox外で呼出しユーザー権限のコード実行につながる可能性。",
+      "fix": "Strands Box 0.2.0以降へ更新。直ちに更新できない場合はbox_dirまたは包含ディレクトリへの書込みを許可せず、/System/Volumes/Dataを付けない同一パス表記を用いる。",
+      "investigation": "インストール版、box_dir、許可したマウント・書込み先、ヘルパーの改変、エージェント実行履歴を保全・確認。",
+      "bcp": "研究・開発端末を一律停止せず、対象端末の隔離、エージェント停止、更新・再起動、資格情報ローテーションの判断基準を準備。",
+      "tech": "supplier",
+      "check": "ck-supplier",
+      "ir": "account",
+      "exploitation": "AWS公式速報に実悪用確認の記載なし。未確認を悪用なしとは断定しない。",
+      "exploitationTone": "amber",
+      "sources": [
+        {
+          "label": "AWS Security Bulletin 2026-207",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-207-aws/"
+        }
+      ],
+      "sourceNote": "AWS公式速報本文を2026-12-04 JSTに確認。macOS固有の成立条件と回避策を保持。",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "type": "新規掲載",
+          "note": "AWS公式速報に基づき追加。"
+        }
+      ]
     }
   ],
   "actors": [
@@ -57466,23 +58846,27 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
   "updateHighlights": [
     {
       "kind": "incident",
-      "id": "inc-nttdata-ldpf-20261202"
+      "id": "inc-akuru-20261203"
     },
     {
       "kind": "incident",
-      "id": "inc-kyotobank-ldpf-20261202"
+      "id": "inc-fda-akuru-20261130"
     },
     {
       "kind": "incident",
-      "id": "inc-raksul-karte-20261202"
+      "id": "inc-fukoku-life-20261202"
     },
     {
       "kind": "incident",
-      "id": "inc-raksul-notion-fireworks-20261202"
+      "id": "inc-nicca-infonet-20261202"
     },
     {
       "kind": "incident",
-      "id": "inc-anrakutei-20261202"
+      "id": "inc-miyazaki-mitsubishi-20261202"
+    },
+    {
+      "kind": "incident",
+      "id": "inc-mitsubishi-visit-20261201"
     },
     {
       "kind": "incident",
@@ -57490,63 +58874,79 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
     },
     {
       "kind": "incident",
-      "id": "inc-kumamoto-cyberrecord-20261202"
+      "id": "inc-infonet-infocms-20261122"
     },
     {
       "kind": "incident",
-      "id": "inc-mics-iij-hosting-20261201"
+      "id": "inc-tripla-link-20261203"
     },
     {
       "kind": "incident",
-      "id": "inc-tokyurec-109cinemas-20261201"
+      "id": "inc-iid-marbleasp-20261203"
     },
     {
       "kind": "incident",
-      "id": "inc-nttsmile-ecomegane-20261127"
+      "id": "inc-hokkokubank-reservation-20261203"
     },
     {
       "kind": "incident",
-      "id": "inc-medicalnote-services-20261201"
+      "id": "inc-mhlw-tomoiku-20261203"
     },
     {
       "kind": "incident",
-      "id": "inc-viewcard-viewsnet-20261202"
+      "id": "inc-mizuno-bizmanager-20261202"
     },
     {
       "kind": "incident",
-      "id": "inc-cbts-exam-system-20261202"
+      "id": "inc-palcloset-20261202"
     },
     {
       "kind": "incident",
-      "id": "inc-manaable-20261202"
+      "id": "inc-uniaim-cashier-20261202"
     },
     {
       "kind": "incident",
-      "id": "inc-confetti-longrun-20261127"
+      "id": "inc-sangetsu-nanotech-20261202"
     },
     {
       "kind": "incident",
-      "id": "inc-kanken-webservices-20261201"
+      "id": "inc-forstartups-karte-20261203"
+    },
+    {
+      "kind": "incident",
+      "id": "inc-jbma-manaable-20261203"
+    },
+    {
+      "kind": "incident",
+      "id": "inc-jvnf-manaable-20261203"
+    },
+    {
+      "kind": "incident",
+      "id": "inc-hirosaki-anpic-20261203"
+    },
+    {
+      "kind": "incident",
+      "id": "inc-miyazaki-arcadia-20261203"
+    },
+    {
+      "kind": "incident",
+      "id": "inc-tabio-karte-20261203"
+    },
+    {
+      "kind": "incident",
+      "id": "inc-open-group-bizrobo-mini-20261118"
     },
     {
       "kind": "vuln",
-      "id": "v-aws-language-servers-20261201"
+      "id": "v-aws-strands-box-141517-20261202"
     },
     {
       "kind": "vuln",
-      "id": "v-wtw-neko-136666-20261202"
+      "id": "v-shirasagi-117679-118869-20261105"
     },
     {
       "kind": "vuln",
-      "id": "v-growi-202610"
-    },
-    {
-      "kind": "vuln",
-      "id": "v-openssl-20261110"
-    },
-    {
-      "kind": "vuln",
-      "id": "v-siemens-products-202610-update"
+      "id": "v-chromeos-stable-156-20261029"
     }
   ],
   "actorTimeline": [
