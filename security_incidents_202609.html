@@ -161,6 +161,7 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 
 /* Compact collection metrics */
 #view-home .dash-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 16px}#view-home .dash-kpi{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;text-align:left;background:#fff;border:1px solid #e0e7ed;border-radius:12px;padding:12px 16px;color:#142b41;box-shadow:0 3px 14px #142b4108;cursor:pointer}#view-home .dash-kpi:hover{border-color:#13858a;background:#f7fbfb}#view-home .dash-kpi:focus-visible{outline:2px solid #13858a;outline-offset:2px}#view-home .dash-kpi-label{font-size:12px;color:#61758a;font-weight:600}#view-home .dash-kpi-value{font-size:28px;line-height:1.15;font-weight:750;letter-spacing:-.04em;font-variant-numeric:tabular-nums}#view-home .dash-kpi-unit{font-size:11px;color:#61758a;margin-left:5px;font-weight:400;letter-spacing:0}@media(max-width:780px){#view-home .dash-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+ .morning-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.morning-item{background:var(--surface,#fff);border:1px solid #dce5ec;border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px}.morning-item h3,.morning-item p{margin:0}.morning-action{background:#eef5f7;border-left:3px solid #13858a;padding:8px 10px;flex:1;color:#20364e}.morning-item .btn{align-self:flex-start}#quick-impact-query{display:block;width:100%;margin:10px 0;resize:vertical}@media(max-width:700px){.morning-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -177,12 +178,13 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 <nav class="nav-inner hub-sidebar" aria-label="主な機能">
 <div class="side-label">概況 / OVERVIEW</div><button class="nav-btn" data-nav="home">ダッシュボード</button>
 <div class="side-label">情報収集・分析</div><button class="nav-btn" data-nav="incidents">インシデント</button><button class="nav-btn" data-threat-tab="vulnerabilities">脆弱性・製品情報</button><button class="nav-btn" data-threat-tab="actors">脅威インテリジェンス</button><button class="nav-btn" data-nav="bi">データ分析</button>
-<div class="side-label">実務支援</div><button class="nav-btn" data-nav="impact">システム影響調査</button><button class="nav-btn" data-nav="response-patterns">対策プレイブック</button><button class="nav-btn" data-bcp-tab="checks">セキュリティ点検・IT-BCP</button><button class="nav-btn" data-bcp-tab="notices">注意喚起文案</button>
-<div class="side-label">学習・資料</div><button class="nav-btn" data-nav="ai-selfcheck">AIで自衛</button><button class="nav-btn" data-bcp-tab="bcp-docs">ガイドライン・公式資料</button><div class="side-foot">ローカル閲覧対応<br><span id="side-version"></span></div></nav>
+<div class="side-label">自組織への影響確認</div><button class="nav-btn" data-nav="quick-impact">かんたん影響調査</button><button class="nav-btn" data-nav="impact">システム台帳突合（CSV）</button><div class="side-label">実務支援</div><button class="nav-btn" data-nav="response-patterns">対策プレイブック</button><button class="nav-btn" data-bcp-tab="checks">セキュリティ点検・IT-BCP</button><button class="nav-btn" data-bcp-tab="notices">注意喚起文案</button>
+<div class="side-label">学習・ナレッジ</div><button class="nav-btn" data-threat-tab="techniques">攻撃手法・点検</button><button class="nav-btn" data-nav="ai-selfcheck">AIで自衛</button><button class="nav-btn" data-bcp-tab="bcp-docs">ガイドライン・公式資料</button><div class="side-foot">ローカル閲覧対応<br><span id="side-version"></span></div></nav>
 <div id="stale-banner" class="stale-banner" hidden></div>
 <main id="main" tabindex="-1">
  <noscript><div class="callout red">このHTMLはJavaScriptを有効にして開いてください。外部ライブラリ・ログイン・ネットワーク接続は不要です。緊急時は自組織の責任者・保守会社へ既知の連絡手段で連絡してください。</div></noscript>
  <div id="shared-filters" hidden></div>
+ <section id="view-quick-impact" aria-label="かんたん影響調査" hidden></section>
  <section id="view-impact" aria-label="システム影響調査" hidden></section>
  <section id="view-home" aria-label="今回の更新"></section>
  <section id="view-incidents" aria-label="インシデント一覧" hidden></section>
@@ -205,7 +207,7 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 {
   "meta": {
     "schemaVersion": "1.0",
-    "version": "2.0.13",
+    "version": "2.1.0",
     "title": "セキュリティインテリジェンスハブ",
     "compiledDate": "2026-12-13",
     "incidentSnapshotDate": "2026-12-13",
@@ -621,11 +623,16 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "date": "2026-12-13",
         "version": "2.0.13",
         "text": "独立7事案・関連12公表を追加し、JSPS、厚労省、東京テアトル、福岡県看護協会の4事案を続報更新。Node.js既存テーマを12月正式版へ更新し、JPCERT/CCのAI資源悪用・AOF観測1動向を追加。840事例・159脆弱性・16アクター・33動向。v2 UIとシステム影響調査を維持。"
+      },
+      {
+        "date": "2026-12-13",
+        "version": "2.1.0",
+        "text": "機能刷新のみ：朝の3分チェック、かんたん影響調査、メニュー再編。調査データ・基準日・個別確認日を維持。"
       }
     ],
     "playbookReviewed": "2026-11-06",
     "actorReviewed": "2026-10-25",
-    "uiReviewed": "2026-12-01",
+    "uiReviewed": "2026-12-13",
     "researchNotes": "12/12日次調査：12/11公表と直近7日未掲載を公式本文/PDFで照合。CISA KEV 12/9追加6件は公式告知と各ベンダー資料で相互照合。完全JSONと一部一次本文取得不能候補は確認待ち。",
     "vulnerabilitySupplementChecked": "2026-12-12",
     "actorSupplementChecked": "2026-12-12"
@@ -67418,7 +67425,7 @@ const state={view:'home',filters:defaultFilters(),sort:'new',page:0,pageSize:20,
  homeFilter:'all',biSpan:'daily30',biAxis:'category',biPeriod:'week',biMetric:'count',biUnit:'items',vulnQuery:'',vulnFilter:'all',bcpTab:'checks',
  threatTab:'vulnerabilities',actorTab:'directory',actorQuery:'',actorCategory:'',actorEvidence:'',checkId:'',checkAnswers:{},checkNotes:{},noticeType:'general',noticeAudience:'user',
  noticeReference:null,noticeText:'',noticeContact:'',noticeScope:'',irId:'',irChecks:{},irMemos:{},caseId:'',patternFocus:''};
-const views=['impact','home','incidents','bi','threats','response-patterns','ai-selfcheck','bcp-tools','checks','notices'];
+const views=['quick-impact','impact','home','incidents','bi','threats','response-patterns','ai-selfcheck','bcp-tools','checks','notices'];
 const dateLabel={date:'公表日（初回等）',sourceUpdated:'続報・情報日',updated:'一覧反映日'};
 const basisNote=r=>r.dateBasis?(typeof r.dateBasis==='string'?r.dateBasis:'続報日（初回未確認）'):'';
 // dateBasis is a descriptive note, not a Boolean 'not first publication' flag.
@@ -67473,13 +67480,26 @@ function dashTrend(){
  const labels=days.map((d,i)=>[0,5,10,15,20,25,29].includes(i)?`<text x="${L+(i+.5)*step}" y="${H-12}" text-anchor="middle">${d.slice(5).replace('-','/')}</text>`:'').join('');
  return '<div class="dash-panel"><div class="dash-panel-head"><h2>インシデント公表推移</h2>'+btn('詳細分析 →','data-nav="bi"','small ghost')+'</div><div class="dash-metric"><strong>'+total+'</strong><span>直近30日間の掲載項目</span></div><svg class="dash-chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="直近30日の日別公表項目数">'+grid+bars+labels+'</svg><div class="fine">'+days[0]+' 〜 '+days[29]+' ｜ 初回公表日基準・初回不明を除外。国内全体の発生件数ではありません。</div></div>';
 }
+function dashMorning(){
+ const highlights=(DATA.updateHighlights||[]).map(h=>({kind:h.kind,item:byId(h.kind==='vuln'?DATA.vulnerabilities:DATA.incidents,h.id)})).filter(h=>h.item);
+ const day=DATA.meta.incidentSnapshotDate;
+ const recent=DATA.incidents.filter(r=>r.updated===day).sort((a,b)=>String(b.sourceUpdated||b.date).localeCompare(String(a.sourceUpdated||a.date)));
+ const vul=DATA.vulnerabilities.filter(v=>v.updated===day).sort((a,b)=>Number(b.exploitationTone==='red')-Number(a.exploitationTone==='red'));
+ const education=r=>/大学|学校|教育|研究機関/.test(r.industry+' '+r.org);
+ const supplier=r=>/委託先|SaaS|外部サービス/.test((r.cat||[]).join(' '));
+ const picked=[];const add=(kind,item,label)=>{if(item&&!picked.some(x=>x.item.id===item.id))picked.push({kind,item,label});};
+ add('vuln',vul[0]||[...DATA.vulnerabilities].filter(v=>v.exploitationTone==='red').sort((a,b)=>String(b.sourceUpdated||b.published).localeCompare(String(a.sourceUpdated||a.published)))[0],'脆弱性・製品');
+ add('incident',recent.find(education),'大学・教育');add('incident',recent.find(r=>supplier(r)&&!picked.some(x=>x.item.id===r.id)),'委託先・SaaS');
+ for(const h of highlights){if(picked.length>=4)break;add(h.kind,h.item,'重点更新');}
+ return '<div class="dash-section morning"><div class="section-top"><div><h2>朝の3分チェック</h2><p class="fine">最新収録データから優先確認候補を抽出。自組織の利用状況に応じて判断してください。</p></div>'+btn('影響調査へ','data-nav="quick-impact"','small ghost')+'</div><div class="morning-grid">'+picked.map(({kind,item:v,label})=>'<article class="morning-item"><div class="fine">'+esc(label)+' ／ '+esc(v.sourceUpdated||v.date||v.published||'日付不明')+'</div><h3>'+esc(kind==='vuln'?v.product:v.org)+'</h3><p>'+esc(v.change||v.title||v.status||'')+'</p><div class="morning-action"><strong>確認すること</strong><p>'+esc(kind==='vuln'?(v.investigation||v.fix||v.priority):(v.action||'対象範囲と自組織の利用状況を確認'))+'</p></div>'+btn('詳細を確認', (kind==='vuln'?'data-vuln="':'data-case="')+esc(v.id)+'"','small')+'</article>').join('')+'</div></div>';
+}
 function dashWatch(){
  const watchDate=v=>[v.sourceUpdated,v.published,v.checked].map(x=>String(x||'').match(/^\d{4}-\d{2}-\d{2}/)?.[0]).find(Boolean)||''; const order=(a,b)=>watchDate(b).localeCompare(watchDate(a));
  const recent=[...DATA.vulnerabilities].sort(order),confirmed=recent.filter(v=>v.exploitationTone==='red');
  const watch=[...confirmed.slice(0,4),...recent.filter(v=>!confirmed.slice(0,4).includes(v)).slice(0,2)];
  return '<div class="dash-panel"><div class="dash-panel-head"><h2>重点ウォッチ</h2>'+btn('全件 →','data-threat-tab="vulnerabilities"','small ghost')+'</div><div class="dash-watch">'+watch.map(v=>'<button class="dash-watch-item" data-vuln="'+esc(v.id)+'"><span class="dash-dot '+(v.exploitationTone==='red'?'red':'')+'"></span><span><strong>'+esc(v.product)+'</strong><small>'+esc(vulnReference(v))+' · '+esc(v.sourceUpdated||v.published||'日付不明')+'</small><small class="line-clamp-2">'+esc(v.exploitation||'悪用状況未確認')+'</small></span><span aria-hidden="true">›</span></button>').join('')+'</div><div class="fine">既存カードの赤表示（悪用等の注意情報）4件と最近の更新2件を優先。自組織の該当条件は詳細で確認。</div></div>';
 }
-function dashShortcuts(){return '<div class="dash-section"><div class="section-top"><h2>実務支援ショートカット</h2></div><div class="dash-shortcuts">'+[['✓','セキュリティ点検','点検シート・IT-BCP','data-bcp-tab="checks"'],['✉','注意喚起文案','教職員・管理者向け','data-bcp-tab="notices"'],['▤','対策プレイブック','症状別の対応手順','data-nav="response-patterns"']].map(([icon,title,sub,attr])=>'<button class="dash-shortcut" '+attr+'><span class="dash-symbol" aria-hidden="true">'+icon+'</span><span><strong>'+title+'</strong><small>'+sub+'</small></span></button>').join('')+'</div></div>';}
+function dashShortcuts(){return '<div class="dash-section"><div class="section-top"><h2>実務支援ショートカット</h2></div><div class="dash-shortcuts">'+[['⌕','かんたん影響調査','製品・サービス名で確認','data-nav="quick-impact"'],['✓','セキュリティ点検','点検シート・IT-BCP','data-bcp-tab="checks"'],['✉','注意喚起文案','教職員・管理者向け','data-bcp-tab="notices"'],['▤','対策プレイブック','症状別の対応手順','data-nav="response-patterns"']].map(([icon,title,sub,attr])=>'<button class="dash-shortcut" '+attr+'><span class="dash-symbol" aria-hidden="true">'+icon+'</span><span><strong>'+title+'</strong><small>'+sub+'</small></span></button>').join('')+'</div></div>';}
 function dashKpis(){return '<div class="dash-kpis" aria-label="収録データ件数">'+[['インシデント',DATA.incidents.length,'掲載項目','data-nav="incidents"'],['脆弱性',DATA.vulnerabilities.length,'テーマ','data-threat-tab="vulnerabilities"'],['攻撃アクター',DATA.actors.length,'グループ','data-threat-tab="actors" data-actor-tab="directory"'],['犯罪・脅威動向',DATA.actorTimeline.length,'掲載項目','data-threat-tab="actors" data-actor-tab="timeline"']].map(([label,count,unit,attr])=>'<button type="button" class="dash-kpi" '+attr+'><span class="dash-kpi-label">'+label+'</span><span class="dash-kpi-value">'+count.toLocaleString('ja-JP')+'<span class="dash-kpi-unit">'+unit+'</span></span></button>').join('')+'</div>';}
 function renderHome(){
  const updates=DATA.incidents.filter(r=>r.updated===DATA.meta.incidentSnapshotDate).sort((a,b)=>(b.sourceUpdated||b.date).localeCompare(a.sourceUpdated||a.date));
@@ -67491,7 +67511,7 @@ function renderHome(){
  const filteredEntries=allOrdered.filter(e=>state.homeFilter==='all'?true:state.homeFilter==='incident'?e.kind==='incident':e.kind==='vuln');
  const visible=state.homeFilter==='all'?filteredEntries.slice(0,12):filteredEntries;
  const updateRows=visible.map(e=>{const v=e.item,isVuln=e.kind==='vuln';return '<article class="update-row"><div>'+badge(isVuln?v.kindLabel||'脆弱性':v.batch||v.changeType||'更新',isVuln?'teal':v.batch==='続報'?'amber':'teal')+(isVuln?badge(v.exploitation,v.exploitationTone||'red'):badge(v.status,statusTone(v.status)))+'<div class="fine tabular">'+esc(v.sourceUpdated||v.date)+'</div></div><div><div class="org">'+esc(isVuln?v.product+'：'+vulnReference(v):v.org)+'</div><p class="line-clamp-2" title="'+esc(v.change||v.title||v.impact)+'">'+esc(v.change||v.title||v.impact)+'</p><div class="exclude-tags">'+(isVuln?'':extractExcludeTags(v).map(t=>'<span class="exclude-tag">'+esc(t)+'</span>').join(''))+'</div></div>'+btn(isVuln?'脆弱性の詳細':'事例の詳細',(isVuln?'data-vuln="':'data-case="')+v.id+'"','small primary')+'</article>';}).join('');
- $('view-home').innerHTML='<div class="dash-head"><div><div class="eyebrow">SECURITY OVERVIEW</div><h1>ダッシュボード</h1></div><div class="dash-date">情報基準日　'+esc(DATA.meta.incidentSnapshotDate)+'</div></div>'+dashKpis()+'<div class="dash-grid">'+dashTrend()+dashWatch()+'</div>'+dashShortcuts()+'<div class="dash-section">'+
+ $('view-home').innerHTML='<div class="dash-head"><div><div class="eyebrow">SECURITY OVERVIEW</div><h1>ダッシュボード</h1></div><div class="dash-date">情報基準日　'+esc(DATA.meta.incidentSnapshotDate)+'</div></div>'+dashKpis()+dashMorning()+'<div class="dash-grid">'+dashTrend()+dashWatch()+'</div>'+dashShortcuts()+'<div class="dash-section">'+
   '<div class="section-top" style="margin-top:4px"><div><h2>本日の追加・更新一覧 <span class="subtle tabular">（全'+entries.length+'件：インシデント '+updates.length+'件 ／ 脆弱性 '+vulnUpdates.length+'件）</span></h2><p class="fine">訂正・対応判断に関わる重要更新を優先表示しています。日付は公表・続報日です。</p></div>'+
   '<div class="tools" role="group" aria-label="更新種別の絞り込み">'+
    '<button type="button" class="pill-btn" data-home-filter="all" aria-pressed="'+(state.homeFilter==='all'?'true':'false')+'">すべて（主要'+Math.min(12,allOrdered.length)+'件）</button>'+
@@ -68145,6 +68165,18 @@ function impactContains(text,term){const t=impactNorm(term),s=impactNorm(text);i
 function impactTerms(a){const excluded=new Set(['web','http','https','api','saas','cloud','クラウド','サーバー','システム','不明','なし','その他','vpn','mfa','sso','id','os','cms']);return [...new Set([a[2],a[4],...a[5].split(/[;；、\n]/),...a[6].split(/[;；、\n]/),...a[13].split(/[;；、\n]/)].map(x=>x.trim()).filter(x=>x.length>=2&&!excluded.has(impactNorm(x))))];}
 function runImpact(assets){const hits=[];const records=[...DATA.incidents.map(r=>({kind:'incident',id:r.id,name:r.org,date:r.sourceUpdated||r.date,status:r.status,fields:[['組織名',r.org],['対象範囲',r.scope],['経緯・影響',r.impact]],sources:r.sources,action:r.action})),...DATA.vulnerabilities.map(v=>({kind:'vuln',id:v.id,name:v.product+'：'+v.title,date:v.sourceUpdated||v.published,status:v.exploitation,fields:[['製品名',v.product],['識別子',(v.identifiers||[]).join(' ')],['タイトル',v.title],['対象条件',v.conditions],['事業者',(v.providers||[]).map(p=>p.provider).join(' / ')]],sources:v.sources,action:v.fix}))];
  for(const a of assets){const terms=impactTerms(a);for(const r of records){const evidence=[];for(const term of terms)for(const [label,val] of r.fields)if(impactContains(val,term))evidence.push(term+'（'+label+'）');if(evidence.length)hits.push({asset:a,record:r,evidence:[...new Set(evidence)],decision:'未確認',note:''});}}return hits.sort((a,b)=>String(b.record.date||'').localeCompare(String(a.record.date||'')));}
+const quickImpactState={query:'',ran:false,hits:[],terms:[],error:''};
+function quickSearch(query){
+ const terms=[...new Set(query.split(/[\n;；、,，]+/).map(x=>x.trim()).filter(Boolean))];
+ if(!terms.length||terms.length>20||terms.some(t=>t.length<2||t.length>100))return {terms,hits:[],error:'2〜100文字の検索語を1〜20個指定してください。'};
+ const hits=[];const records=[...DATA.incidents.map(r=>({kind:'incident',id:r.id,name:r.org,date:r.sourceUpdated||r.date,status:r.status,action:r.action,fields:[['組織名',r.org],['対象情報',r.info],['対象範囲',r.scope],['経緯・影響',r.impact]],checks:DATA.caseLinks[r.id]?.checks||[]})),...DATA.vulnerabilities.map(v=>({kind:'vuln',id:v.id,name:v.product+'：'+v.title,date:v.sourceUpdated||v.published,status:v.exploitation,action:v.fix,fields:[['製品',v.product],['識別子',(v.identifiers||[]).join(' ')],['タイトル',v.title],['対象条件',v.conditions],['事業者',(v.providers||[]).map(p=>p.provider).join(' / ')]],checks:v.check?[v.check]:[]}))];
+ for(const r of records){const evidence=[];for(const t of terms)for(const [label,value] of r.fields)if(impactContains(value,t))evidence.push(t+'（'+label+'）');if(evidence.length)hits.push({...r,evidence:[...new Set(evidence)]});}
+ return {terms,hits:hits.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))),error:''};
+}
+function renderQuickImpact(){const st=quickImpactState;const checks=[...new Set(st.hits.flatMap(r=>r.checks))].map(id=>byId(DATA.checklists,id)).filter(Boolean);
+ $('view-quick-impact').innerHTML=head('QUICK IMPACT REVIEW','かんたん影響調査','製品・サービス・事業者名を入力し、収録情報を横断検索します。')+'<div class="card"><label for="quick-impact-query"><strong>確認したい製品・サービス・事業者名</strong></label><textarea class="control" id="quick-impact-query" rows="3" placeholder="Microsoft 365、ANPIC、WordPress">'+esc(st.query)+'</textarea><p class="fine">複数指定は改行・読点・セミコロン区切り（OR検索）。入力はメモリ内のみで外部送信しません。</p><div class="tools"><button class="btn primary" id="quick-impact-run">横断検索</button><button class="btn" id="quick-impact-clear">クリア</button>'+btn('CSV台帳突合へ','data-nav="impact"')+'</div><p role="status">'+esc(st.error)+'</p><div class="callout amber">文字列一致は確認候補であり、影響確定ではありません。別名・対象バージョン・利用期間・設定・責任分界を確認してください。一致なしは安全を意味しません。</div></div>'+(st.ran&&!st.error?'<div class="card"><h2>検索結果：'+st.hits.length+'件</h2><p class="fine">インシデント '+st.hits.filter(r=>r.kind==='incident').length+'件 ／ 脆弱性 '+st.hits.filter(r=>r.kind==='vuln').length+'件 ／ 関連点検 '+checks.length+'テーマ</p><div class="tools">'+checks.map(c=>btn(c.title,'data-check="'+esc(c.id)+'"','small')).join('')+'</div><div class="table-wrap"><table class="data-table"><thead><tr><th>区分・公表日</th><th>関連情報・確認行動</th><th>一致根拠</th></tr></thead><tbody>'+st.hits.map(r=>'<tr><td>'+esc(r.kind==='incident'?'インシデント':'脆弱性')+'<br>'+esc(r.date)+'</td><td>'+btn(r.name,(r.kind==='incident'?'data-case="':'data-vuln="')+esc(r.id)+'"','small')+'<p>'+esc(r.status||'')+'</p><p class="fine">'+esc(r.action||'')+'</p></td><td>'+esc(r.evidence.join('、'))+'</td></tr>').join('')+'</tbody></table></div>'+(!st.hits.length?'<p>一致候補なし。別名や提供元名でも確認してください。</p>':'')+'</div>':'');}
+document.addEventListener('input',e=>{if(e.target.id==='quick-impact-query')quickImpactState.query=e.target.value;});
+document.addEventListener('click',e=>{const id=e.target.closest('button')?.id;if(id==='quick-impact-run'){Object.assign(quickImpactState,quickSearch(quickImpactState.query),{ran:true});renderQuickImpact();}if(id==='quick-impact-clear'){Object.assign(quickImpactState,{query:'',ran:false,hits:[],terms:[],error:''});renderQuickImpact();}});
 function renderImpact(){const st=impactState;const count=st.assets.length,matched=new Set(st.hits.map(h=>h.asset[0])).size;
  $('view-impact').innerHTML=head('SYSTEM IMPACT REVIEW','システム影響調査','学内システム・HP台帳とインシデント・脆弱性をローカルで突合し、確認候補を抽出します。')+'<div class="card"><h2>1. 台帳の読み込み</h2><p>UTF-8 CSV（指定ヘッダー）。製品・技術・照合キーワードはセミコロン区切りで複数指定できます。台帳は外部送信・永続保存しません。</p><div class="impact-controls"><button class="btn" id="impact-template">CSVテンプレート</button><input type="file" id="impact-file" accept=".csv,text/csv" aria-label="台帳CSV"><button class="btn primary" id="impact-run" '+(!count?'disabled':'')+'>突合を実行</button><button class="btn" id="impact-clear">クリア</button></div><p role="status" class="fine">'+esc(st.message||'台帳未読込')+'</p><div class="callout amber">文字列一致は影響確認の候補です。対象バージョン・利用期間・構成・公開範囲・責任分界は担当者が確認してください。一致なしは安全を意味しません。</div></div><div class="hub-overview" style="margin-top:16px">'+[[count,'読み込み台帳'],[matched,'候補あり（台帳数）'],[st.ran?count-matched:'—','候補なし（台帳数）'],[st.hits.length,'候補（組合せ数）']].map(([n,l])=>'<div class="hub-stat"><span>'+l+'</span><strong>'+n+'</strong></div>').join('')+'</div><div class="card"><div class="section-top"><h2>2. 確認候補と判定</h2><div class="tools no-print"><button class="btn" id="impact-export" '+(!st.ran?'disabled':'')+'>レポートCSV出力</button><button class="btn" data-action="print">印刷・PDF</button></div></div><p class="fine">情報基準 '+esc(DATA.meta.incidentSnapshotDate)+' ／ 候補の判定・メモはこの画面内で編集できます。</p><div class="table-wrap"><table class="data-table impact-table"><thead><tr><th>台帳</th><th>区分・公表日</th><th>関連情報・出典</th><th>一致根拠</th><th>判定・メモ</th></tr></thead><tbody>'+st.hits.map((h,i)=>'<tr><td>'+esc(h.asset[0]+' '+h.asset[2])+'<br><span class="fine">'+esc(h.asset[3])+'</span></td><td>'+esc(h.record.kind==='incident'?'インシデント':'脆弱性')+'<br>'+esc(h.record.date)+'</td><td>'+btn(h.record.name,h.record.kind==='incident'?'data-case="'+esc(h.record.id)+'"':'data-vuln="'+esc(h.record.id)+'"','small')+sources(h.record.sources)+'</td><td>'+esc(h.evidence.join('、'))+'</td><td><select data-impact-decision="'+i+'" aria-label="判定">'+['未確認','確認中','影響あり','影響なし','対象外'].map(v=>'<option '+(v===h.decision?'selected':'')+'>'+v+'</option>').join('')+'</select><input data-impact-note="'+i+'" aria-label="確認メモ" placeholder="確認根拠・対応" value="'+esc(h.note)+'"></td></tr>').join('')+'</tbody></table></div>'+(!st.hits.length?'<p class="fine">'+(st.ran?'一致候補なし。台帳の記載漏れや別名も確認してください。':'突合実行後に候補が表示されます。')+'</p>':'')+'</div>';}
 function impactReport(){const rows=[['情報基準','管理ID','種別','システム・HP名','所管部署','提供事業者','製品・サービス名','技術','バージョン','公開範囲','認証方式','MFA','重要度','URL','区分','情報ID','関連情報','公表・続報日','公表状況','一致根拠','判定','確認メモ','公表元対応・修正','出典URL']];for(const a of impactState.assets){const hits=impactState.hits.filter(h=>h.asset===a);for(const h of hits.length?hits:[null])rows.push([DATA.meta.incidentSnapshotDate,...a.slice(0,13),h?(h.record.kind==='incident'?'インシデント':'脆弱性'):'候補なし',h?.record.id||'',h?.record.name||'',h?.record.date||'',h?.record.status||'',h?.evidence.join('、')||'',h?.decision||'未確認',h?.note||'',h?.record.action||'',(h?.record.sources||[]).map(s=>s.url).join(' ; ')]);}return rows;}
@@ -68157,9 +68189,9 @@ function renderView(){
  if(state.view==='notices'){state.bcpTab='notices';state.view='bcp-tools';}
  $('shared-filters').hidden=!['incidents','bi'].includes(state.view);
  for(const v of views){const sec=$('view-'+v);if(sec)sec.hidden=v!==state.view;}
- document.querySelectorAll('.hub-sidebar .nav-btn').forEach(el=>{const d=el.dataset;const active=d.nav===state.view||(state.view==='threats'&&(d.threatTab===state.threatTab||(state.threatTab==='techniques'&&d.threatTab==='actors')))||(state.view==='bcp-tools'&&d.bcpTab===state.bcpTab);if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
+ document.querySelectorAll('.hub-sidebar .nav-btn').forEach(el=>{const d=el.dataset;const active=d.nav===state.view||(state.view==='threats'&&(d.threatTab===state.threatTab))||(state.view==='bcp-tools'&&d.bcpTab===state.bcpTab);if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
  if(['incidents','bi'].includes(state.view))renderFilters();
- ({impact:renderImpact,home:renderHome,incidents:renderIncidents,bi:renderBi,threats:renderThreats,'response-patterns':renderResponsePatterns,'ai-selfcheck':renderAiSelfCheck,'bcp-tools':renderBcpTools,checks:renderBcpTools,notices:renderBcpTools}[state.view])();
+ ({'quick-impact':renderQuickImpact,impact:renderImpact,home:renderHome,incidents:renderIncidents,bi:renderBi,threats:renderThreats,'response-patterns':renderResponsePatterns,'ai-selfcheck':renderAiSelfCheck,'bcp-tools':renderBcpTools,checks:renderBcpTools,notices:renderBcpTools}[state.view])();
 }
 function go(view,hash=true){if(!views.includes(view))return;state.view=view;renderView();if(hash&&location.hash!=='#'+view)location.hash=view;$('main').focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});}
 function printCurrent(){document.body.classList.toggle('print-dialog',!!document.querySelector('dialog[open]'));window.print();}
