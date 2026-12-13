@@ -162,6 +162,8 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 /* Compact collection metrics */
 #view-home .dash-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 16px}#view-home .dash-kpi{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;text-align:left;background:#fff;border:1px solid #e0e7ed;border-radius:12px;padding:12px 16px;color:#142b41;box-shadow:0 3px 14px #142b4108;cursor:pointer}#view-home .dash-kpi:hover{border-color:#13858a;background:#f7fbfb}#view-home .dash-kpi:focus-visible{outline:2px solid #13858a;outline-offset:2px}#view-home .dash-kpi-label{font-size:12px;color:#61758a;font-weight:600}#view-home .dash-kpi-value{font-size:28px;line-height:1.15;font-weight:750;letter-spacing:-.04em;font-variant-numeric:tabular-nums}#view-home .dash-kpi-unit{font-size:11px;color:#61758a;margin-left:5px;font-weight:400;letter-spacing:0}@media(max-width:780px){#view-home .dash-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
  .morning-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.morning-item{background:var(--surface,#fff);border:1px solid #dce5ec;border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px}.morning-item h3,.morning-item p{margin:0}.morning-action{background:#eef5f7;border-left:3px solid #13858a;padding:8px 10px;flex:1;color:#20364e}.morning-item .btn{align-self:flex-start}#quick-impact-query{display:block;width:100%;margin:10px 0;resize:vertical}@media(max-width:700px){.morning-grid{grid-template-columns:1fr}}
+
+.hub-sidebar .side-group{display:flex;flex-direction:column;gap:3px;padding:8px 0 10px;border-bottom:1px solid #365168}.hub-sidebar .side-label{font-size:12px;font-weight:750;color:#70e0d3;padding:4px 8px 5px;letter-spacing:.02em}.hub-sidebar .nav-btn{margin-left:10px;padding:9px 9px 9px 13px;font-size:14px;border-left:1px solid #45647b;border-radius:0 6px 6px 0}.hub-sidebar .nav-btn[aria-current=page]{background:#28576b;box-shadow:inset 4px 0 #5eead4;font-weight:700}.guide-index{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.guide-section{scroll-margin-top:95px;margin-bottom:22px}.guide-section h2{font-size:18px;margin:0 0 10px}.guide-card{padding:16px}.guide-card h3{font-size:15px;margin:6px 0}.guide-card a{display:inline-block;margin-top:8px}.guide-card p{margin:6px 0}.guide-archive{margin-top:24px}@media(max-width:900px){.hub-sidebar .side-group{flex-direction:row;align-items:center;border-bottom:0;border-right:1px solid #45647b;padding:0 6px;flex-shrink:0}.hub-sidebar .side-label{display:block;white-space:nowrap;font-size:11px}.hub-sidebar .nav-btn{margin:0;white-space:nowrap;font-size:13px;border-left:0}}
 </style>
 </head>
 <body>
@@ -176,10 +178,10 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
  </div>
 </header>
 <nav class="nav-inner hub-sidebar" aria-label="主な機能">
-<div class="side-label">概況 / OVERVIEW</div><button class="nav-btn" data-nav="home">ダッシュボード</button>
-<div class="side-label">情報収集・分析</div><button class="nav-btn" data-nav="incidents">インシデント</button><button class="nav-btn" data-threat-tab="vulnerabilities">脆弱性・製品情報</button><button class="nav-btn" data-threat-tab="actors">脅威インテリジェンス</button><button class="nav-btn" data-nav="bi">データ分析</button>
-<div class="side-label">自組織への影響確認</div><button class="nav-btn" data-nav="quick-impact">かんたん影響調査</button><button class="nav-btn" data-nav="impact">システム台帳突合（CSV）</button><div class="side-label">実務支援</div><button class="nav-btn" data-nav="response-patterns">対策プレイブック</button><button class="nav-btn" data-bcp-tab="checks">セキュリティ点検・IT-BCP</button><button class="nav-btn" data-bcp-tab="notices">注意喚起文案</button>
-<div class="side-label">学習・ナレッジ</div><button class="nav-btn" data-threat-tab="techniques">攻撃手法・点検</button><button class="nav-btn" data-nav="ai-selfcheck">AIで自衛</button><button class="nav-btn" data-bcp-tab="bcp-docs">ガイドライン・公式資料</button><div class="side-foot">ローカル閲覧対応<br><span id="side-version"></span></div></nav>
+<div class="side-group"><div class="side-label">概況 / OVERVIEW</div><button class="nav-btn" data-nav="home">ダッシュボード</button>
+</div><div class="side-group"><div class="side-label">情報収集・分析</div><button class="nav-btn" data-nav="incidents">インシデント</button><button class="nav-btn" data-threat-tab="vulnerabilities">脆弱性・製品情報</button><button class="nav-btn" data-threat-tab="actors">攻撃アクター</button><button class="nav-btn" data-nav="bi">データ分析</button>
+</div><div class="side-group"><div class="side-label">自組織への影響確認</div><button class="nav-btn" data-nav="quick-impact">かんたん影響調査</button><button class="nav-btn" data-nav="impact">システム台帳突合（CSV）</button></div><div class="side-group"><div class="side-label">実務支援</div><button class="nav-btn" data-nav="response-patterns">対策プレイブック</button><button class="nav-btn" data-bcp-tab="checks">セキュリティ点検・IT-BCP</button><button class="nav-btn" data-bcp-tab="notices">注意喚起文案</button>
+</div><div class="side-group"><div class="side-label">学習・ナレッジ</div><button class="nav-btn" data-threat-tab="techniques">攻撃手法・点検</button><button class="nav-btn" data-nav="ai-selfcheck">AIで自衛</button><button class="nav-btn" data-nav="guidelines">ガイドライン・公式資料</button></div><div class="side-foot">ローカル閲覧対応<br><span id="side-version"></span></div></nav>
 <div id="stale-banner" class="stale-banner" hidden></div>
 <main id="main" tabindex="-1">
  <noscript><div class="callout red">このHTMLはJavaScriptを有効にして開いてください。外部ライブラリ・ログイン・ネットワーク接続は不要です。緊急時は自組織の責任者・保守会社へ既知の連絡手段で連絡してください。</div></noscript>
@@ -189,6 +191,7 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
  <section id="view-home" aria-label="今回の更新"></section>
  <section id="view-incidents" aria-label="インシデント一覧" hidden></section>
  <section id="view-bi" aria-label="BI分析" hidden></section>
+ <section id="view-guidelines" aria-label="ガイドライン・公式資料" hidden></section>
  <section id="view-threats" aria-label="脅威・脆弱性" hidden></section>
  <section id="view-response-patterns" aria-label="共通対策プレイブック" hidden></section>
  <section id="view-ai-selfcheck" aria-label="AIを使った脆弱性チェック" hidden></section>
@@ -207,7 +210,7 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
 {
   "meta": {
     "schemaVersion": "1.0",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "title": "セキュリティインテリジェンスハブ",
     "compiledDate": "2026-12-13",
     "incidentSnapshotDate": "2026-12-13",
@@ -628,6 +631,11 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
         "date": "2026-12-13",
         "version": "2.1.0",
         "text": "機能刷新のみ：朝の3分チェック、かんたん影響調査、メニュー再編。調査データ・基準日・個別確認日を維持。"
+      },
+      {
+        "date": "2026-12-13",
+        "version": "2.1.1",
+        "text": "独立ページ見出し・階層メニュー・脆弱性の情報更新日順・公式資料ポータルを改善。既存調査データと基準日を保持。"
       }
     ],
     "playbookReviewed": "2026-11-06",
@@ -65502,55 +65510,116 @@ h1{font-size:28px}h2{font-size:20px}h3{font-size:17px}h4{font-size:15px}
   "resources": [
     {
       "label": "JPCERT/CC｜侵入型ランサムウェアFAQ",
-      "url": "https://www.jpcert.or.jp/magazine/security/ransom-faq.html"
+      "url": "https://www.jpcert.or.jp/magazine/security/ransom-faq.html",
+      "category": "インシデント対応",
+      "use": "ランサムウェア侵害時の初動・調査"
     },
     {
       "label": "NIST｜SP 800-61 Rev.3",
-      "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+      "category": "インシデント対応",
+      "use": "インシデント対応体制・手順の整備"
     },
     {
       "label": "IPA｜情報セキュリティ対策ガイドライン・付録",
-      "url": "https://www.ipa.go.jp/security/guide/sme/about.html"
+      "url": "https://www.ipa.go.jp/security/guide/sme/about.html",
+      "category": "セキュリティ対策",
+      "use": "基本対策・規程・点検の整備"
     },
     {
       "label": "経済産業省｜インシデント対応の手引き",
-      "url": "https://www.meti.go.jp/policy/netsecurity/sme_incident.html"
+      "url": "https://www.meti.go.jp/policy/netsecurity/sme_incident.html",
+      "category": "インシデント対応",
+      "use": "対応体制・初動手順の検討"
     },
     {
       "label": "Microsoft｜侵害されたメールアカウントへの対応",
-      "url": "https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account"
+      "url": "https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account",
+      "category": "製品・ベンダー情報",
+      "use": "メールアカウント侵害時の確認・復旧"
     },
     {
       "label": "個人情報保護委員会｜漏えい等の対応",
-      "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/"
+      "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/",
+      "category": "法令・個人情報保護",
+      "use": "漏えい等の報告・本人通知の判断"
     },
     {
       "label": "JPCERT/CC｜国内組織の不正アクセスへの注意喚起",
-      "url": "https://www.jpcert.or.jp/at/2026/at260030.html"
+      "url": "https://www.jpcert.or.jp/at/2026/at260030.html",
+      "category": "脆弱性・注意喚起",
+      "use": "国内組織への注意喚起の確認"
     },
     {
       "label": "JVN iPedia｜脆弱性対策情報",
-      "url": "https://jvndb.jvn.jp/"
+      "url": "https://jvndb.jvn.jp/",
+      "category": "脆弱性・注意喚起",
+      "use": "製品・CVEの検索"
     },
     {
       "label": "CISA｜Known Exploited Vulnerabilities",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "category": "脆弱性・注意喚起",
+      "use": "実悪用が確認された脆弱性の確認"
     },
     {
       "label": "IPA｜不正アクセス特別相談窓口",
-      "url": "https://www.ipa.go.jp/pressrelease/2026/press20261016.html"
+      "url": "https://www.ipa.go.jp/pressrelease/2026/press20261016.html",
+      "category": "インシデント対応",
+      "use": "特別相談窓口の対象・受付状況の確認"
     },
     {
       "label": "IPA｜情報セキュリティ安心相談窓口（個人・消費者向け）",
-      "url": "https://www.ipa.go.jp/security/anshin/index.html"
+      "url": "https://www.ipa.go.jp/security/anshin/index.html",
+      "category": "インシデント対応",
+      "use": "個人・消費者向け相談（組織向けではない）"
     },
     {
       "label": "IPA｜組織向けインシデント相談・支援",
-      "url": "https://www.ipa.go.jp/security/support/incident-support.html"
+      "url": "https://www.ipa.go.jp/security/support/incident-support.html",
+      "category": "インシデント対応",
+      "use": "組織向けの相談・支援先の確認"
     },
     {
       "label": "国家サイバー統括室｜個人情報漏えいにつながる不正アクセス対策",
-      "url": "https://www.cyber.go.jp/pdf/press/261105_taiou.pdf"
+      "url": "https://www.cyber.go.jp/pdf/press/261105_taiou.pdf",
+      "category": "セキュリティ対策",
+      "use": "不正アクセス対策の見直し"
+    },
+    {
+      "label": "NII｜高等教育機関の情報セキュリティポリシー・サンプル規程集",
+      "url": "https://www.nii.ac.jp/service/sp/",
+      "category": "大学・教育機関",
+      "use": "大学の規程・CISOの役割の見直し",
+      "checked": "2026-12-13"
+    },
+    {
+      "label": "経済産業省｜サイバーセキュリティ経営ガイドライン",
+      "url": "https://www.meti.go.jp/policy/netsecurity/mng_guide.html?trflg=1",
+      "category": "セキュリティ対策",
+      "use": "経営層への説明・体制整備",
+      "checked": "2026-12-13"
+    },
+    {
+      "label": "IPA｜情報セキュリティ10大脅威",
+      "url": "https://www.ipa.go.jp/security/10threats/index.html",
+      "category": "脅威動向・調査レポート",
+      "use": "研修・リスクの見直し",
+      "checked": "2026-12-13"
+    },
+    {
+      "label": "防災庁｜事業継続ガイドライン改定等に関する検討会",
+      "url": "https://www.bousai.go.jp/kaigirep/kentokai/jigyoukeizoku/index.html",
+      "category": "IT-BCP・事業継続",
+      "use": "ガイドライン改定の検討状況を確認（現行本文とは別）",
+      "checked": "2026-12-13"
+    },
+    {
+      "label": "防災庁｜事業継続ガイドライン（令和5年3月）・関連資料",
+      "url": "https://www.bousai.go.jp/kyoiku/kigyou/",
+      "category": "IT-BCP・事業継続",
+      "use": "重要業務・復旧目標・事業継続計画の策定と見直し",
+      "checked": "2026-12-13"
     }
   ],
   "advisories": [
@@ -67422,10 +67491,10 @@ function relatedMaterials(item){
 const countBy=(rows,getter)=>{const o={};for(const r of rows){const vs=getter(r);for(const v of Array.isArray(vs)?[...new Set(vs)]:[vs])if(v)o[v]=(o[v]||0)+1;}return Object.entries(o).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'ja'));};
 const defaultFilters=()=>({basis:'date',start:'',end:'',industry:'',cat:'',status:'',q:'',theme:'',sensitive:'',secondary:'',group:'',updates:false,biSliceDimension:'',biSliceValue:'',biSliceOthers:'',biDatedOnly:false});
 const state={view:'home',filters:defaultFilters(),sort:'new',page:0,pageSize:20,grouped:true,expandedGroups:{},advFiltersOpen:false,
- homeFilter:'all',biSpan:'daily30',biAxis:'category',biPeriod:'week',biMetric:'count',biUnit:'items',vulnQuery:'',vulnFilter:'all',bcpTab:'checks',
+ homeFilter:'all',biSpan:'daily30',biAxis:'category',biPeriod:'week',biMetric:'count',biUnit:'items',vulnQuery:'',vulnFilter:'all',vulnSort:'updated',bcpTab:'checks',
  threatTab:'vulnerabilities',actorTab:'directory',actorQuery:'',actorCategory:'',actorEvidence:'',checkId:'',checkAnswers:{},checkNotes:{},noticeType:'general',noticeAudience:'user',
  noticeReference:null,noticeText:'',noticeContact:'',noticeScope:'',irId:'',irChecks:{},irMemos:{},caseId:'',patternFocus:''};
-const views=['quick-impact','impact','home','incidents','bi','threats','response-patterns','ai-selfcheck','bcp-tools','checks','notices'];
+const views=['quick-impact','impact','home','incidents','bi','threats','guidelines','response-patterns','ai-selfcheck','bcp-tools','checks','notices'];
 const dateLabel={date:'公表日（初回等）',sourceUpdated:'続報・情報日',updated:'一覧反映日'};
 const basisNote=r=>r.dateBasis?(typeof r.dateBasis==='string'?r.dateBasis:'続報日（初回未確認）'):'';
 // dateBasis is a descriptive note, not a Boolean 'not first publication' flag.
@@ -67935,6 +68004,8 @@ function renderAiSelfCheck(){
  $('view-ai-selfcheck').innerHTML=head('AI-ASSISTED SELF CHECK','AIで自衛する：脆弱性チェックの進め方','AIを使って「情報収集 → 点検 → 診断結果の整理 → 対応計画」を効率化する実践ガイドです。AIの回答は必ず公式資料・担当者の判断で検証してください。',btn('関連する攻撃手法へ','data-ai-tech="1"'))+
   '<div class="callout amber"><strong>最初に確認すること</strong>'+bullets(a.rules)+'</div><div class="grid two">'+a.steps.map(p=>'<article class="card ai-step" id="ai-step-'+esc(p.id)+'"><h3>'+esc(p.title)+'</h3><p class="subtle">対象：'+esc(p.target)+'</p><p style="margin:10px 0">'+esc(p.task)+'</p><div class="ai-prompt">'+esc(p.prompt)+'</div><div class="tools">'+btn('プロンプトをコピー','data-ai-copy="'+esc(p.id)+'"','small primary')+'</div></article>').join('')+'</div><div class="card" style="margin-top:16px"><h3>AIだけで判断しない</h3><p>'+esc(a.intro)+'</p><p class="subtle">公式資料と照合して不明点を残し、対象機器の更新・停止・診断は権限のある管理者や保守会社が判断します。</p>'+sources(a.sources)+'</div>';
 }
+function sortedVulnerabilities(){const date=(v,k)=>/^\d{4}-\d{2}-\d{2}/.test(v[k]||'')?v[k].slice(0,10):'';return [...DATA.vulnerabilities].sort((a,b)=>{const k=state.vulnSort==='published'?'published':'sourceUpdated';return (state.vulnSort==='priority'?Number(hasExploitationEvidence(b))-Number(hasExploitationEvidence(a)):0)||(date(b,k)||date(b,'published')).localeCompare(date(a,k)||date(a,'published'))||a.id.localeCompare(b.id);});}
+document.addEventListener('change',e=>{if(e.target.id==='vuln-sort'){state.vulnSort=e.target.value;renderThreats();}});
 function renderThreats(){
  if(state.threatTab==='advisories')state.threatTab='vulnerabilities';
  let body='';
@@ -67943,7 +68014,7 @@ function renderThreats(){
    '<div class="filter-top-bar">'+
     '<div class="search-box-wrap"><input id="vuln-query" type="search" value="'+esc(state.vulnQuery)+'" placeholder="🔍 製品名・CVE番号・対象条件で検索（例：PHP、Node.js、BIND、VPN、CVE-2026）" aria-label="脆弱性の検索"></div>'+
     '<span id="vuln-count" class="fine tabular" role="status">'+DATA.vulnerabilities.length+' / '+DATA.vulnerabilities.length+'テーマ表示</span>'+
-    btn('全展開','data-vuln-expand="1"','small')+btn('全折りたたみ','data-vuln-expand="0"','small')+
+     '<label class="field"><span>並び順</span><select id="vuln-sort" class="control">'+[['updated','情報更新日が新しい順'],['published','公表日が新しい順'],['priority','悪用確認を優先']].map(([k,l])=>'<option value="'+k+'"'+(state.vulnSort===k?' selected':'')+'>'+l+'</option>').join('')+'</select></label>'+btn('全展開','data-vuln-expand="1"','small')+btn('全折りたたみ','data-vuln-expand="0"','small')+
    '</div>'+
    '<div class="quick-pills" role="group" aria-label="脆弱性のクイック絞り込み">'+
     '<span class="quick-pills-label">クイック絞込：</span>'+
@@ -67955,7 +68026,7 @@ function renderThreats(){
   '</div>'+
   '<div class="callout amber">'+esc(DATA.meta.vulnerabilityCoverage)+' 各項目の確認日と、対象条件・実際の悪用状況を確認してください。未確認は悪用なしを意味しません。</div>'+
   '<p class="fine" style="margin-bottom:12px">各カードは要点をコンパクトに表示しています。クリックすると影響・対策・CVE別条件・事業者対応表が展開されます。点検や社内周知は「IT-BCPツール」へ分離しました。</p>'+
-  '<div class="grid two">'+DATA.vulnerabilities.map(v=>
+  '<div class="grid two">'+sortedVulnerabilities().map(v=>
    '<details class="card vuln-compact-card'+(v.providers?.length?' vuln-provider-card':'')+'" id="'+v.id+'" data-vuln-card="'+v.id+'">'+
     '<summary><div>'+
      '<div>'+badge(v.product,'teal')+badge(v.exploitation,v.exploitationTone||'red')+(v.updated===DATA.meta.compiledDate?badge(v.changeType||'今回の更新','amber'):'')+(v.providers?.length?badge('事業者対応表 '+v.providers.length+'件','slate'):'')+'</div>'+
@@ -67985,8 +68056,8 @@ function renderThreats(){
  }else if(state.threatTab==='actors'){
   body=renderActorIntel();
  }
- $('view-threats').innerHTML=head('THREAT INTELLIGENCE','脅威・脆弱性リファレンス','製品脆弱性・攻撃手法・攻撃アクターの客観情報をコンパクトに整理しています。実務の点検・注意喚起作成は「IT-BCPツール」へ分離しました。',btn('IT-BCPツールへ','data-nav="bcp-tools"'))+
-  '<div class="subnav" aria-label="脅威情報の種類">'+[['vulnerabilities','🛡️ 脆弱性ウォッチ（'+DATA.vulnerabilities.length+'）'],['techniques','🔍 攻撃手法の仕組み（'+DATA.techniques.length+'）'],['actors','👤 攻撃アクター（'+DATA.actors.length+'）']].map(([id,l])=>'<button data-threat-tab="'+id+'" aria-pressed="'+(state.threatTab===id)+'">'+l+'</button>').join('')+'</div>'+body;
+ const page={vulnerabilities:['VULNERABILITY WATCH','脆弱性・製品情報','対象条件・悪用状況・修正版・事業者別対応を確認します。'],techniques:['ATTACK TECHNIQUES','攻撃手法・点検','攻撃の仕組みと自組織の確認箇所を学びます。'],actors:['THREAT ACTORS','攻撃アクター','グループ図鑑、活動動向、犯罪ビジネスを確認します。']}[state.threatTab];
+ $('view-threats').innerHTML=head(...page)+body;
  if(state.threatTab==='vulnerabilities')applyVulnFilters();
  if(state.threatTab==='actors'&&state.actorTab==='directory')applyActorFilters();
 }
@@ -68007,8 +68078,8 @@ function bcpHeaderSwitcher(){
    '</button>'+
    '<button type="button" class="bcp-tab-card" data-bcp-tab="bcp-docs" aria-pressed="'+(state.bcpTab==='bcp-docs'?'true':'false')+'">'+
     '<span class="t-step">TOOL 03 / IT-BCP & GUIDELINES</span>'+
-    '<strong>📋 IT-BCP検討シート・公的対策資料</strong>'+
-    '<span>重要業務のRTO/RPO整理ワークシートと、公的機関の注意喚起・対策資料（'+DATA.advisories.length+'件）</span>'+
+    '<strong>📋 IT-BCP検討シート</strong>'+
+    '<span>重要業務のRTO/RPO整理ワークシート</span>'+
    '</button>'+
   '</div>';
 }
@@ -68060,10 +68131,11 @@ function renderNoticesBody(){
 function renderBcpDocsBody(){
  return '<article class="card"><div class="section-top" style="margin-top:0"><div><h3>業務継続・再開のためのIT-BCP検討ワークシート</h3><p class="subtle">重要業務を起点に、停止影響・期限・依存先・代替手段を整理します。システムの復旧順と、業務としての再開条件を合わせて検討してください。</p></div>'+btn('BCP検討シートCSVを出力','data-action="export-bcp"','primary')+'</div>'+
   '<div class="worksheet">'+[['1. 重要業務・期限','何が止まり、いつまでに必要か（繁忙期・締切）'],['2. 復旧時間・データ','RTO・RPOと、実際に復元できる見込み'],['3. 依存先の洗い出し','認証・DNS・ネットワーク・外部SaaS・委託先'],['4. 停止中の代替運用','手作業・別連絡網と、切替を判断する条件'],['5. 復旧・段階再開条件','原因対処、鍵失効、データ整合性、承認者'],['6. 指揮体制・緊急連絡','責任者、代行、外部専門家、被災時の連絡経路']].map(([a,b])=>'<div><strong>'+a+'</strong>'+b+'</div>').join('')+'</div>'+
-  '<div class="detail-block"><h4>BCP・インシデント対応の主要フレームワーク</h4>'+sources(DATA.resources.filter(r=>/NIST|IPA｜情報セキュリティ/.test(r.label)))+'</div></article>'+
-  '<div class="section-top"><div><h2>公的機関等の注意喚起・対策ガイドライン一覧（'+DATA.advisories.length+'件）</h2><p class="fine">点検や社内説明の根拠として活用できる公的注意喚起・技術レポートです。</p></div></div>'+
-  '<div class="grid two">'+DATA.advisories.map(a=>'<article class="card readable-block"><div>'+badge(a.audience,'teal')+badge(a.verificationLabel||(a.checked?'本文確認 '+a.checked:'以前の要約を継承'),a.verificationLabel?'amber':a.checked?'teal':'amber')+'</div><h3 style="margin-top:4px">'+esc(a.title)+'</h3>'+a.paragraphs.map((p,i)=>'<p class="'+(i===0?'fine':'subtle')+'">'+esc(p)+'</p>').join('')+sources(a.sources)+'<p class="fine">'+esc(a.origin||'確認範囲は公表本文を参照。')+'</p></article>').join('')+'</div>';
+  '<div class="detail-block"><h4>BCP・インシデント対応の主要フレームワーク</h4>'+sources(DATA.resources.filter(r=>/NIST|IPA｜情報セキュリティ/.test(r.label)))+'</div></article>';
 }
+function renderGuidelines(){const cats=['脆弱性・注意喚起','セキュリティ対策','インシデント対応','IT-BCP・事業継続','法令・個人情報保護','大学・教育機関','製品・ベンダー情報','脅威動向・調査レポート'];const rs=DATA.resources; $('view-guidelines').innerHTML=head('OFFICIAL RESOURCES','ガイドライン・公式資料','目的別に公式資料・相談窓口を探すためのページです。リンク先で最新版・対象・適用条件をご確認ください。')+'<div class="guide-index">'+cats.map((c,i)=>btn(c,'data-guide-jump="'+i+'"','small')).join('')+'</div>'+cats.map((c,i)=>'<section class="guide-section" id="guide-'+i+'"><h2>'+esc(c)+'</h2><div class="grid two">'+rs.filter(r=>r.category===c).map(r=>'<article class="card guide-card"><span class="fine">'+esc(r.label.split('｜')[0])+'</span><h3>'+esc(r.label.split('｜').slice(1).join('｜')||r.label)+'</h3><p>'+esc(r.use||'公式情報を確認')+'</p><p class="fine">'+(r.checked?'掲載先確認 '+esc(r.checked):'既存資料を移行・今回再確認なし')+'</p>'+link({label:'公式資料を開く',url:r.url})+'</article>').join('')+'</div></section>').join('')+'<details class="card guide-archive"><summary>過去の注意喚起・調査記録（公式資料とは別／'+DATA.advisories.length+'件）</summary><div class="content"><p class="fine">第三者分析・確認待ちを含む過去の収録記録です。確度と出典を個別に確認してください。</p>'+'<div class="grid two">'+DATA.advisories.map(a=>'<article class="card readable-block"><div>'+badge(a.audience,'teal')+badge(a.verificationLabel||(a.checked?'本文確認 '+a.checked:'以前の要約を継承'),a.verificationLabel?'amber':a.checked?'teal':'amber')+'</div><h3 style="margin-top:4px">'+esc(a.title)+'</h3>'+a.paragraphs.map((p,i)=>'<p class="'+(i===0?'fine':'subtle')+'">'+esc(p)+'</p>').join('')+sources(a.sources)+'<p class="fine">'+esc(a.origin||'確認範囲は公表本文を参照。')+'</p></article>').join('')+'</div>'+'</div></details>';}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-guide-jump]');if(b)$('guide-'+b.dataset.guideJump)?.scrollIntoView({block:'start'});});
+
 function renderBcpTools(){
  const sub=state.bcpTab==='notices'?renderNoticesBody():state.bcpTab==='bcp-docs'?renderBcpDocsBody():renderChecksBody();
  $('view-bcp-tools').innerHTML=bcpHeaderSwitcher()+sub;
@@ -68191,9 +68263,9 @@ function renderView(){
  for(const v of views){const sec=$('view-'+v);if(sec)sec.hidden=v!==state.view;}
  document.querySelectorAll('.hub-sidebar .nav-btn').forEach(el=>{const d=el.dataset;const active=d.nav===state.view||(state.view==='threats'&&(d.threatTab===state.threatTab))||(state.view==='bcp-tools'&&d.bcpTab===state.bcpTab);if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
  if(['incidents','bi'].includes(state.view))renderFilters();
- ({'quick-impact':renderQuickImpact,impact:renderImpact,home:renderHome,incidents:renderIncidents,bi:renderBi,threats:renderThreats,'response-patterns':renderResponsePatterns,'ai-selfcheck':renderAiSelfCheck,'bcp-tools':renderBcpTools,checks:renderBcpTools,notices:renderBcpTools}[state.view])();
+ ({'quick-impact':renderQuickImpact,impact:renderImpact,home:renderHome,incidents:renderIncidents,bi:renderBi,threats:renderThreats,guidelines:renderGuidelines,'response-patterns':renderResponsePatterns,'ai-selfcheck':renderAiSelfCheck,'bcp-tools':renderBcpTools,checks:renderBcpTools,notices:renderBcpTools}[state.view])();
 }
-function go(view,hash=true){if(!views.includes(view))return;state.view=view;renderView();if(hash&&location.hash!=='#'+view)location.hash=view;$('main').focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});}
+function go(view,hash=true){if(!views.includes(view))return;state.view=view;renderView();const route=view==='threats'?state.threatTab:view;if(hash&&location.hash!=='#'+route)location.hash=route;$('main').focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});}
 function printCurrent(){document.body.classList.toggle('print-dialog',!!document.querySelector('dialog[open]'));window.print();}
 function printResults(){
  const rows=selectedRows();
@@ -68343,6 +68415,7 @@ function handleHash(){
  if(hash.startsWith('incident/')){if(state.view!=='incidents')go('incidents',false);showCase(hash.slice(9));}
  else if(hash.startsWith('ir/'))showEmergency(hash.slice(3));
  else if(hash.startsWith('pattern/'))focusPattern(hash.slice(8));
+ else if(['vulnerabilities','techniques','actors'].includes(hash)){if(state.view!=='threats'||state.threatTab!==hash){state.threatTab=hash;go('threats',false);}}
  else if(views.includes(hash)){if(hash!==state.view)go(hash,false);}
 }
 window.addEventListener('hashchange',handleHash);
